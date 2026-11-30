@@ -2,8 +2,10 @@
 aliases: [Git]
 author: Mindusting
 corrected: false
+creationDate: 2026-09-05 12:39:51
 headerFile: true
 logo: imgs/git_logo.png
+modificationDate: 2026-11-30 02:52:15
 rating:
 tags: [Git]
 ---
@@ -61,27 +63,6 @@ tags: [Git]
 
 ## COMANDOS
 
-```base
-filters:
-  and:
-    - file.folder == "knoledge/computer_science/dev_tools/git/commands"
-formulas:
-  Comando: file
-  Descripción: 'if(file.properties.description, "Descripción: "+file.properties.description, "")'
-views:
-  - type: list
-    name: List
-    order:
-      - formula.Comando
-      - formula.Descripción
-    sort: []
-    indentProperties: true
-    markers: bullet
-
-```
-
-%%
-
 - [`add`](commands/add.md)
 - [`blame`](commands/blame.md)
 - [`branch`](commands/branch.md)
@@ -101,8 +82,6 @@ views:
 - [`switch`](commands/switch.md)
 - [`tag`](commands/tag.md)
 - [`version`](commands/version.md)
-
-%%
 
 ## ÍNDICE
 
