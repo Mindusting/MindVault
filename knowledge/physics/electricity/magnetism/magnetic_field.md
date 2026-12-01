@@ -49,11 +49,11 @@ El gauss (G) es otra unidad de campo magnético: $1\ \mathrm G=10^{-4}\ \mathrm 
 Las líneas de campo indican la dirección tangente a $\vec B$ y su intensidad relativa. Fuera de un imán van del polo norte al sur; dentro regresan del sur al norte, formando lazos. No se cruzan en puntos donde el campo está definido y no es nulo.
 
 ```text
-    /------->------\
-   /                \
+   /------->-------\
+  /                 \
  [ N <------------ S ]
-   \                /
-    \------->------/
+  \                 /
+   \------->-------/
 ```
 
 ## CORRIENTE ELÉCTRICA Y CAMPO MAGNÉTICO
@@ -69,12 +69,12 @@ Para un cable ideal infinito, $B=\mu_0 I/(2\pi r)$, donde $r$ es la distancia pe
 
 ## CAMPO ELÉCTRICO Y MAGNÉTICO
 
-| PROPIEDAD | CAMPO ELÉCTRICO | CAMPO MAGNÉTICO |
-|:--|:--|:--|
-| Símbolo | $\vec E$ | $\vec B$ |
-| Unidad | $\mathrm{N/C}$ o $\mathrm{V/m}$ | $\mathrm T$ |
-| Fuerza sobre carga | $q\vec E$ | $q\vec v\times\vec B$ |
-| Carga en reposo | Puede experimentar fuerza | Fuerza magnética nula |
-| Líneas de campo estático | Pueden empezar o terminar en cargas | No tienen extremos |
+| PROPIEDAD                | CAMPO ELÉCTRICO                     | CAMPO MAGNÉTICO       |
+|:------------------------ |:----------------------------------- |:--------------------- |
+| Símbolo                  | $\vec E$                            | $\vec B$              |
+| Unidad                   | $\mathrm{N/C}$ o $\mathrm{V/m}$     | $\mathrm T$           |
+| Fuerza sobre carga       | $q\vec E$                           | $q\vec v\times\vec B$ |
+| Carga en reposo          | Puede experimentar fuerza           | Fuerza magnética nula |
+| Líneas de campo estático | Pueden empezar o terminar en cargas | No tienen extremos    |
 
 Ambos campos forman parte del electromagnetismo; pueden estar relacionados cuando varían en el tiempo.
