@@ -116,7 +116,7 @@ Objeto negativo
 
 ## UNIDAD DE MEDIDA
 
-La unidad de carga eléctrica en el ==Sistema Internacional== es el **culombio (C)**.
+La unidad de carga eléctrica en el ==Sistema Internacional== es el **culombio ($C$)**.
 
 | UNIDAD        | SÍMBOLO |      EQUIVALENCIA      |
 |:------------- |:-------:|:----------------------:|
