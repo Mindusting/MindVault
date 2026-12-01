@@ -27,12 +27,33 @@ Una instrucción máquina es una secuencia de bits que el procesador interpreta 
 
 ## TIPO R (REGISTRO)
 
+%%
+
 ```text
  31   26 25  21 20  16 15  11 10   6 5     0
 +-------+------+------+------+------+-------+
 | op    | rs   | rt   | rd   |shamt | funct |
 | 6     | 5    | 5    | 5    | 5    | 6     |
 +-------+------+------+------+------+-------+
+```
+
+%%
+
+```mermaid
+---
+config:
+    packet:
+        showBits: true
+        bitOrder: descending
+        bitsPerRow: 32
+---
+packet
++6: "funct (6)"
++5: "shamt (5)"
++5: "rd (5)"
++5: "rt (5)"
++5: "rs (5)"
++6: "op (6)"
 ```
 
 - `op`: código de operación (0 para muchas instrucciones SPECIAL).
@@ -53,12 +74,31 @@ Una instrucción máquina es una secuencia de bits que el procesador interpreta 
 
 ## TIPO I (INMEDIATO)
 
+%%
+
 ```text
  31   26 25  21 20  16 15                 0
 +-------+------+------+-------------------+
 | op    | rs   | rt   | inmediato         |
 | 6     | 5    | 5    | 16                |
 +-------+------+------+-------------------+
+```
+
+%%
+
+```mermaid
+---
+config:
+    packet:
+        showBits: true
+        bitOrder: descending
+        bitsPerRow: 32
+---
+packet
++16: "inmediato (16)"
++5: "rt (5)"
++5: "rs (5)"
++6: "op (6)"
 ```
 
 Se emplea en operaciones inmediatas, cargas, almacenamientos y bifurcaciones condicionales. `rt` puede ser destino (addi, lw), fuente (sw) u operando de comparación (beq).
@@ -72,12 +112,29 @@ Se emplea en operaciones inmediatas, cargas, almacenamientos y bifurcaciones con
 
 ## TIPO J (SALTO)
 
+%%
+
 ```text
  31   26 25                              0
 +-------+---------------------------------+
 | op    | indice de destino               |
 | 6     | 26                              |
 +-------+---------------------------------+
+```
+
+%%
+
+```mermaid
+---
+config:
+    packet:
+        showBits: true
+        bitOrder: descending
+        bitsPerRow: 32
+---
+packet
++26: "indice de destino (26)"
++6: "op (6)"
 ```
 
 Se usa en `j` y `jal`. El índice no representa directamente una dirección completa de byte. Se desplaza dos bits y se combina con los bits superiores de PC+4 para formar la dirección efectiva del salto, en el modelo clásico.
