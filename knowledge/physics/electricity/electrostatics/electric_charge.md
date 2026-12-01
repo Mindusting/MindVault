@@ -133,9 +133,9 @@ La carga eléctrica está **cuantizada** ($Q$): la carga neta de un cuerpo se ex
 > 
 > $$Q = n \cdot e$$
 > 
-> - $Q$: carga eléctrica neta (*[C](#UNIDAD%20DE%20MEDIDA)*).
+> - $Q$: carga eléctrica neta (*[$C$](#UNIDAD%20DE%20MEDIDA)*).
 > - $n$: número entero (*puede ser: positivo, negativo o cero*); se calcula restando la cantidad de electrones a la cantidad de protones ($N_p - N_e$).
-> - $e$: carga elemental[^electric-charge] (*[C](#UNIDAD%20DE%20MEDIDA)*).
+> - $e$: carga elemental[^electric-charge] (*[$C$](#UNIDAD%20DE%20MEDIDA)*).
 
 Para calcular la carga a partir del número de protones y electrones:
 
