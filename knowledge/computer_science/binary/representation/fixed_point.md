@@ -4,7 +4,7 @@ author: Mindusting
 corrected: false
 creationDate: 2026-11-24 04:29:24
 headerFile: false
-modificationDate: 2026-11-24 06:44:15
+modificationDate: 2026-12-01 09:06:13
 rating: 
 tags: [Binary, DigitalLogic]
 ---
@@ -47,6 +47,16 @@ Con signo en complemento a dos de 8 bits:
 +1,5 => 0001 1000 => I =  24 => 24/16 =  1,5
 -1,5 => 1110 1000 => I = -24 => -24/16 = -1,5
 ```
+
+## OTRAS CONVENCIONES Q
+
+Si se emplea la notación $Q_{m,n}$ contando el signo por separado, $m$ indica los bits enteros sin contar el signo y $n$ los bits fraccionarios: se requieren $m+n+1$ bits en total. Con complemento a dos, $Q_{3,4}$ bajo esa convención equivale al Q4.4 de 8 bits utilizado aquí.
+
+> [!abstract] RANGO CON SIGNO SEPARADO EN LA NOTACIÓN
+> 
+> $$-2^m\le x\le 2^m-2^{-n}$$
+> 
+> La resolución es $2^{-n}$. El bit de signo se cuenta por separado en la nomenclatura, pero sigue formando parte del entero en complemento a dos.
 
 ## RANGO Y RESOLUCIÓN
 

@@ -4,7 +4,7 @@ author: Mindusting
 corrected: false
 creationDate: 2026-11-23 02:34:25
 headerFile: true
-modificationDate: 2026-11-23 02:34:25
+modificationDate: 2026-12-01 09:05:40
 rating: 
 tags: [Binary]
 ---
@@ -15,6 +15,9 @@ tags: [Binary]
 > - [IEEE 754: conceptos y formatos (University of Maryland)](https://www.math.umd.edu/~petersd/466/ieee754h.html)
 > - [Circuitos combinacionales, sumadores y restadores (Sonoma State University)](https://bob.cs.sonoma.edu/IntroCompOrg-x64/bookch5.html)
 > - [Fundamentos de puertas CMOS (UCLA Tapeout Club)](https://ucla-tapeout-club.github.io/pd-wiki/docs/fundamentals/mosfets-and-cmos.html)
+
+> [!seealso]- MIRA TAMBIÉN
+> - [Arquitectura y organización de computadores](../computer_architecture/computer_architecture.md)
 
 > [!important] CONCEPTOS IMPORTANTES
 > - Un **bit** representa uno de dos estados; su significado depende de cómo se interprete.
@@ -36,10 +39,12 @@ Esta sección estudia **cómo se representa la información** y **cómo se const
 - [Sistema de numeración posicional](fundamentals/positional_systems.md): base 2, potencias de 2 y notación hexadecimal.
 - [Conversión entre bases](fundamentals/conversions.md): enteros y fracciones de decimal a binario y viceversa.
 - [Operaciones bit a bit](fundamentals/bitwise_operations.md): máscaras, desplazamientos y XOR.
+- [Representación numérica y alfanumérica](representation/character_encoding.md).
 
 ### REPRESENTACIÓN DE NÚMEROS
 
 - [Enteros sin signo](representation/unsigned_integers.md).
+- [Formatos de enteros con signo: signo-magnitud, complemento a uno y a dos](representation/signed_integer_formats.md).
 - [Enteros con signo: complemento a dos](representation/twos_complement.md).
 - [Cambio de signo en complemento a dos](representation/twos_complement_negation.md).
 - [Coma fija](representation/fixed_point.md).
@@ -48,12 +53,15 @@ Esta sección estudia **cómo se representa la información** y **cómo se const
 ### LÓGICA DIGITAL
 
 - [Álgebra de Boole](logic/boolean_algebra.md).
+- [Funciones lógicas y formas canónicas](logic/canonical_forms.md).
+- [Mapas de Karnaugh](logic/karnaugh_maps.md).
 - [Puertas lógicas y tablas de verdad](logic/logic_gates.md).
 - [Transistores, CMOS y construcción de NAND](logic/cmos_nand.md).
 - [Construir otras puertas utilizando NAND](logic/nand_composition.md).
 
 ### COMPONENTES COMBINACIONALES
 
+- [Circuitos combinacionales](components/combinational_logic.md): diseño, convertidores de código e implementación de funciones.
 - [Multiplexadores y demultiplexadores](components/multiplexers_demultiplexers.md).
 - [Codificadores y decodificadores](components/encoders_decoders.md).
 - [Comparadores](components/comparators.md).
@@ -67,10 +75,16 @@ Esta sección estudia **cómo se representa la información** y **cómo se const
 - [Multiplicación binaria](arithmetic/multiplier.md).
 - [División binaria](arithmetic/divider.md).
 - [Unidad aritmético-lógica (ALU)](arithmetic/alu.md).
+- [Aritmética en coma flotante](arithmetic/floating_point_arithmetic.md).
 
-### MEMORIA Y REPASO
+### CIRCUITOS SECUENCIALES Y REPASO
 
 - [Circuitos secuenciales y registros](components/sequential_logic.md): cuando la salida depende también del estado anterior.
+- [Biestables RS, JK, D y T](components/flip_flops.md).
+- [Máquinas de estados finitos](components/finite_state_machines.md).
+- [Contadores](components/counters.md).
+- [Registros de desplazamiento](components/shift_registers.md).
+- [Ejercicios resueltos de diseño digital](digital_logic_exercises.md).
 - [Chuleta de binario y circuitos](binary_cheatsheet.md): fórmulas, reglas y tablas concentradas.
 - [Ejercicios](exercises.md) y [soluciones razonadas](solutions.md).
 

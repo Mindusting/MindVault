@@ -2,7 +2,10 @@
 aliases: [Logic gates, AND OR XOR NAND]
 author: Mindusting
 corrected: false
+creationDate: 2026-11-24 04:29:24
 headerFile: false
+modificationDate: 2026-12-01 09:12:29
+rating: 
 tags: [Binary, DigitalLogic]
 ---
 
@@ -17,20 +20,30 @@ tags: [Binary, DigitalLogic]
 > - Una puerta lógica transforma una o más entradas binarias en una salida.
 > - NOT, AND, OR, XOR, NAND, NOR y XNOR son funciones lógicas habituales.
 > - La **tabla de verdad** describe la función, independientemente de su implementación electrónica.
+
 ## DEFINICIÓN
 
 Una **puerta lógica** es un componente que implementa una función booleana. En electrónica digital, las entradas y salidas se representan con intervalos de tensión reconocidos como niveles lógicos `0` o `1`.
 
 ## PUERTAS BÁSICAS
 
+### BUFFER
+
+Un buffer no inversor reproduce el valor de entrada: $Y=A$. Aunque no modifica la función lógica, puede adaptar la capacidad de excitación de una señal o aislar cargas.
+
+|  A  |  Y  |
+|:---:|:---:|
+|  0  |  0  |
+|  1  |  1  |
+
 ### NOT
 
 Invierte un bit: $Y=\overline A$.
 
-| A | Y |
-| :-: | :-: |
-| 0 | 1 |
-| 1 | 0 |
+|  A  |  Y  |
+|:---:|:---:|
+|  0  |  1  |
+|  1  |  0  |
 
 ### AND
 
@@ -56,14 +69,17 @@ Es la negación de OR: $Y=\overline{A\lor B}$.
 
 Es la negación de XOR: $Y=\overline{A\oplus B}$; vale `1` cuando las entradas son **iguales**.
 
+> [!note] NOTA
+> Para más de dos entradas, AND exige que todas valgan 1; OR exige al menos una a 1. La XOR de varias entradas expresa paridad impar, y no necesariamente que solo una entrada sea 1.
+
 ## TABLA DE VERDAD COMPLETA
 
-| A | B | AND | OR | XOR | NAND | NOR | XNOR |
-| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| 0 | 0 | 0 | 0 | 0 | 1 | 1 | 1 |
-| 0 | 1 | 0 | 1 | 1 | 1 | 0 | 0 |
-| 1 | 0 | 0 | 1 | 1 | 1 | 0 | 0 |
-| 1 | 1 | 1 | 1 | 0 | 0 | 0 | 1 |
+|  A  |  B  | AND | OR  | XOR | NAND | NOR | XNOR |
+|:---:|:---:|:---:|:---:|:---:|:----:|:---:|:----:|
+|  0  |  0  |  0  |  0  |  0  |  1   |  1  |  1   |
+|  0  |  1  |  0  |  1  |  1  |  1   |  0  |  0   |
+|  1  |  0  |  0  |  1  |  1  |  1   |  0  |  0   |
+|  1  |  1  |  1  |  1  |  0  |  0   |  0  |  1   |
 
 ## CÓMO SE CONECTAN LAS PUERTAS
 
@@ -83,7 +99,8 @@ Un circuito con memoria, por el contrario, puede depender de estados anteriores.
 
 Las puertas **NAND** y **NOR** se llaman **funcionalmente completas**: combinando únicamente puertas de uno de esos tipos podemos implementar todas las funciones booleanas.
 
-> [!example] EJEMPLO — NOT UTILIZANDO NAND
+> [!example] EJEMPLO - NOT UTILIZANDO NAND
+> 
 > $$\operatorname{NAND}(A,A)=\overline{A\land A}=\overline A$$
 
 ## LIMITACIONES DE LOS CIRCUITOS REALES
