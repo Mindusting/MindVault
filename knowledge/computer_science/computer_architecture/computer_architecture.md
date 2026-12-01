@@ -4,7 +4,7 @@ author: Mindusting
 corrected: false
 creationDate: 2026-12-01 08:38:10
 headerFile: true
-modificationDate: 2026-12-01 08:41:25
+modificationDate: 2026-12-01 10:35:27
 rating: 
 tags: [ComputerArchitecture]
 ---
@@ -42,6 +42,23 @@ Estos conceptos se desarrollan en [Binario y sistemas digitales](../binary/binar
 - [Buses](buses.md).
 - [Arbitraje y temporización](bus_arbitration_and_timing.md).
 - [Circuitos triestado y fan-out](tri_state_buffers.md).
+
+## UNIDAD DE MEMORIA
+
+- [Unidad de memoria](memory/memory.md): organización, jerarquía, circuitos integrados, caché y almacenamiento secundario.
+
+## ENTRADA Y SALIDA
+
+- [Entrada y salida](input_output/input_output.md): controladores, polling, interrupciones, DMA y procesadores de E/S.
+
+## REPERTORIO DE INSTRUCCIONES MIPS
+
+- [Arquitectura y ensamblador MIPS](mips/mips.md): registros, formatos, operaciones y programación con MARS.
+
+## DISEÑO DE LA CPU
+
+- [Organización interna de CPU](cpu/cpu.md): repertorio, direccionamiento, ruta de datos y unidad de control.
+- [Microprogramación](cpu/microprogramming/microprogramming.md): memoria de control, modelo de Wilkes, secuenciamiento y formatos.
 
 ## REPASO
 
