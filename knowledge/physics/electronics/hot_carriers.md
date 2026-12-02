@@ -34,11 +34,11 @@ Un campo eléctrico acelera una carga entre interacciones con el material. Cuand
 En un MOSFET, especialmente cerca del drenador bajo determinadas polarizaciones, pueden aparecer grandes gradientes de potencial en regiones muy pequeñas. Los portadores adquieren energía cinética y pueden desencadenar procesos como la ionización por impacto y la inyección hacia el dieléctrico de puerta.
 
 ```text
-       puerta y aislante
-       =================
-                      ^ posible inyeccion
- S -- canal --------->| D
-              campo intenso
+      puerta y aislante
+      =================
+                     ^ posible inyeccion
+S -- canal --------->| D
+             campo intenso
 ```
 
 La energía que gana una carga de magnitud $e$ al atravesar una diferencia de potencial $\Delta V$ sin pérdidas tiene magnitud $e|\Delta V|$. En el semiconductor real, las colisiones y la distribución del campo determinan la energía que conserva entre interacciones.
