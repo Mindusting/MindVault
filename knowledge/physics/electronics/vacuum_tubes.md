@@ -41,14 +41,14 @@ Existen también otros mecanismos de emisión y conducción utilizados en famili
 Un diodo de vacío contiene un cátodo emisor y un ánodo colector, también llamado placa. Cuando el ánodo está a potencial positivo respecto al cátodo, atrae los electrones emitidos. Cuando está a potencial suficientemente negativo, dificulta su llegada.
 
 ```text
-          anodo (+)
-        -----------
-             ^
-             | electrones
-             |
-        -----------
-          catodo (-)
-            (calor)
+  anodo (+)
+-----------
+     ^
+     | electrones
+     |
+-----------
+  catodo (-)
+    (calor)
 ```
 
 La conducción preferente en un sentido permite **rectificar** una señal alterna. Los electrones se desplazan desde el cátodo hacia el ánodo, mientras que el sentido convencional de corriente es el contrario.
@@ -61,13 +61,13 @@ La conducción preferente en un sentido permite **rectificar** una señal altern
 El **triodo** añade un tercer electrodo, una rejilla situada entre cátodo y ánodo. La rejilla permite modificar el campo y controlar cuántos electrones llegan a la placa.
 
 ```text
-          anodo (+)
-        -----------
-             ^
-         - - - - -   rejilla de control
-             ^
-        -----------
-            catodo
+  anodo (+)
+-----------
+     ^
+ - - - - -   rejilla de control
+     ^
+-----------
+    catodo
 ```
 
 Una rejilla más negativa respecto al cátodo repele los electrones y reduce la corriente anódica. Una pequeña variación de la tensión de rejilla puede producir una variación mucho mayor en la corriente de placa. Con una fuente de alimentación y un circuito de carga adecuados, esto permite amplificar una señal.
@@ -81,11 +81,11 @@ Un amplificador no crea energía. El control modula la energía procedente de la
 
 ## COMPARACIÓN CON TRANSISTORES
 
-| PROPIEDAD | VÁLVULA DE VACÍO | TRANSISTOR |
-|:--|:--|:--|
-| Medio de transporte | Espacio de baja presión | Material semiconductor |
-| Control | Campo de una rejilla | Unión bipolar o campo de puerta |
-| Calentamiento | Habitualmente necesita calentador | No necesita un cátodo incandescente |
-| Integración | Dispositivos relativamente voluminosos | Gran número de dispositivos por chip |
+| PROPIEDAD           | VÁLVULA DE VACÍO                       | TRANSISTOR                           |
+|:------------------- |:-------------------------------------- |:------------------------------------ |
+| Medio de transporte | Espacio de baja presión                | Material semiconductor               |
+| Control             | Campo de una rejilla                   | Unión bipolar o campo de puerta      |
+| Calentamiento       | Habitualmente necesita calentador      | No necesita un cátodo incandescente  |
+| Integración         | Dispositivos relativamente voluminosos | Gran número de dispositivos por chip |
 
 Las válvulas tienen aplicaciones especializadas, pero el tamaño, el calentamiento y la potencia necesaria hicieron que fueran sustituidas por transistores en gran parte de la informática. El paralelismo entre rejilla, cátodo y ánodo y los terminales de un FET ayuda a entender la idea de controlar una corriente mediante una señal eléctrica, aunque los mecanismos físicos no son iguales.
