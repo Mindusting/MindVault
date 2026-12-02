@@ -76,10 +76,10 @@ int main()
     char chr = 'C';
     char name[] = "Mindusting";
 
-    printf("Tu nombre es %s.\n", name);           // String
-    printf("Tienes %d años.\n", age);             // Decimal
-    printf("Mides %.2f metros.\n", height);       // Float
-    printf("Tu lenguaje favorito es %c.\n", chr); // Char
+    printf("Tu nombre es %s.\n", name);           // Texto
+    printf("Tienes %d años.\n", age);             // Enero
+    printf("Mides %.2f metros.\n", height);       // Decimal
+    printf("Tu lenguaje favorito es %c.\n", chr); // Caracter
 
     return 0;
 }
