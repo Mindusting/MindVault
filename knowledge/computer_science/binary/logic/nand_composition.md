@@ -34,8 +34,6 @@ Escribiremos $N (A, B) = \overline{A \land B}$ para abreviar.
 > 
 > $$\text{NOT}(A) = \overline{A} = A'$$
 
-La primera NAND obtiene $\overline{AB}$; la segunda invierte ese resultado.
-
 %%
 
 ```text
@@ -50,7 +48,7 @@ La primera NAND obtiene $\overline{AB}$; la segunda invierte ese resultado.
 flowchart LR
     A([A])
     nand[NAND]
-    O([O])
+    O([A'])
 
     A --> nand
     A --> nand --> O
