@@ -4,7 +4,7 @@ author: Mindusting
 corrected: false
 creationDate: 2026-11-23 02:34:25
 headerFile: true
-modificationDate: 2026-12-01 09:05:40
+modificationDate: 2026-12-02 04:27:00
 rating: 
 tags: [Binary]
 ---
@@ -40,6 +40,7 @@ Esta sección estudia **cómo se representa la información** y **cómo se const
 - [Conversión entre bases](fundamentals/conversions.md): enteros y fracciones de decimal a binario y viceversa.
 - [Operaciones bit a bit](fundamentals/bitwise_operations.md): máscaras, desplazamientos y XOR.
 - [Representación numérica y alfanumérica](representation/character_encoding.md).
+- [Códigos binarios: BCD y Gray](representation/binary_codes.md).
 
 ### REPRESENTACIÓN DE NÚMEROS
 
@@ -62,6 +63,7 @@ Esta sección estudia **cómo se representa la información** y **cómo se const
 ### COMPONENTES COMBINACIONALES
 
 - [Circuitos combinacionales](components/combinational_logic.md): diseño, convertidores de código e implementación de funciones.
+- [Diseño combinacional paso a paso](components/combinational_design.md).
 - [Multiplexadores y demultiplexadores](components/multiplexers_demultiplexers.md).
 - [Codificadores y decodificadores](components/encoders_decoders.md).
 - [Comparadores](components/comparators.md).
@@ -83,6 +85,7 @@ Esta sección estudia **cómo se representa la información** y **cómo se const
 - [Biestables RS, JK, D y T](components/flip_flops.md).
 - [Máquinas de estados finitos](components/finite_state_machines.md).
 - [Contadores](components/counters.md).
+- [Diseño y cronogramas de contadores](components/counter_timing.md).
 - [Registros de desplazamiento](components/shift_registers.md).
 - [Ejercicios resueltos de diseño digital](digital_logic_exercises.md).
 - [Chuleta de binario y circuitos](binary_cheatsheet.md): fórmulas, reglas y tablas concentradas.

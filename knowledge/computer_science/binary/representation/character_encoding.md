@@ -4,7 +4,7 @@ author: Mindusting
 corrected: false
 creationDate: 2026-12-01 08:38:09
 headerFile: false
-modificationDate: 2026-12-01 09:05:48
+modificationDate: 2026-12-02 04:27:00
 rating: 
 tags: [Binary, DigitalLogic]
 ---
@@ -13,6 +13,7 @@ tags: [Binary, DigitalLogic]
 
 > [!seealso]- MIRA TAMBIÉN
 > - [Sistemas posicionales](../fundamentals/positional_systems.md)
+> - [Códigos BCD y Gray](binary_codes.md)
 > - [ASCII](../../programming/data_format/ascii.md)
 > - [Unicode](../../programming/data_format/unicode.md)
 

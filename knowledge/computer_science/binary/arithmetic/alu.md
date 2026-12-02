@@ -3,6 +3,7 @@ aliases: [Arithmetic Logic Unit, ALU]
 author: Mindusting
 corrected: false
 headerFile: false
+modificationDate: 2026-12-02 04:27:00
 tags: [Binary, DigitalLogic]
 ---
 
@@ -28,16 +29,16 @@ No todas las ALU contienen obligatoriamente multiplicador o divisor: estos puede
 
 Imaginemos una ALU con dos entradas `A`, `B` de 8 bits y un selector `OP` de 3 bits.
 
-| OP | Operación | Salida |
-| :-: | --- | --- |
-| `000` | AND | $A\land B$ |
-| `001` | OR | $A\lor B$ |
-| `010` | XOR | $A\oplus B$ |
-| `011` | Suma | $A+B$ |
-| `100` | Resta | $A-B$ |
-| `101` | NOT A | $\overline A$ |
-| `110` | Desplazar A una posición a la izquierda | $A\ll1$ |
-| `111` | Igualdad | `00000001` si $A=B$; en otro caso `00000000` |
+|  OP   | Operación                               | Salida                                       |
+|:-----:| --------------------------------------- | -------------------------------------------- |
+| `000` | AND                                     | $A\land B$                                   |
+| `001` | OR                                      | $A\lor B$                                    |
+| `010` | XOR                                     | $A\oplus B$                                  |
+| `011` | Suma                                    | $A+B$                                        |
+| `100` | Resta                                   | $A-B$                                        |
+| `101` | NOT A                                   | $\overline A$                                |
+| `110` | Desplazar A una posición a la izquierda | $A\ll1$                                      |
+| `111` | Igualdad                                | `00000001` si $A=B$; en otro caso `00000000` |
 
 Esta tabla es **un diseño didáctico**: las codificaciones reales dependen de la CPU o del circuito elegido.
 
@@ -83,7 +84,7 @@ Un conjunto habitual (pero no universal) de banderas es:
 - **C:** acarreo de salida (o ausencia de préstamo en resta sin signo, según convención).
 - **V:** desbordamiento aritmético **con signo**.
 
-> [!example] EJEMPLO — COMPARAR DOS VALORES
+> [!example] EJEMPLO - COMPARAR DOS VALORES
 > Una comparación $A<B$ con signo puede realizarse restando $A-B$, sin guardar necesariamente ese resultado como dato final. Si `N XOR V = 1`, entonces $A<B$ (interpretando ambos operandos con signo y el restador configurado correctamente).
 
 ## RELACIÓN CON LOS REGISTROS
@@ -99,6 +100,22 @@ Los registros suministran operandos estables y capturan resultados en instantes 
 5. Implementar AND, OR, XOR, NOT y desplazamientos de palabra.
 6. Elegir una salida con un [MUX](../components/multiplexers_demultiplexers.md).
 7. Calcular y comprobar banderas.
+
+## INTERPRETACIÓN CONJUNTA DE LAS BANDERAS
+
+> [!example] EJEMPLO - RESULTADO Y DESBORDAMIENTO
+> Considera una ALU de 8 bits con $A=120$ y $B=20$.
+>
+> ```text
+>   01111000
+> + 00010100
+> ----------
+>   10001100
+> ```
+>
+> Los ocho bits del resultado representan 140 sin signo o -116 con signo. El resultado no es cero (`Z=0`), el bit alto vale 1 (`N=1`) y no existe acarreo de salida (`C=0`). Sin embargo, la suma de dos operandos positivos produce un patrón con signo negativo (`V=1`). El resultado matemático 140 no cabe en el intervalo con signo [-128,127].
+>
+> Por tanto, C y V describen propiedades distintas. C permite detectar desbordamientos en una suma sin signo; V detecta desbordamientos con signo. N solo copia el bit alto, por lo que su valor no basta para decidir si el resultado matemático con signo es negativo cuando hay desbordamiento.
 
 ## EJERCICIOS
 

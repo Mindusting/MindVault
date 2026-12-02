@@ -4,7 +4,7 @@ author: Mindusting
 corrected: false
 creationDate: 2026-12-01 08:38:10
 headerFile: true
-modificationDate: 2026-12-01 10:35:27
+modificationDate: 2026-12-02 04:27:00
 rating: 
 tags: [ComputerArchitecture]
 ---
@@ -41,6 +41,7 @@ Estos conceptos se desarrollan en [Binario y sistemas digitales](../binary/binar
 - [Estructuras de interconexión](interconnection_structures.md).
 - [Buses](buses.md).
 - [Arbitraje y temporización](bus_arbitration_and_timing.md).
+- [Rendimiento de buses](bus_performance.md): ancho de banda, ocupación y solapamiento.
 - [Circuitos triestado y fan-out](tri_state_buffers.md).
 
 ## UNIDAD DE MEMORIA
@@ -63,3 +64,4 @@ Estos conceptos se desarrollan en [Binario y sistemas digitales](../binary/binar
 ## REPASO
 
 - [Ejercicios y soluciones](computer_architecture_exercises.md).
+- [Chuleta de arquitectura de computadores](computer_architecture_cheatsheet.md).

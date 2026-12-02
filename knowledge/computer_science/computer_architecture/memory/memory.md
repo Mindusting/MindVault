@@ -4,7 +4,7 @@ author: Mindusting
 corrected: false
 creationDate: 2026-12-01 10:35:01
 headerFile: true
-modificationDate: 2026-12-01 11:41:27
+modificationDate: 2026-12-02 04:27:00
 rating: 
 tags: [ComputerArchitecture]
 ---
@@ -36,6 +36,7 @@ La **unidad de memoria** es el conjunto de recursos que permiten almacenar instr
 
 - [Memoria asociativa, compartida y pila](special_memory.md).
 - [Almacenamiento secundario](secondary_storage.md).
+- [Capacidad y rendimiento de discos magnéticos](disk_capacity_and_transfer.md).
 
 ## REPASO
 

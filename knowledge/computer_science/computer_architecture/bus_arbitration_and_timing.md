@@ -4,7 +4,7 @@ author: Mindusting
 corrected: false
 creationDate: 2026-12-01 08:38:10
 headerFile: false
-modificationDate: 2026-12-01 08:40:19
+modificationDate: 2026-12-02 04:27:00
 rating: 
 tags: [ComputerArchitecture]
 ---
@@ -14,6 +14,7 @@ tags: [ComputerArchitecture]
 > [!seealso]- MIRA TAMBIÉN
 > - [Buses](buses.md)
 > - [Circuitos triestado](tri_state_buffers.md)
+> - [Rendimiento de buses](bus_performance.md)
 
 > [!important] CONCEPTOS IMPORTANTES
 > - El arbitraje decide qué dispositivo puede iniciar una transferencia en un recurso compartido.

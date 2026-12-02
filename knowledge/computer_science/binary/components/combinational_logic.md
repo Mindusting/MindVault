@@ -4,7 +4,7 @@ author: Mindusting
 corrected: false
 creationDate: 2026-12-01 08:38:08
 headerFile: false
-modificationDate: 2026-12-01 09:16:30
+modificationDate: 2026-12-02 04:27:00
 rating: 
 tags: [Binary, DigitalLogic]
 ---
@@ -18,6 +18,8 @@ tags: [Binary, DigitalLogic]
 > - [Codificadores y decodificadores](encoders_decoders.md)
 > - [Multiplexadores](multiplexers_demultiplexers.md)
 > - [ALU](../arithmetic/alu.md)
+> - [Diseño combinacional paso a paso](combinational_design.md)
+> - [Códigos BCD y Gray](../representation/binary_codes.md)
 
 > [!important] CONCEPTOS IMPORTANTES
 > - Una salida combinacional depende únicamente de los valores actuales de entrada una vez estabilizada.

@@ -4,7 +4,7 @@ author: Mindusting
 corrected: false
 creationDate: 2026-12-01 08:38:08
 headerFile: false
-modificationDate: 2026-12-01 09:16:49
+modificationDate: 2026-12-02 04:27:00
 rating: 
 tags: [Binary, DigitalLogic]
 ---
@@ -14,6 +14,7 @@ tags: [Binary, DigitalLogic]
 > [!seealso]- MIRA TAMBIÉN
 > - [Biestables](flip_flops.md)
 > - [Máquinas de estados finitos](finite_state_machines.md)
+> - [Diseño y cronogramas de contadores](counter_timing.md)
 
 > [!important] CONCEPTOS IMPORTANTES
 > - Un contador recorre una secuencia de estados con cada evento de reloj.

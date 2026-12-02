@@ -4,7 +4,7 @@ author: Mindusting
 corrected: false
 creationDate: 2026-12-01 10:35:01
 headerFile: true
-modificationDate: 2026-12-01 11:07:49
+modificationDate: 2026-12-02 04:27:00
 rating: 
 tags: [ComputerArchitecture]
 ---
@@ -30,4 +30,5 @@ Estos apuntes se centran en el subconjunto clásico MIPS32 empleado habitualment
 - [Carga y almacenamiento](mips_memory.md).
 - [Bifurcaciones, saltos y subprogramas](mips_control_flow.md).
 - [Directivas, llamadas al sistema y MARS](mips_programming.md).
+- [Programación de vectores y expresiones en MIPS](mips_array_programming.md).
 - [Ejercicios y programas resueltos](mips_exercises.md).
