@@ -3,8 +3,9 @@ aliases: [Modelos de dirección]
 author: Mindusting
 corrected: false
 creationDate: 2026-12-02 12:00:00
+cssclasses: center-mermaid
 headerFile: false
-modificationDate: 2026-12-02 07:28:17
+modificationDate: 2026-12-02 07:50:47
 rating:
 tags: [Communication, Leadership]
 ---
@@ -56,12 +57,23 @@ Su finalidad adicional es la **unidad**: la identificación de los miembros con 
 | Actividad que añade   | Estratégica | Ejecutiva                 | Liderazgo                                |
 | Función que destaca   | Técnica     | Psicológica               | Ética                                    |
 
-> [!abstract] ESQUEMA
-> 
-> ```text
-> Mecanicista -> Psicosocial -> Humanista
-> Eficacia    + Atractividad + Unidad
-> ```
+%%
+
+```text
+Mecanicista -> Psicosocial  -> Humanista
+Eficacia     + Atractividad  + Unidad
+```
+
+%%
+
+```mermaid
+flowchart TD
+    mecanicista["Mecanicista (Eficacia)"]
+    psicosocial["Psicosocial (Atractividad)"]
+    humanista["Humanista (Unidad)"]
+
+    mecanicista --> psicosocial --> humanista
+```
 
 > [!example] EJEMPLO
 > Una empresa necesita mejorar la atención a sus clientes:

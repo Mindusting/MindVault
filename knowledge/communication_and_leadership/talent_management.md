@@ -34,11 +34,14 @@ No basta con contratar a personas cualificadas. Es necesario que quieran aportar
 
 La dirección empresarial comprende tres actividades que deben coordinarse. Se diferencian por los objetivos que persiguen y por los motivos a los que apelan.
 
-| ACTIVIDAD   | FINALIDAD                                                          | MOTIVO PRINCIPAL |
-|:----------- |:------------------------------------------------------------------ |:---------------- |
-| Estratégica | Eficacia: definir y alcanzar objetivos                             | Extrínseco       |
-| Ejecutiva   | Atractividad: facilitar aprendizaje y satisfacción con el trabajo  | Intrínseco       |
-| Liderazgo   | Unidad: implicar a las personas en el propósito de la organización | Trascendente     |
+| ACTIVIDAD                                | FINALIDAD                                                          | MOTIVO PRINCIPAL |
+|:---------------------------------------- |:------------------------------------------------------------------ |:---------------- |
+| [Estratégica](#ACTIVIDAD%20ESTRATÉGICA)  | Eficacia: definir y alcanzar objetivos                             | Extrínseco       |
+| [Ejecutiva](#ACTIVIDAD%20EJECUTIVA)      | Atractividad: facilitar aprendizaje y satisfacción con el trabajo  | Intrínseco       |
+| [Liderazgo](#ACTIVIDAD%20DE%20LIDERAZGO) | Unidad: implicar a las personas en el propósito de la organización | Trascendente     |
+
+> [!example] EJEMPLO
+> Un responsable de desarrollo decide reducir los fallos de seguridad de una aplicación ([estrategia](#ACTIVIDAD%20ESTRATÉGICA)), organiza revisiones de código y enseña técnicas de detección de errores ([ejecución](#ACTIVIDAD%20EJECUTIVA)), y explica cómo el trabajo protege los datos de las personas que utilizan el servicio ([liderazgo](#ACTIVIDAD%20DE%20LIDERAZGO)).
 
 ### ACTIVIDAD ESTRATÉGICA
 
@@ -51,9 +54,6 @@ Consiste en trasladar la estrategia a actuaciones concretas e interactuar con lo
 ### ACTIVIDAD DE LIDERAZGO
 
 Procura que la persona comprenda cómo su trabajo beneficia a otros y se identifique con los objetivos compartidos. Se orienta hacia motivos trascendentes, generando unidad entre las personas y la organización.
-
-> [!example] EJEMPLO
-> Un responsable de desarrollo decide reducir los fallos de seguridad de una aplicación (estrategia), organiza revisiones de código y enseña técnicas de detección de errores (ejecución), y explica cómo el trabajo protege los datos de las personas que utilizan el servicio (liderazgo).
 
 ## EFICACIA, EFICIENCIA, ATRACTIVIDAD Y UNIDAD
 

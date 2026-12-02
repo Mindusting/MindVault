@@ -23,6 +23,8 @@ En una organización, ambos conceptos están relacionados: dirigir personas requ
 > - La comunicación es una actividad estratégica y transversal.
 > - La autoridad se construye a través de la competencia, la coherencia y el ejemplo.
 
+![](assets/communication_and_leadership_canvas.canvas)
+
 ## ENTORNO EMPRESARIAL Y DIRECCIÓN
 
 - [Entorno organizacional](organizational_environment.md)

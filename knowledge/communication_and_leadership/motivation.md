@@ -46,6 +46,12 @@ El ciclo comienza cuando se percibe una necesidad. Esta genera un impulso que or
 
 ## TIPOS DE MOTIVOS
 
+| TIPO                           | PREGUNTA QUE LO IDENTIFICA | EJEMPLO                                           |
+|:------------------------------ |:-------------------------- |:------------------------------------------------- |
+| [Extrínseco](#EXTRÍNSECOS)     | ¿Qué voy a recibir?        | Cobrar por desarrollar una aplicación.            |
+| [Intrínseco](#INTRÍNSECOS)     | ¿Qué disfruto o aprendo?   | Aprender un lenguaje al desarrollarla.            |
+| [Trascendente](#TRASCENDENTES) | ¿A quién beneficia?        | Facilitar el acceso de usuarios con dificultades. |
+
 ### EXTRÍNSECOS
 
 El atractivo reside en una consecuencia externa a la acción. La persona actúa por lo que espera recibir o evitar a cambio de su trabajo: salario, premio, reconocimiento o sanción.
@@ -63,12 +69,6 @@ Se relacionan con necesidades cognoscitivas: comprender, aprender y perfeccionar
 La motivación procede del beneficio que la acción puede producir en otras personas. La satisfacción no se limita a lo que recibe quien actúa ni a lo que aprende; tiene en cuenta las consecuencias para los demás.
 
 En este enfoque se relacionan con necesidades espirituales o de sentido y servicio, entendidas en términos de contribución a otras personas.
-
-| TIPO         | PREGUNTA QUE LO IDENTIFICA | EJEMPLO                                           |
-|:------------ |:-------------------------- |:------------------------------------------------- |
-| Extrínseco   | ¿Qué voy a recibir?        | Cobrar por desarrollar una aplicación.            |
-| Intrínseco   | ¿Qué disfruto o aprendo?   | Aprender un lenguaje al desarrollarla.            |
-| Trascendente | ¿A quién beneficia?        | Facilitar el acceso de usuarios con dificultades. |
 
 ## CALIDAD MOTIVACIONAL
 

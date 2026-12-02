@@ -1,0 +1,18 @@
+{
+	"nodes":[
+		{"id":"b82f01d5898efc9e","type":"group","x":-880,"y":120,"width":880,"height":900,"label":"Dirección del talento"},
+		{"id":"57ebcab8b67196f6","type":"group","x":-1880,"y":120,"width":880,"height":900,"label":"Entorno empresarial y dirección"},
+		{"id":"302db65b81a423c1","type":"file","file":"knowledge/communication_and_leadership/talent_management.md","x":-860,"y":160,"width":400,"height":400},
+		{"id":"455e71f00c4bb09e","type":"file","file":"knowledge/communication_and_leadership/motivation.md","x":-420,"y":160,"width":400,"height":400},
+		{"id":"e4e9b81479adcdc4","type":"file","file":"knowledge/communication_and_leadership/professional_development.md","x":-420,"y":600,"width":400,"height":400},
+		{"id":"0d23fe4a3802cc76","type":"file","file":"knowledge/communication_and_leadership/management_models.md","x":-860,"y":600,"width":400,"height":400},
+		{"id":"b2a0b4563543df33","type":"file","file":"knowledge/communication_and_leadership/organizational_environment.md","x":-1860,"y":160,"width":400,"height":400},
+		{"id":"8813762ed486c75f","type":"file","file":"knowledge/communication_and_leadership/people_management.md","x":-1640,"y":600,"width":400,"height":400},
+		{"id":"47a6c445c710306b","type":"file","file":"knowledge/communication_and_leadership/vuca_and_bani.md","x":-1420,"y":160,"width":400,"height":400},
+		{"id":"c3834b3374219bdd","type":"text","text":"# COMUNICACIÓN Y LEDERAZGO","x":-1140,"y":-160,"width":411,"height":50}
+	],
+	"edges":[
+		{"id":"6f14ed70cbb16b2e","fromNode":"c3834b3374219bdd","fromSide":"bottom","toNode":"b82f01d5898efc9e","toSide":"top"},
+		{"id":"7c6c9c6e50277f89","fromNode":"c3834b3374219bdd","fromSide":"bottom","toNode":"57ebcab8b67196f6","toSide":"top"}
+	]
+}

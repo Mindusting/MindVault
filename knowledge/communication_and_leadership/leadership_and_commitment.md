@@ -3,8 +3,9 @@ aliases: [Liderazgo y compromiso]
 author: Mindusting
 corrected: false
 creationDate: 2026-12-02 12:00:00
+cssclasses: center-mermaid
 headerFile: false
-modificationDate: 2026-12-02 07:28:02
+modificationDate: 2026-12-02 08:26:30
 rating:
 tags: [Communication, Leadership]
 ---
@@ -35,17 +36,19 @@ El **compromiso** es la disposición a implicarse en una finalidad y asumir las 
 
 ## RELACIÓN ENTRE LIDERAZGO, COMUNICACIÓN Y COMPROMISO
 
-> [!abstract] ESQUEMA
-> 
-> ```text
-> Liderazgo -> Interacción -> Comunicación -> Conocimiento
->                                              |
->                                              v
->                                  Comprensión y compromiso
->                                              |
->                                              v
->                                      Acción compartida
-> ```
+```mermaid
+flowchart TD
+    liderazgo[Liderazgo]
+    interaccion[Interacción]
+    comunicacion[Comunicación]
+    conocimiento[Conocimiento]
+    comprension_y_compromiso[Comprensión y compromiso]
+    accion_compartida[Acción compartida]
+
+    liderazgo --> interaccion --> comunicacion -->
+    conocimiento --> comprension_y_compromiso -->
+    accion_compartida
+```
 
 Para dirigir hacia una meta, primero se debe definir el propósito que da sentido al proyecto. Después, se debe transmitir de manera que cada colaborador comprenda tanto la finalidad general como su contribución particular. Este conocimiento permite asumir responsabilidades de forma consciente.
 
