@@ -40,15 +40,15 @@ La función de onda no es por sí misma una probabilidad; puede ser compleja. La
 Considérese una partícula de masa $m$ y energía $E$ que se aproxima a una región de anchura $a$ y energía potencial $V_0>E$. A ambos lados de la barrera se toma el potencial como cero.
 
 ```text
- Energia
-    ^
- V0 |          +---------+
-    |          | barrera |
-  E | - - - - -|- - - - -|- - - - - -
-    |          |         |
-  0 +----------+---------+------------> x
-               0         a
-        incidente       transmitida (posible)
+Energia
+   ^
+V0 |          +---------+
+   |          | barrera |
+ E | - - - - -|- - - - -|- - - - - -
+   |          |         |
+ 0 +----------+---------+------------> x
+              0         a
+       incidente       transmitida (posible)
 ```
 
 Clásicamente, la partícula se reflejaría. Cuánticamente, la función de onda penetra en la barrera y decrece en su interior. Si la barrera tiene anchura finita, puede existir una onda transmitida al otro lado. No hace falta que la partícula adquiera energía adicional; en una barrera estática se conserva la energía total.

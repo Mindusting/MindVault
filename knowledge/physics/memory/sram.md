@@ -33,12 +33,12 @@ La **memoria estática de acceso aleatorio** (SRAM, *Static Random-Access Memory
 Dos inversores conectados de forma realimentada constituyen un elemento biestable. La salida de cada uno alimenta la entrada del otro. Cuando un nodo está alto, el otro queda bajo y la realimentación mantiene la relación.
 
 ```text
-          +------[ NOT ]------+
-          |                   |
-          o Q             Qbar o
-          |                   |
-          +------[ NOT ]------+
-          (inversores en sentidos opuestos)
++------[ NOT ]------+
+|                   |
+o Q             Qbar o
+|                   |
++------[ NOT ]------+
+(inversores en sentidos opuestos)
 ```
 
 En CMOS, cada inversor utiliza normalmente un nMOS y un pMOS. Con otros dos transistores de acceso se obtiene una celda **6T** clásica. Los nodos internos complementarios se conectan a las líneas de bit cuando se activa la línea de palabra.
@@ -68,14 +68,14 @@ En CMOS ideal, los inversores no necesitan una corriente continua grande para ma
 
 ## SRAM FRENTE A DRAM
 
-| PROPIEDAD | SRAM 6T | DRAM 1T1C |
-|:--|:--|:--|
-| Estado físico | Circuito biestable | Carga en condensador |
-| Componentes por celda típica | 6 transistores | 1 transistor + 1 condensador |
-| Refresco | No | Sí |
-| Lectura | Normalmente no destructiva | Destructiva, con restauración |
-| Densidad relativa | Menor | Mayor |
-| Aplicación típica | Caché y memorias internas rápidas | Memoria principal |
+| PROPIEDAD                    | SRAM 6T                           | DRAM 1T1C                     |
+|:---------------------------- |:--------------------------------- |:----------------------------- |
+| Estado físico                | Circuito biestable                | Carga en condensador          |
+| Componentes por celda típica | 6 transistores                    | 1 transistor + 1 condensador  |
+| Refresco                     | No                                | Sí                            |
+| Lectura                      | Normalmente no destructiva        | Destructiva, con restauración |
+| Densidad relativa            | Menor                             | Mayor                         |
+| Aplicación típica            | Caché y memorias internas rápidas | Memoria principal             |
 
 > [!example] EJEMPLO CONCEPTUAL
 > Para almacenar 1024 bits, una matriz idealizada SRAM 6T contiene 6144 transistores en sus celdas. Una matriz DRAM 1T1C contiene 1024 transistores y 1024 condensadores. Ambas necesitan además decodificadores, amplificadores y circuitos de control. El recuento no determina por sí solo el área real del chip, pero ilustra la diferencia estructural.

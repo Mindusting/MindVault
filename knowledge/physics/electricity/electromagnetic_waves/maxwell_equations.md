@@ -76,12 +76,12 @@ La primera parte es la ley de Ampère magnetostática. Maxwell añadió la segun
 
 Las ecuaciones también pueden escribirse de forma local, para cada punto del espacio:
 
-| LEY | EXPRESIÓN |
-|:--|:--|
-| Gauss eléctrica | $\nabla\cdot\vec E=\rho/\varepsilon_0$ |
-| Gauss magnética | $\nabla\cdot\vec B=0$ |
-| Faraday | $\nabla\times\vec E=-\partial\vec B/\partial t$ |
-| Ampère-Maxwell | $\nabla\times\vec B=\mu_0\vec J+\mu_0\varepsilon_0\partial\vec E/\partial t$ |
+| LEY             | EXPRESIÓN                                                                    |
+|:--------------- |:---------------------------------------------------------------------------- |
+| Gauss eléctrica | $\nabla\cdot\vec E=\rho/\varepsilon_0$                                       |
+| Gauss magnética | $\nabla\cdot\vec B=0$                                                        |
+| Faraday         | $\nabla\times\vec E=-\partial\vec B/\partial t$                              |
+| Ampère-Maxwell  | $\nabla\times\vec B=\mu_0\vec J+\mu_0\varepsilon_0\partial\vec E/\partial t$ |
 
 - $\rho$: densidad volumétrica de carga ($\mathrm{C/m^3}$).
 - $\nabla\cdot$: divergencia; describe el flujo neto que sale de una región infinitesimal por unidad de volumen.

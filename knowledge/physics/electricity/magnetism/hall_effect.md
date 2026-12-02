@@ -36,13 +36,13 @@ El **efecto Hall** consiste en la aparición de una diferencia de potencial tran
 Para una corriente convencional hacia $+x$ y campo hacia $+z$, los portadores, sean positivos o negativos, se desvían hacia $-y$ (aunque sus velocidades de deriva sean opuestas). El signo de la carga acumulada en ese borde sí depende del tipo de portador.
 
 ```text
-        lateral +y
-    +----------------+
- I  |                |  -> +x
- -->|                |
-    +----------------+
-        lateral -y
- B sale de la pagina (+z)
+       lateral +y
+   +----------------+
+I  |                |  -> +x
+-->|                |
+   +----------------+
+       lateral -y
+B sale de la pagina (+z)
 ```
 
 ## TENSIÓN HALL

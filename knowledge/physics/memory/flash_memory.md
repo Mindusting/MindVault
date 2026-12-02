@@ -36,16 +36,16 @@ A diferencia de DRAM, no se basa en mantener continuamente la carga de un conden
 La estructura clásica se parece a un MOSFET de puerta aislada, pero añade un electrodo conductor completamente rodeado de aislante entre la puerta de control y el canal.
 
 ```text
-          puerta de control (G)
-          ====================
-                 aislante
-            [ puerta flotante ]
-                 aislante
-     S                          D
-   [ N+ ]                    [ N+ ]
-   +------------------------------+
-   |          sustrato P          |
-   +------------------------------+
+     puerta de control (G)
+     =====================
+           aislante
+      [ puerta flotante ]
+           aislante
+  S                          D
+[ N+ ]                    [ N+ ]
++------------------------------+
+|          sustrato P          |
++------------------------------+
 ```
 
 La puerta flotante no tiene un terminal conductor directamente conectado al exterior. Si se introducen electrones, quedan retenidos mientras la barrera impida su salida con probabilidad suficientemente alta. La puerta de control sigue modificando el campo del canal, pero debe compensar también la carga almacenada.
@@ -59,12 +59,12 @@ $$\Delta V_{th}\approx-\frac{\Delta Q_{FG}}{C_{CG}}$$
 $\Delta Q_{FG}$ es el cambio de carga con signo de la puerta flotante y $C_{CG}$ la capacitancia de acoplamiento efectiva con la puerta de control. La relación es un modelo electrostático simplificado; la arquitectura real determina el acoplamiento total.
 
 ```text
- Estado borrado         | Estado programado
- menos electrones       | mas electrones atrapados
- umbral menor           | umbral mayor
-          |             |           |
- ---------+-------------+-----------+------> Vth
-                  umbral de lectura
+Estado borrado         | Estado programado
+menos electrones       | mas electrones atrapados
+umbral menor           | umbral mayor
+         |             |           |
+---------+-------------+-----------+------> Vth
+                 umbral de lectura
 ```
 
 En una convención frecuente de flash SLC, el estado borrado (umbral bajo) representa `1` y el programado (umbral alto) representa `0`. Esta asignación es un convenio; lo esencial es que los estados se puedan distinguir.
@@ -102,12 +102,12 @@ Una cadena NAND se lee seleccionando la celda deseada y haciendo conductoras las
 
 Si se distinguen varios intervalos de tensión umbral, cada celda puede representar más de un bit.
 
-| TIPO | BITS POR CELDA | ESTADOS DISTINGUIBLES |
-|:--|--:|--:|
-| SLC (Single-Level Cell) | 1 | 2 |
-| MLC (uso habitual del nombre) | 2 | 4 |
-| TLC (Triple-Level Cell) | 3 | 8 |
-| QLC (Quad-Level Cell) | 4 | 16 |
+| TIPO                          | BITS POR CELDA | ESTADOS DISTINGUIBLES |
+|:----------------------------- | --------------:| ---------------------:|
+| SLC (Single-Level Cell)       |              1 |                     2 |
+| MLC (uso habitual del nombre) |              2 |                     4 |
+| TLC (Triple-Level Cell)       |              3 |                     8 |
+| QLC (Quad-Level Cell)         |              4 |                    16 |
 
 MLC también puede utilizarse en sentido general para celdas multinivel. Los intervalos de tensión no son puntos matemáticos exactos: existen distribuciones de umbral, ruido y márgenes de separación. Con más bits por celda se puede aumentar la capacidad por área, pero los circuitos necesitan distinguir más niveles y programarlos con mayor precisión.
 
@@ -128,11 +128,11 @@ La memoria no volátil no es eterna. Sus límites de retención y resistencia a 
 
 ## COMPARACIÓN CON DRAM
 
-| PROPIEDAD | FLASH | DRAM |
-|:--|:--|:--|
-| Estado | Carga aislada que modifica umbral | Carga en condensador de acceso |
-| Alimentación para retención | No | Sí |
-| Refresco normal | No periódico como DRAM | Sí |
-| Escritura | Transferencia de carga a través de barrera | Carga/descarga por transistor |
-| Borrado | Operación específica (bloques en NAND) | Sobrescritura eléctrica directa |
-| Aplicación típica | Almacenamiento persistente | Memoria principal |
+| PROPIEDAD                   | FLASH                                      | DRAM                            |
+|:--------------------------- |:------------------------------------------ |:------------------------------- |
+| Estado                      | Carga aislada que modifica umbral          | Carga en condensador de acceso  |
+| Alimentación para retención | No                                         | Sí                              |
+| Refresco normal             | No periódico como DRAM                     | Sí                              |
+| Escritura                   | Transferencia de carga a través de barrera | Carga/descarga por transistor   |
+| Borrado                     | Operación específica (bloques en NAND)     | Sobrescritura eléctrica directa |
+| Aplicación típica           | Almacenamiento persistente                 | Memoria principal               |

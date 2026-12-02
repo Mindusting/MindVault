@@ -101,12 +101,12 @@ La lectura y escritura no son ideales: una señal demasiado perturbadora puede p
 
 ## COMPARACIÓN CON OTRAS RAM
 
-| PROPIEDAD | DRAM | SRAM | MRAM |
-|:--|:--|:--|:--|
-| Estado físico | Carga | Circuito biestable | Magnetización |
-| Volátil | Sí | Sí | No |
-| Refresco periódico | Sí | No | No |
-| Lectura | Detección de carga | Detección de nivel | Detección de resistencia |
-| Escritura | Transferencia de carga | Forzar estado eléctrico | Conmutar magnetización |
+| PROPIEDAD          | DRAM                   | SRAM                    | MRAM                     |
+|:------------------ |:---------------------- |:----------------------- |:------------------------ |
+| Estado físico      | Carga                  | Circuito biestable      | Magnetización            |
+| Volátil            | Sí                     | Sí                      | No                       |
+| Refresco periódico | Sí                     | No                      | No                       |
+| Lectura            | Detección de carga     | Detección de nivel      | Detección de resistencia |
+| Escritura          | Transferencia de carga | Forzar estado eléctrico | Conmutar magnetización   |
 
 La MRAM combina acceso electrónico direccionable y retención magnética. No es un disco duro miniaturizado: no necesita mover un cabezal ni un plato. También difiere de la memoria histórica de ferrita, que emplea núcleos toroidales y lectura inductiva destructiva. El término RAM no determina si una memoria es volátil.

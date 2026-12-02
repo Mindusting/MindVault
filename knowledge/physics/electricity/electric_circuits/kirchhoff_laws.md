@@ -59,12 +59,12 @@ I1 --------->o nodo
 
 ### CONVENCIÓN DE SIGNOS
 
-| ELEMENTO | RECORRIDO | CAMBIO DE POTENCIAL |
-|:--|:--|:--|
-| Fuente ideal | Del terminal - al + | $+\mathcal E$ |
-| Fuente ideal | Del terminal + al - | $-\mathcal E$ |
-| Resistencia | En el sentido de $I$ | $-IR$ |
-| Resistencia | En sentido contrario a $I$ | $+IR$ |
+| ELEMENTO     | RECORRIDO                  | CAMBIO DE POTENCIAL |
+|:------------ |:-------------------------- |:------------------- |
+| Fuente ideal | Del terminal - al +        | $+\mathcal E$       |
+| Fuente ideal | Del terminal + al -        | $-\mathcal E$       |
+| Resistencia  | En el sentido de $I$       | $-IR$               |
+| Resistencia  | En sentido contrario a $I$ | $+IR$               |
 
 Para un condensador o un inductor se utiliza su polaridad y la relación constitutiva correspondiente. Si la corriente entra por el terminal positivo, $v_C=q/C$ e $v_L=L\,dI/dt$.
 
@@ -83,14 +83,14 @@ En un circuito plano, se asigna una corriente ficticia a cada malla elemental. U
 > Dos fuentes de 10 V y 4 V alimentan las mallas izquierda y derecha. Las resistencias exclusivas son $R_1=2\ \Omega$ y $R_2=4\ \Omega$, y la común es $R_3=2\ \Omega$. Las fuentes tienen las polaridades que muestra el esquema.
 > 
 > ```text
->        R1               R2
->   +---[ 2 ]----o-------[ 4 ]---+
->   |            |               |
->  (+)          [2] R3          (-)
->  10 V   I1     |      I2      4 V
->  (-)  horario  |    horario   (+)
->   |            |               |
->   +------------o---------------+
+>       R1               R2
+>  +---[ 2 ]----o-------[ 4 ]---+
+>  |            |               |
+> (+)          [2] R3          (-)
+> 10 V   I1     |      I2      4 V
+> (-)  horario  |    horario   (+)
+>  |            |               |
+>  +------------o---------------+
 > ```
 > 
 > Ambas fuentes se recorren de - a + en el sentido horario elegido para su malla. En la rama común, la corriente hacia abajo es $I_1-I_2$.

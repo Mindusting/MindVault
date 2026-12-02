@@ -83,11 +83,11 @@ La corriente alcanza su máximo un cuarto de periodo antes que la tensión. Cuan
 
 ## COMPARACIÓN DE FASES
 
-| COMPONENTE | CORRIENTE CON $v=V_m\cos(\omega t)$ | DESFASE DE CORRIENTE RESPECTO A TENSIÓN |
-|:--|:--|:--:|
-| Resistencia | $I_m\cos(\omega t)$ | $0$ |
-| Bobina | $I_m\cos(\omega t-\pi/2)$ | $-90$ grados |
-| Condensador | $I_m\cos(\omega t+\pi/2)$ | $+90$ grados |
+| COMPONENTE  | CORRIENTE CON $v=V_m\cos(\omega t)$ | DESFASE DE CORRIENTE RESPECTO A TENSIÓN |
+|:----------- |:----------------------------------- |:---------------------------------------:|
+| Resistencia | $I_m\cos(\omega t)$                 |                   $0$                   |
+| Bobina      | $I_m\cos(\omega t-\pi/2)$           |              $-90$ grados               |
+| Condensador | $I_m\cos(\omega t+\pi/2)$           |              $+90$ grados               |
 
 ```mermaid
 xychart

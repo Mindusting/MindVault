@@ -3,8 +3,9 @@ aliases: [Universalidad de NAND, Puertas solo con NAND]
 author: Mindusting
 corrected: false
 creationDate: 2026-11-24 04:29:24
+cssclasses: center-mermaid
 headerFile: false
-modificationDate: 2026-11-24 06:52:29
+modificationDate: 2026-12-02 06:38:39
 rating: 
 tags: [Binary, DigitalLogic]
 ---
@@ -29,6 +30,12 @@ Escribiremos $N (A, B) = \overline{A \land B}$ para abreviar.
 
 ## NOT CON UNA NAND
 
+> [!abstract] FÓRMULA
+> 
+> $$\text{NOT}(A) = \overline{A} = A'$$
+
+La primera NAND obtiene $\overline{AB}$; la segunda invierte ese resultado.
+
 %%
 
 ```text
@@ -41,9 +48,12 @@ Escribiremos $N (A, B) = \overline{A \land B}$ para abreviar.
 
 ```mermaid
 flowchart LR
-    A([A]) --> nand[NAND]
-    A([A]) --> nand
-    nand --> O([O])
+    A([A])
+    nand[NAND]
+    O([O])
+
+    A --> nand
+    A --> nand --> O
 ```
 
 ## AND CON DOS NAND

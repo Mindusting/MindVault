@@ -2,9 +2,9 @@
 aliases: [Relación entre campo eléctrico y potencial]
 author: Mindusting
 corrected: false
-creationDate: 2026-12-01 18:04:00
+creationDate: 2026-12-01 06:04:00
 headerFile: false
-modificationDate: 2026-12-01 18:04:00
+modificationDate: 2026-12-02 03:59:48
 rating:
 tags: [Electricity]
 ---
@@ -32,11 +32,11 @@ El campo eléctrico y el potencial son dos formas de describir la misma interacc
 Si el potencial depende de una sola coordenada $x$:
 
 > [!abstract] FÓRMULA
->
+> 
 > $$E_x=-\frac{dV}{dx}$$
->
+> 
 > Si el potencial solo depende de la distancia radial $r$:
->
+> 
 > $$E_r=-\frac{dV}{dr}$$
 
 En tres dimensiones, el gradiente reúne las derivadas parciales respecto a cada coordenada:
@@ -47,16 +47,16 @@ El signo negativo indica que el campo apunta hacia donde el potencial disminuye.
 
 > [!example] EJEMPLO 1 - CAMPO A PARTIR DE UN POTENCIAL LINEAL
 > Si $V(x)=60-15x$ en voltios, con $x$ en metros:
->
+> 
 > $$E_x=-\frac{d}{dx}(60-15x)=15\ \mathrm{V/m}$$
->
+> 
 > El campo es constante y apunta hacia $+x$.
 
 > [!example] EJEMPLO 2 - CAMPO DE UNA CARGA PUNTUAL
 > Partimos del potencial $V(r)=kQ/r=kQr^{-1}$.
->
+> 
 > $$E_r=-\frac{d}{dr}(kQr^{-1})=\frac{kQ}{r^2}$$
->
+> 
 > El signo de $Q$ determina si el campo es radial saliente o entrante.
 
 ## DEL CAMPO AL POTENCIAL
@@ -69,9 +69,9 @@ Necesitamos conocer un valor de referencia $V_A$. La integral de línea tiene el
 
 > [!example] EJEMPLO
 > En una región con campo uniforme $E_x=-10\ \mathrm{V/m}$, si $V(0)=5\ \mathrm V$:
->
+> 
 > $$V(3)=5-\int_0^3(-10)\,dx=35\ \mathrm V$$
->
+> 
 > El potencial crece al avanzar contra el campo.
 
 ## SUPERFICIES EQUIPOTENCIALES
@@ -79,10 +79,10 @@ Necesitamos conocer un valor de referencia $V_A$. La integral de línea tiene el
 Una superficie equipotencial contiene puntos con el mismo potencial. Desplazar una carga a lo largo de ella no requiere trabajo neto de la fuerza electrostática ($W=-q\Delta V=0$). El campo, cuando no es nulo, es perpendicular a la superficie.
 
 ```text
- V=30 V     V=20 V     V=10 V
-    |          |          |
- -->|--------->|--------->|--> E
-    |          |          |
+V=30 V     V=20 V     V=10 V
+   |          |          |
+-->|--------->|--------->|--> E
+   |          |          |
 ```
 
 Las equipotenciales de una carga puntual aislada son esferas concéntricas. Las de un campo uniforme son planos perpendiculares al campo. La superficie de un conductor en equilibrio electrostático también es equipotencial.

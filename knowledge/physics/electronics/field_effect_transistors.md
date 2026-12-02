@@ -51,12 +51,12 @@ En muchos MOSFET existe también un cuarto terminal de cuerpo o sustrato (*bulk/
 En un JFET de canal N existe una región conductora tipo N con terminales en sus extremos. Una región P forma una unión PN con el canal. La puerta controla el ancho de la zona de agotamiento mediante polarización inversa.
 
 ```text
-         puerta P
-        [  G  ]
-    +---- zona agotada ----+
- S  |      canal N         |  D
- o--+----------------------+--o
-        zona agotada
+          puerta P
+           [  G  ]
+   +---- zona agotada ----+
+S  |       canal N        |  D
+o--+----------------------+--o
+         zona agotada
 ```
 
 Al hacer la puerta más negativa respecto a la fuente, la región de agotamiento aumenta y reduce la sección conductora disponible. Si se alcanza una tensión de corte apropiada, el canal se cierra aproximadamente. En un JFET de canal P se invierten las polaridades y los portadores mayoritarios.
@@ -82,11 +82,11 @@ Existen MOSFET de **enriquecimiento** (normalmente apagados a tensión de puerta
 
 ## DIFERENCIAS ENTRE BJT, JFET Y MOSFET
 
-| PROPIEDAD | BJT | JFET | MOSFET |
-|:--|:--|:--|:--|
-| Terminal de control | Base | Puerta | Puerta |
-| Mecanismo principal | Inyección por unión | Campo de unión PN inversa | Campo a través de dieléctrico |
-| Corriente DC de entrada | Necesaria en operación normal | Fuga pequeña | Fuga pequeña |
-| Canal normal sin control | No corresponde | Generalmente conductor | Depende del tipo |
+| PROPIEDAD                | BJT                           | JFET                      | MOSFET                        |
+|:------------------------ |:----------------------------- |:------------------------- |:----------------------------- |
+| Terminal de control      | Base                          | Puerta                    | Puerta                        |
+| Mecanismo principal      | Inyección por unión           | Campo de unión PN inversa | Campo a través de dieléctrico |
+| Corriente DC de entrada  | Necesaria en operación normal | Fuga pequeña              | Fuga pequeña                  |
+| Canal normal sin control | No corresponde                | Generalmente conductor    | Depende del tipo              |
 
 La resistencia de entrada alta y las propiedades de ruido de algunos FET los hacen útiles en circuitos analógicos. Los MOSFET permiten integrar muchos interruptores en un chip, razón por la que se utilizan extensamente en lógica digital y memorias.

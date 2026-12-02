@@ -47,10 +47,10 @@ El **flujo magnético** ($\Phi_B$) mide la contribución del campo magnético qu
 Si la normal apunta en el mismo sentido que el campo, el flujo es máximo y positivo. Si apunta en sentido contrario, es negativo. Si el campo es paralelo al plano, el flujo es cero.
 
 ```text
- B ->  ->  ->  |  ->  -> normal
- B ->  ->  ->  |  ->
-               |
-            superficie
+B ->  ->  ->  |  ->  -> normal
+B ->  ->  ->  |  ->
+              |
+          superficie
 ```
 
 Para una bobina de $N$ espiras, si todas están atravesadas por el mismo flujo, el enlace total de flujo es $\Psi=N\Phi_B$. La diferencia entre flujo por espira y enlace total resulta importante en la ley de Faraday.

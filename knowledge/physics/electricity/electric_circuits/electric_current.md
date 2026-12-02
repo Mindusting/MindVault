@@ -54,11 +54,11 @@ Cuando $I$ es constante, $\Delta Q=I\Delta t$. Si cambia, la carga transferida s
 El sentido convencional se estableció antes de conocer la naturaleza de los electrones. Por ello, en el circuito externo de una pila, la corriente se representa desde el terminal positivo hacia el negativo. Los electrones se desplazan, en promedio, al contrario.
 
 ```text
-          corriente convencional ->
-       +--------- [R] ------------+
-       |                          |
-       +---- (+) fuente (-) ------+
-          <- movimiento electrones
+  corriente convencional ->
++--------- [R] ------------+
+|                          |
++---- (+) fuente (-) ------+
+  <- movimiento electrones
 ```
 
 La flecha es una referencia elegida para plantear las ecuaciones. Una intensidad negativa significa que el sentido real es el contrario, no que exista una corriente físicamente imposible.

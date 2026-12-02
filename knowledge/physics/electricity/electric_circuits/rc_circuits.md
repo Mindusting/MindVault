@@ -31,13 +31,13 @@ Un **circuito RC** combina resistencias y condensadores. Estudiaremos primero el
 ## CARGA DEL CONDENSADOR
 
 ```text
-      interruptor     R
-  +------o/ o-------[   ]-----+
-  |                           |
- (+) Vs                      ---
- (-)                         --- C
-  |                           |
-  +---------------------------+
+     interruptor     R
+ +------o/ o-------[   ]-----+
+ |                           |
+(+) Vs                      ---
+(-)                         --- C
+ |                           |
+ +---------------------------+
 ```
 
 Supongamos que inicialmente $v_C(0)=0$ y en $t=0$ se cierra el interruptor. Por la ley de mallas:
@@ -68,13 +68,13 @@ La solución de esta ecuación diferencial es una exponencial. Al inicio toda la
 
 ### INTERPRETACIÓN DE LA CONSTANTE DE TIEMPO
 
-| TIEMPO | TENSIÓN DE CARGA RESPECTO AL FINAL | CORRIENTE RESPECTO A LA INICIAL |
-|:--|--:|--:|
-| $0$ | 0 % | 100 % |
-| $\tau$ | 63.2 % | 36.8 % |
-| $2\tau$ | 86.5 % | 13.5 % |
-| $3\tau$ | 95.0 % | 5.0 % |
-| $5\tau$ | 99.3 % | 0.7 % |
+| TIEMPO  | TENSIÓN DE CARGA RESPECTO AL FINAL | CORRIENTE RESPECTO A LA INICIAL |
+|:------- | ----------------------------------:| -------------------------------:|
+| $0$     |                                0 % |                           100 % |
+| $\tau$  |                             63.2 % |                          36.8 % |
+| $2\tau$ |                             86.5 % |                          13.5 % |
+| $3\tau$ |                             95.0 % |                           5.0 % |
+| $5\tau$ |                             99.3 % |                           0.7 % |
 
 ```mermaid
 xychart

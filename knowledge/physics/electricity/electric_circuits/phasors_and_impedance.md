@@ -45,10 +45,10 @@ La **impedancia** $\underline Z$ relaciona los fasores de tensión y corriente:
 > 
 > $R$ es la parte real, $X$ la reactancia con signo; ambas en ohmios.
 
-| COMPONENTE | IMPEDANCIA |
-|:--|:--|
-| Resistencia | $\underline Z_R=R$ |
-| Bobina | $\underline Z_L=j\omega L=jX_L$ |
+| COMPONENTE  | IMPEDANCIA                           |
+|:----------- |:------------------------------------ |
+| Resistencia | $\underline Z_R=R$                   |
+| Bobina      | $\underline Z_L=j\omega L=jX_L$      |
 | Condensador | $\underline Z_C=1/(j\omega C)=-jX_C$ |
 
 ¿Por qué aparece $j$? Una derivada de $e^{j\omega t}$ equivale a multiplicar por $j\omega$. En una bobina $v=L\,di/dt$ se transforma en $\underline V=j\omega L\underline I$. En un condensador $i=C\,dv/dt$ se transforma en $\underline I=j\omega C\underline V$.

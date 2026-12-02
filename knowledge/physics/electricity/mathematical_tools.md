@@ -92,32 +92,32 @@ Cuando se conoce la aportación de cada parte de un objeto, una integral permite
 >     return sum(f(a + (i + 0.5) * dx) * dx
 >                for i in range(steps))
 >
-> print(integrate(lambda x: x, 0, 2))  # Aproximadamente 2
+> print(integrate(lambda x: x, 0, 2)) # Aproximadamente 2
 > ```
 
 ### TIPOS DE INTEGRACIÓN
 
-| NOTACIÓN | QUÉ SE RECORRE |
-|:--|:--|
-| $\int_C f\,dl$ | Una línea o trayectoria |
-| $\int_S f\,dA$ | Una superficie |
-| $\int_{\mathcal V} f\,d\mathcal V$ | Un volumen |
-| $\oint_C$ | Una trayectoria cerrada |
-| $\oint_S$ | Una superficie cerrada (según el contexto) |
+| NOTACIÓN                           | QUÉ SE RECORRE                             |
+|:---------------------------------- |:------------------------------------------ |
+| $\int_C f\,dl$                     | Una línea o trayectoria                    |
+| $\int_S f\,dA$                     | Una superficie                             |
+| $\int_{\mathcal V} f\,d\mathcal V$ | Un volumen                                 |
+| $\oint_C$                          | Una trayectoria cerrada                    |
+| $\oint_S$                          | Una superficie cerrada (según el contexto) |
 
 En una superficie, $d\vec{A}=\hat{n}\,dA$ representa un trozo de área con una normal perpendicular. En una superficie cerrada se elige la normal hacia fuera. En una curva, $d\vec{l}$ es un desplazamiento tangente a ella.
 
 ## UNIDADES Y CONVERSIONES
 
-| PREFIJO | SÍMBOLO | FACTOR |
-|:--|:--:|--:|
-| Pico | p | $10^{-12}$ |
-| Nano | n | $10^{-9}$ |
-| Micro | $\mu$ | $10^{-6}$ |
-| Mili | m | $10^{-3}$ |
-| Kilo | k | $10^3$ |
-| Mega | M | $10^6$ |
-| Giga | G | $10^9$ |
+| PREFIJO | SÍMBOLO |     FACTOR |
+|:------- |:-------:| ----------:|
+| Pico    |    p    | $10^{-12}$ |
+| Nano    |    n    |  $10^{-9}$ |
+| Micro   |  $\mu$  |  $10^{-6}$ |
+| Mili    |    m    |  $10^{-3}$ |
+| Kilo    |    k    |     $10^3$ |
+| Mega    |    M    |     $10^6$ |
+| Giga    |    G    |     $10^9$ |
 
 La intensidad de corriente $I$ es la carga que atraviesa una sección por unidad de tiempo: $I=dQ/dt$. Si es constante, $Q=I\Delta t$. Por tanto, $1\ \mathrm{C}=1\ \mathrm{A\cdot s}$.
 

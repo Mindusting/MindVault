@@ -31,10 +31,10 @@ Un **transistor de unión bipolar** (*Bipolar Junction Transistor*, BJT) es un d
 Sus tres regiones semiconductoras forman dos uniones PN. Según el orden de las regiones, se distingue entre **NPN** y **PNP**.
 
 ```text
- NPN                         PNP
- E      B       C            E       B       C
- [ N ] [ P ] [ N ]           [ P ] [ N ] [ P ]
-       fina                         fina
+NPN                         PNP
+E      B       C            E       B       C
+[ N ] [ P ] [ N ]           [ P ] [ N ] [ P ]
+      fina                        fina
 ```
 
 El dibujo muestra el orden de regiones, no sus proporciones reales. Un BJT no equivale simplemente a dos diodos conectados: la geometría, el dopaje y la base delgada permiten que los portadores inyectados por una unión lleguen a la otra.
@@ -75,11 +75,11 @@ La ganancia no es constante universal. Depende de la unidad fabricada, corriente
 
 ## REGIONES DE FUNCIONAMIENTO
 
-| REGIÓN | UNIÓN BE | UNIÓN BC | APLICACIÓN HABITUAL |
-|:--|:--|:--|:--|
-| Corte | Sin polarización directa apreciable | Habitualmente inversa | Interruptor abierto aproximado |
-| Activa directa | Directa | Inversa | Amplificación |
-| Saturación | Directa | Directa | Interruptor cerrado aproximado |
+| REGIÓN         | UNIÓN BE                            | UNIÓN BC              | APLICACIÓN HABITUAL            |
+|:-------------- |:----------------------------------- |:--------------------- |:------------------------------ |
+| Corte          | Sin polarización directa apreciable | Habitualmente inversa | Interruptor abierto aproximado |
+| Activa directa | Directa                             | Inversa               | Amplificación                  |
+| Saturación     | Directa                             | Directa               | Interruptor cerrado aproximado |
 
 Existe también la región activa inversa, menos habitual. En corte todavía puede haber fugas. En saturación queda una pequeña tensión colector-emisor, dependiente de la corriente y del componente; no equivale a un cortocircuito ideal.
 
@@ -88,15 +88,15 @@ Existe también la región activa inversa, menos habitual. En corte todavía pue
 Considérese un NPN con emisor a tierra, colector conectado a una carga resistiva hacia una fuente y base controlada mediante una resistencia.
 
 ```text
-       Vcc
-        |
-       [Rc]
-        |
-        C
- Vin-[Rb]-B  NPN
-        E
-        |
-       GND
+      Vcc
+       |
+      [Rc]
+       |
+       C
+Vin-[Rb]-B  NPN
+       E
+       |
+      GND
 ```
 
 Con una entrada baja, el transistor está aproximadamente en corte; la tensión de colector se aproxima a $V_{CC}$. Con una entrada suficientemente alta, la corriente de base puede llevar al transistor a saturación y el colector queda a una tensión baja. Esto produce una salida inversora.

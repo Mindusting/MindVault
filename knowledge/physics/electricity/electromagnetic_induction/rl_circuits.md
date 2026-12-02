@@ -28,7 +28,7 @@ Un **circuito RL** (también denominado LR) está formado por una resistencia $R
 
 ```text
    interruptor   R        L
- +----o/ o----[ R ]----))))))---+
+ +----o/ o----[ R ]----))))))--+
  |                             |
  +                             |
 [Vs]                           |
@@ -63,13 +63,13 @@ Al principio, si la corriente era cero, la tensión recae completamente en el in
 
 ### EVOLUCIÓN DE LA CORRIENTE
 
-| TIEMPO | FRACCIÓN DE LA CORRIENTE FINAL |
-|:--|--:|
-| $0$ | 0 % |
-| $\tau$ | 63.2 % |
-| $2\tau$ | 86.5 % |
-| $3\tau$ | 95.0 % |
-| $5\tau$ | 99.3 % |
+| TIEMPO  | FRACCIÓN DE LA CORRIENTE FINAL |
+|:------- | ------------------------------:|
+| $0$     |                            0 % |
+| $\tau$  |                         63.2 % |
+| $2\tau$ |                         86.5 % |
+| $3\tau$ |                         95.0 % |
+| $5\tau$ |                         99.3 % |
 
 ```mermaid
 xychart

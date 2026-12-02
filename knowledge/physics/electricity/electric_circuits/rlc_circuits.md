@@ -34,10 +34,10 @@ En esta nota se estudian componentes ideales alimentados por una fuente sinusoid
 ## CIRCUITO RLC EN SERIE
 
 ```text
-          R          L         C
-  +-----[   ]------(coil)------| |-----+
-  |                                    |
-  +----------- fuente AC --------------+
+        R          L          C
++-----[   ]------(coil)------| |-----+
+|                                    |
++----------- fuente AC --------------+
 ```
 
 Todos los elementos llevan la misma corriente. La tensión total es la suma fasorial de las tensiones individuales. Tomando la corriente como referencia, $V_R=IR$ está en fase, $V_L=IX_L$ se adelanta 90 grados y $V_C=IX_C$ se retrasa 90 grados.
@@ -89,11 +89,11 @@ En serie, $Z=R$ en resonancia y, para una fuente de tensión fija y $R>0$, la co
 ## CIRCUITO RLC EN PARALELO
 
 ```text
-      +--------+--------+--------+
-      |        |        |        |
-     AC       [R]     (coil)    | | C
-      |        |        L        |
-      +--------+--------+--------+
+ +--------+--------+--------+
+ |        |        |        |
+AC       [R]     (coil)    | | C
+ |        |        L        |
+  +--------+--------+--------+
 ```
 
 Las tres ramas tienen la misma tensión. La corriente resistiva está en fase con ella, la inductiva se retrasa 90 grados y la capacitiva se adelanta 90 grados. Tomando la tensión como referencia:
@@ -127,12 +127,12 @@ El desfase de la corriente total respecto a la tensión es $\operatorname{atan2}
 
 Para tres ramas ideales separadas, la resonancia se produce también en $X_L=X_C$. Las corrientes reactivas se compensan y la corriente suministrada por la fuente alcanza su mínimo $V_{\mathrm{ef}}/R$. La impedancia vista por la fuente alcanza su máximo $R$.
 
-| PROPIEDAD | SERIE | PARALELO (RAMAS IDEALES) |
-|:--|:--|:--|
-| Magnitud común | Corriente | Tensión |
-| En resonancia | Corriente de fuente máxima | Corriente de fuente mínima |
-| Impedancia en resonancia | Mínima | Máxima |
-| Potencia media | $I_{\mathrm{ef}}^2R$ | $V_{\mathrm{ef}}^2/R$ |
+| PROPIEDAD                | SERIE                      | PARALELO (RAMAS IDEALES)   |
+|:------------------------ |:-------------------------- |:-------------------------- |
+| Magnitud común           | Corriente                  | Tensión                    |
+| En resonancia            | Corriente de fuente máxima | Corriente de fuente mínima |
+| Impedancia en resonancia | Mínima                     | Máxima                     |
+| Potencia media           | $I_{\mathrm{ef}}^2R$       | $V_{\mathrm{ef}}^2/R$      |
 
 ## APLICACIONES
 
@@ -155,8 +155,8 @@ Cuando la carga es máxima, la energía es eléctrica y la corriente nula. Un cu
 En una asociación RL serie basta omitir $X_C$; en una RC serie, omitir $X_L$. No se debe sustituir $C=0$ en $X_C=1/(\omega C)$, pues eso representaría un condensador de capacitancia nula, no un elemento ausente.
 
 | CIRCUITO | MAGNITUD DE IMPEDANCIA | DESFASE $\delta$ DE TENSIÓN RESPECTO A CORRIENTE |
-|:--|:--|:--|
-| RL serie | $\sqrt{R^2+X_L^2}$ | $\arctan(X_L/R)$ |
-| RC serie | $\sqrt{R^2+X_C^2}$ | $-\arctan(X_C/R)$ |
+|:-------- |:---------------------- |:------------------------------------------------ |
+| RL serie | $\sqrt{R^2+X_L^2}$     | $\arctan(X_L/R)$                                 |
+| RC serie | $\sqrt{R^2+X_C^2}$     | $-\arctan(X_C/R)$                                |
 
 Para $R>0$, la corriente de un RL serie se retrasa entre 0 y 90 grados, y la de un RC serie se adelanta entre 0 y 90 grados. Si se duplica la amplitud de la fuente a frecuencia fija, la corriente se duplica en cualquier circuito RLC lineal; la impedancia no cambia. Si se duplica la frecuencia, $X_L$ se duplica y $X_C$ se reduce a la mitad, pero la corriente total no tiene por qué seguir ninguno de esos dos factores, pues depende de la impedancia completa.

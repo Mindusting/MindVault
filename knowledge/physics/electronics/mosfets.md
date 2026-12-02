@@ -36,16 +36,16 @@ La puerta y el semiconductor forman una estructura semejante a un condensador. A
 En un nMOS idealizado, dos regiones fuertemente dopadas tipo N forman fuente y drenador sobre un sustrato tipo P. Encima de la zona que las separa se coloca el dieléctrico y la puerta.
 
 ```text
-             G (puerta)
-             =========
-             aislante
-       S                 D
-       |                 |
-     [ N+ ]           [ N+ ]
-     +---------------------+
-     |     sustrato P      |
-     +---------------------+
-               B
+       G (puerta)
+       ==========
+        aislante
+  S                 D
+  |                 |
+[ N+ ]           [ N+ ]
++---------------------+
+|     sustrato P      |
++---------------------+
+          B
 ```
 
 ### SIN TENSIÓN DE PUERTA SUFICIENTE
@@ -57,14 +57,14 @@ Las regiones N+ están separadas por material P y no existe un canal de inversi�
 Al aplicar una tensión positiva a la puerta respecto a la fuente y el cuerpo, el campo repele huecos de la zona próxima a la superficie y atrae electrones. Si la tensión supera suficientemente el umbral, se forma un canal de inversión de tipo N que conecta fuente y drenador.
 
 ```text
-           G (+)
-           =======
-           aislante
-     S                 D (+)
-   [ N+ ]============= [ N+ ]
-   +----- canal N ---------+
-   |      sustrato P       |
-   +-----------------------+
+         G (+)
+        ========
+        aislante
+  S                 D (+)
+[ N+ ]=============[ N+ ]
++----- canal N ---------+
+|      sustrato P       |
++-----------------------+
 ```
 
 Una diferencia de potencial $V_{DS}>0$ permite el flujo de corriente convencional de drenador a fuente; los electrones se desplazan en sentido contrario. La magnitud de $V_{GS}$ controla la densidad de carga del canal.
@@ -73,11 +73,11 @@ Una diferencia de potencial $V_{DS}>0$ permite el flujo de corriente convenciona
 
 Para un nMOS de enriquecimiento, suponiendo cuerpo conectado a fuente, modelo de canal largo y $V_{DS}\ge0$:
 
-| REGIÓN | CONDICIÓN IDEALIZADA | COMPORTAMIENTO |
-|:--|:--|:--|
-| Corte | $V_{GS}\le V_{th}$ | Corriente de canal despreciable en el modelo ideal |
-| Lineal o triodo | $V_{GS}>V_{th}$ y $0\le V_{DS}<V_{GS}-V_{th}$ | Conducción aproximadamente resistiva para $V_{DS}$ pequeño |
-| Saturación | $V_{GS}>V_{th}$ y $V_{DS}\ge V_{GS}-V_{th}$ | Corriente controlada principalmente por la tensión de puerta |
+| REGIÓN          | CONDICIÓN IDEALIZADA                          | COMPORTAMIENTO                                               |
+|:--------------- |:--------------------------------------------- |:------------------------------------------------------------ |
+| Corte           | $V_{GS}\le V_{th}$                            | Corriente de canal despreciable en el modelo ideal           |
+| Lineal o triodo | $V_{GS}>V_{th}$ y $0\le V_{DS}<V_{GS}-V_{th}$ | Conducción aproximadamente resistiva para $V_{DS}$ pequeño   |
+| Saturación      | $V_{GS}>V_{th}$ y $V_{DS}\ge V_{GS}-V_{th}$   | Corriente controlada principalmente por la tensión de puerta |
 
 En saturación se produce un estrechamiento del canal cerca del drenador, pero sigue existiendo corriente: los portadores atraviesan esa región por acción del campo.
 
@@ -115,15 +115,15 @@ En saturación se produce un estrechamiento del canal cerca del drenador, pero s
 Un pMOS de enriquecimiento utiliza un canal de huecos y opera con polaridades opuestas. Se activa al hacer la puerta suficientemente negativa respecto a su fuente. En lógica digital, la tecnología **CMOS** combina nMOS y pMOS.
 
 ```text
-             VDD
-              |
-           [ pMOS ] <- A
-              |
-              +-------- Y
-              |
-           [ nMOS ] <- A
-              |
-             GND
+  VDD
+   |
+[ pMOS ] <- A
+   |
+   +-------- Y
+   |
+[ nMOS ] <- A
+   |
+  GND
 ```
 
 En un inversor CMOS ideal, entrada baja activa el pMOS y desactiva el nMOS, de modo que la salida es alta. Entrada alta activa el nMOS y desactiva el pMOS, por lo que la salida es baja. La puerta NAND CMOS amplía esta idea con redes de transistores en serie y paralelo; véase [Transistores CMOS y puerta NAND](../../computer_science/binary/logic/cmos_nand.md).

@@ -34,15 +34,15 @@ La palabra "dinámica" indica que los estados deben restaurarse periódicamente.
 ## CELDA 1T1C
 
 ```text
-              linea de bit (BL)
-                      |
-                   [ MOS ] <--- linea de palabra (WL)
-                      |
-                      o nodo de almacenamiento
-                      |
-                     | | C
-                      |
-                  referencia
+linea de bit (BL)
+        |
+     [ MOS ] <--- linea de palabra (WL)
+        |
+        o nodo de almacenamiento
+        |
+       | | C
+        |
+    referencia
 ```
 
 - **Condensador:** almacena el estado mediante la tensión de su nodo respecto a la placa de referencia.

@@ -43,20 +43,20 @@ Para una espira observada de frente:
 - Campo inducido entrante (alejándose del observador): corriente horaria.
 
 ```text
-        CAMPO SALIENTE         CAMPO ENTRANTE
-        . . . . .              x x x x x
-        corriente              corriente
-        antihoraria            horaria
+CAMPO SALIENTE         CAMPO ENTRANTE
+. . . . .              x x x x x
+corriente              corriente
+antihoraria            horaria
 ```
 
 Los puntos representan un vector que sale de la página; las letras `x` representan uno que entra.
 
-| CAMPO EXTERNO | VARIACIÓN DEL MÓDULO | CAMPO INDUCIDO | CORRIENTE |
-|:--|:--|:--|:--|
-| Entrante | Aumenta | Saliente | Antihoraria |
-| Entrante | Disminuye | Entrante | Horaria |
-| Saliente | Aumenta | Entrante | Horaria |
-| Saliente | Disminuye | Saliente | Antihoraria |
+| CAMPO EXTERNO | VARIACIÓN DEL MÓDULO | CAMPO INDUCIDO | CORRIENTE   |
+|:------------- |:-------------------- |:-------------- |:----------- |
+| Entrante      | Aumenta              | Saliente       | Antihoraria |
+| Entrante      | Disminuye            | Entrante       | Horaria     |
+| Saliente      | Aumenta              | Entrante       | Horaria     |
+| Saliente      | Disminuye            | Saliente       | Antihoraria |
 
 La tabla supone una espira fija, observada de frente, sin otras fuentes de corriente, y un campo externo perpendicular a su plano.
 

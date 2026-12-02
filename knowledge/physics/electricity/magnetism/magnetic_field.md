@@ -49,11 +49,11 @@ El gauss (G) es otra unidad de campo magnético: $1\ \mathrm G=10^{-4}\ \mathrm 
 Las líneas de campo indican la dirección tangente a $\vec B$ y su intensidad relativa. Fuera de un imán van del polo norte al sur; dentro regresan del sur al norte, formando lazos. No se cruzan en puntos donde el campo está definido y no es nulo.
 
 ```text
-   /------->-------\
-  /                 \
- [ N <------------ S ]
-  \                 /
-   \------->-------/
+  /------->-------\
+ /                 \
+[ N <------------ S ]
+ \                 /
+  \------->-------/
 ```
 
 ## CORRIENTE ELÉCTRICA Y CAMPO MAGNÉTICO

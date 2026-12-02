@@ -29,11 +29,11 @@ tags: [Electricity]
 Un **condensador** (*capacitor*) está formado por dos conductores, denominados armaduras, separados por un medio aislante llamado **dieléctrico**. Al conectar una fuente, esta extrae electrones de una armadura y los deposita en la otra. Así aparecen cargas $+Q$ y $-Q$ y un campo eléctrico entre ellas.
 
 ```text
-        armaduras
-           +Q -Q
-     ----- |  | -----
-           |  |
-          aislante
+    armaduras
+      +Q -Q
+----- |  | -----
+      |  |
+    aislante
 ```
 
 La carga neta del conjunto puede seguir siendo cero; decir que almacena una carga $Q$ se refiere a la magnitud de la carga de una armadura. La **capacitancia** mide cuánta carga se separa por cada voltio de diferencia de potencial.

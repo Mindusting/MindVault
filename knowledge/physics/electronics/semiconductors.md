@@ -34,14 +34,14 @@ Un **semiconductor** es un material cuya estructura electrónica permite control
 En un sólido cristalino, las interacciones entre muchos átomos producen conjuntos de estados energéticos permitidos llamados **bandas**. La banda de valencia contiene estados ligados relevantes para los enlaces; la banda de conducción contiene estados que permiten el transporte de electrones. Entre ambas puede existir una **banda prohibida** de energía $E_g$.
 
 ```text
- Energia ^
-         |
-         |   banda de conduccion
-         |  =====================
-         |           Eg
-         |  =====================
-         |   banda de valencia
-         +------------------------
+Energia ^
+        |
+        |   banda de conduccion
+        |  =====================
+        |           Eg
+        |  =====================
+        |   banda de valencia
+        +------------------------
 ```
 
 En un semiconductor intrínseco ideal a temperatura muy baja, la banda de valencia está llena y la de conducción vacía. La energía térmica o la absorción de fotones pueden excitar electrones hacia la banda de conducción. La banda prohibida del silicio cerca de temperatura ambiente es aproximadamente 1.12 eV; su valor depende de la temperatura.
@@ -51,10 +51,10 @@ En un semiconductor intrínseco ideal a temperatura muy baja, la banda de valenc
 Cuando un electrón abandona un estado ocupado de la banda de valencia, deja una ausencia denominada **hueco**. Otros electrones pueden ocupar esa vacante, haciendo que la ausencia se desplace como un portador efectivo de carga positiva.
 
 ```text
- Movimiento de electrones de valencia:  <-
- [ e ][ e ][   ][ e ][ e ]
- [ e ][ e ][ e ][   ][ e ]
- Movimiento efectivo del hueco:          ->
+Movimiento de electrones de valencia: <-
+[ e ][ e ][   ][ e ][ e ]
+[ e ][ e ][ e ][   ][ e ]
+Movimiento efectivo del hueco:        ->
 ```
 
 En un semiconductor intrínseco se generan electrones y huecos en pares. Un electrón y un hueco pueden recombinarse, liberando energía, por ejemplo, en forma de calor o luz según el material y el proceso.
@@ -89,9 +89,9 @@ El **dopaje** consiste en introducir cantidades controladas de otros átomos par
 Al poner en contacto una región P con una N, parte de los electrones se difunde hacia P y parte de los huecos hacia N, recombinándose cerca de la unión. Quedan iones dopantes inmóviles: aceptores negativos en P y donadores positivos en N. Se forma una **región de agotamiento** (o de deplexión) con pocos portadores móviles y un campo eléctrico interno que se opone a la difusión adicional.
 
 ```text
-   region P       agotamiento        region N
- huecos (+)      - - - | + + +     electrones (-)
-                       <--- E
+  region P       agotamiento        region N
+huecos (+)      - - - | + + +     electrones (-)
+                      <--- E
 ```
 
 En equilibrio no hay corriente neta: el transporte por difusión y por el campo interno se compensan.
@@ -104,10 +104,10 @@ Si se aplica una tensión positiva a P respecto a N, disminuye la barrera de la 
 
 Si P está a potencial negativo respecto a N, aumenta la barrera y se ensancha la región de agotamiento. Solo circula normalmente una pequeña corriente de fuga hasta que se alcanza una condición de ruptura, dependiente del dispositivo.
 
-| POLARIZACIÓN | CONEXIÓN EXTERNA | COMPORTAMIENTO |
-|:--|:--|:--|
-| Directa | P a +, N a - | Mayor conducción |
-| Inversa | P a -, N a + | Corriente pequeña antes de ruptura |
+| POLARIZACIÓN | CONEXIÓN EXTERNA | COMPORTAMIENTO                     |
+|:------------ |:---------------- |:---------------------------------- |
+| Directa      | P a +, N a -     | Mayor conducción                   |
+| Inversa      | P a -, N a +     | Corriente pequeña antes de ruptura |
 
 La corriente directa de un diodo no es proporcional a la tensión: no es una resistencia óhmica. En un modelo idealizado puede escribirse $I=I_s(e^{V/(n_d V_T)}-1)$, donde $V_T=k_B T/e$, $I_s$ es la corriente de saturación y $n_d$ el factor de idealidad. El valor de tensión directa depende de la corriente y la temperatura; no existe un umbral universal exacto de 0.7 V.
 

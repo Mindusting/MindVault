@@ -94,20 +94,20 @@ La potencia absorbida por una resistencia es $P=VI$. Sustituyendo la ley de Ohm 
 
 En una resistencia de cuatro bandas, las dos primeras representan cifras significativas, la tercera el multiplicador y la cuarta la tolerancia.
 
-| COLOR | CIFRA | MULTIPLICADOR |
-|:--|--:|--:|
-| Negro | 0 | $10^0$ |
-| Marrón | 1 | $10^1$ |
-| Rojo | 2 | $10^2$ |
-| Naranja | 3 | $10^3$ |
-| Amarillo | 4 | $10^4$ |
-| Verde | 5 | $10^5$ |
-| Azul | 6 | $10^6$ |
-| Violeta | 7 | $10^7$ |
-| Gris | 8 | $10^8$ |
-| Blanco | 9 | $10^9$ |
-| Oro | - | $10^{-1}$ |
-| Plata | - | $10^{-2}$ |
+| COLOR    | CIFRA | MULTIPLICADOR |
+|:-------- | -----:| -------------:|
+| Negro    |     0 |        $10^0$ |
+| Marrón   |     1 |        $10^1$ |
+| Rojo     |     2 |        $10^2$ |
+| Naranja  |     3 |        $10^3$ |
+| Amarillo |     4 |        $10^4$ |
+| Verde    |     5 |        $10^5$ |
+| Azul     |     6 |        $10^6$ |
+| Violeta  |     7 |        $10^7$ |
+| Gris     |     8 |        $10^8$ |
+| Blanco   |     9 |        $10^9$ |
+| Oro      |     - |     $10^{-1}$ |
+| Plata    |     - |     $10^{-2}$ |
 
 Como cuarta banda, oro indica tolerancia de $\pm5\%$ y plata de $\pm10\%$; marrón indica $\pm1\%$ y rojo $\pm2\%$. En resistencias de cinco bandas suelen emplearse tres cifras significativas.
 

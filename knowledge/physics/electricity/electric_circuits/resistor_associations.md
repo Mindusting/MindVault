@@ -32,7 +32,7 @@ Dos resistencias están en serie si comparten un nodo sin otras ramas conectadas
 
 ```text
 A ----[ R1 ]----[ R2 ]----[ R3 ]---- B
-                   I ->
+                 I ->
 ```
 
 La tensión total es la suma de las caídas:

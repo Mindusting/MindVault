@@ -68,12 +68,12 @@ Cuando se introduce la espira en un campo magnético uniforme, las fuerzas sobre
 Un **solenoide** es una bobina alargada con muchas espiras próximas enrolladas en forma de hélice. Las contribuciones magnéticas de las espiras se refuerzan en el interior.
 
 ```text
-      campo exterior (retorno)
-    <--------------------------
-   /   ))))))))))))))))))))    \
-  |    -------------------->    |
-   \   ))))))))))))))))))))    /
-    <--------------------------
+    campo exterior (retorno)
+  <--------------------------
+ /   ))))))))))))))))))))    \
+|    -------------------->    |
+ \   ))))))))))))))))))))    /
+  <--------------------------
 ```
 
 > [!abstract] FÓRMULA

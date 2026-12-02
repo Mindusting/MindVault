@@ -29,13 +29,13 @@ Una **onda electromagnética** es una perturbación de los campos eléctrico y m
 
 ## PROPIEDADES DE UNA ONDA PERIÓDICA
 
-| MAGNITUD | SÍMBOLO | SIGNIFICADO | UNIDAD |
-|:--|:--:|:--|:--:|
-| Longitud de onda | $\lambda$ | Distancia entre puntos consecutivos de igual fase | m |
-| Frecuencia | $f$ | Número de ciclos por segundo | Hz |
-| Periodo | $T$ | Tiempo que dura un ciclo | s |
-| Amplitud eléctrica | $E_0$ | Máximo módulo del campo eléctrico sinusoidal | V/m |
-| Amplitud magnética | $B_0$ | Máximo módulo del campo magnético sinusoidal | T |
+| MAGNITUD           |  SÍMBOLO  | SIGNIFICADO                                       | UNIDAD |
+|:------------------ |:---------:|:------------------------------------------------- |:------:|
+| Longitud de onda   | $\lambda$ | Distancia entre puntos consecutivos de igual fase |   m    |
+| Frecuencia         |    $f$    | Número de ciclos por segundo                      |   Hz   |
+| Periodo            |    $T$    | Tiempo que dura un ciclo                          |   s    |
+| Amplitud eléctrica |   $E_0$   | Máximo módulo del campo eléctrico sinusoidal      |  V/m   |
+| Amplitud magnética |   $B_0$   | Máximo módulo del campo magnético sinusoidal      |   T    |
 
 > [!abstract] FÓRMULAS
 > 
@@ -60,12 +60,12 @@ Aquí $k=2\pi/\lambda$ es el número de onda (rad/m), no la constante de Coulomb
 Ambos campos oscilan con la misma frecuencia y fase; son máximos y nulos en los mismos puntos e instantes. Se cumple $E_0=cB_0$ en el vacío. Son ondas transversales porque la oscilación de los campos es perpendicular a la dirección de propagación.
 
 ```text
-          E (+y)
-          ^
-          |
-          +-------> propagacion (+x)
-         /
-        B (+z, sale del plano xy)
+  E (+y)
+  ^
+  |
+  +-------> propagacion (+x)
+ /
+B (+z, sale del plano xy)
 ```
 
 La dirección de propagación coincide con la del producto vectorial $\vec E\times\vec B$.

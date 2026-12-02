@@ -28,11 +28,11 @@ tags: [Electricity]
 Un **transformador** es un dispositivo que transfiere energía eléctrica entre circuitos por inducción electromagnética. Habitualmente consta de dos bobinas acopladas mediante un núcleo magnético. La bobina conectada a la fuente es el **primario** y la que alimenta la carga es el **secundario**.
 
 ```text
-      primario       nucleo       secundario
-        Np        +==========+        Ns
-    o---)))       |          |       (((---o
-    o---)))       |          |       (((---o
-                  +==========+
+  primario       nucleo       secundario
+    Np        +==========+        Ns
+o---)))       |          |       (((---o
+o---)))       |          |       (((---o
+              +==========+
 ```
 
 Al circular corriente alterna por el primario, aparece un flujo magnético variable que atraviesa las espiras del secundario. Según Faraday, se induce en ellas una fuerza electromotriz. El núcleo ayuda a guiar el flujo y a que una gran parte sea común a ambos devanados.
