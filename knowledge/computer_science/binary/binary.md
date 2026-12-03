@@ -4,7 +4,7 @@ author: Mindusting
 corrected: false
 creationDate: 2026-11-23 02:34:25
 headerFile: true
-modificationDate: 2026-12-02 04:27:00
+modificationDate: 2026-12-03 05:44:55
 rating: 
 tags: [Binary]
 ---
@@ -59,6 +59,7 @@ Esta sección estudia **cómo se representa la información** y **cómo se const
 - [Puertas lógicas y tablas de verdad](logic/logic_gates.md).
 - [Transistores, CMOS y construcción de NAND](logic/cmos_nand.md).
 - [Construir otras puertas utilizando NAND](logic/nand_composition.md).
+- [Implementación física y optimización de puertas lógicas](logic/physical_logic_gates.md): equivalencia lógica, transistores redundantes y síntesis.
 
 ### COMPONENTES COMBINACIONALES
 

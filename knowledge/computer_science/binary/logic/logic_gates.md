@@ -4,7 +4,7 @@ author: Mindusting
 corrected: false
 creationDate: 2026-11-24 04:29:24
 headerFile: false
-modificationDate: 2026-12-01 09:12:29
+modificationDate: 2026-12-03 05:45:54
 rating: 
 tags: [Binary, DigitalLogic]
 ---
@@ -15,6 +15,7 @@ tags: [Binary, DigitalLogic]
 > - [Álgebra de Boole](boolean_algebra.md)
 > - [NAND en CMOS](cmos_nand.md)
 > - [Crear otras puertas con NAND](nand_composition.md)
+> - [Implementación física y optimización de puertas lógicas](physical_logic_gates.md)
 
 > [!important] CONCEPTOS IMPORTANTES
 > - Una puerta lógica transforma una o más entradas binarias en una salida.

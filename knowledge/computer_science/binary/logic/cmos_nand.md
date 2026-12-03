@@ -4,7 +4,7 @@ author: Mindusting
 corrected: false
 creationDate: 2026-11-24 04:29:24
 headerFile: false
-modificationDate: 2026-12-02 03:43:35
+modificationDate: 2026-12-03 05:46:07
 rating: 
 tags: [Binary, DigitalLogic]
 ---
@@ -18,6 +18,7 @@ tags: [Binary, DigitalLogic]
 > [!seealso]- MIRA TAMBIÉN
 > - [Puertas lógicas](logic_gates.md)
 > - [Otras puertas con NAND](nand_composition.md)
+> - [Implementación física y optimización de puertas lógicas](physical_logic_gates.md)
 
 > [!important] CONCEPTOS IMPORTANTES
 > - Un transistor MOSFET puede funcionar como un **interruptor controlado eléctricamente**.
@@ -54,6 +55,9 @@ Un **inversor** utiliza normalmente **un pMOS arriba** (hacia $V_{DD}$, alimenta
 
 - Si `A=0`, conduce el pMOS y no el nMOS: la salida se conecta a VDD y vale `1`.
 - Si `A=1`, no conduce el pMOS y sí el nMOS: la salida se conecta a GND y vale `0`.
+
+> [!note] NOTA
+> Una NAND CMOS con sus dos entradas unidas también actúa como inversor, pero conserva cuatro transistores si se utiliza una puerta ya fabricada. El inversor CMOS diseñado directamente necesita solo dos. Esta diferencia se desarrolla en [Implementación física de puertas lógicas](physical_logic_gates.md).
 
 ## NAND CMOS DE DOS ENTRADAS
 

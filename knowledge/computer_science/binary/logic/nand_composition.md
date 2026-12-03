@@ -5,7 +5,7 @@ corrected: false
 creationDate: 2026-11-24 04:29:24
 cssclasses: center-mermaid
 headerFile: false
-modificationDate: 2026-12-02 06:38:39
+modificationDate: 2026-12-03 05:45:19
 rating: 
 tags: [Binary, DigitalLogic]
 ---
@@ -15,6 +15,7 @@ tags: [Binary, DigitalLogic]
 > [!seealso]- MIRA TAMBIÉN
 > - [Álgebra de Boole](boolean_algebra.md)
 > - [NAND con transistores](cmos_nand.md)
+> - [Implementación física y optimización de puertas lógicas](physical_logic_gates.md)
 > - [Multiplexadores](../components/multiplexers_demultiplexers.md)
 
 > [!important] CONCEPTOS IMPORTANTES
@@ -53,6 +54,11 @@ flowchart LR
     A --> nand
     A --> nand --> O
 ```
+
+La equivalencia se obtiene por la ley de idempotencia: $N(A,A)=\overline{A\land A}=\overline A$.
+
+> [!note] NOTA
+> Esta construcción es útil si solo disponemos de NAND. En CMOS estático, una NAND de dos entradas tiene cuatro transistores y una NOT tiene dos; la universalidad de NAND no obliga a utilizar la primera como implementación física de la segunda. Véase [Implementación física de puertas lógicas](physical_logic_gates.md).
 
 ## AND CON DOS NAND
 

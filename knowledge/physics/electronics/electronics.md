@@ -4,7 +4,7 @@ author: Mindusting
 corrected: false
 creationDate: 2026-12-01 06:04:00
 headerFile: true
-modificationDate: 2026-12-01 07:07:52
+modificationDate: 2026-12-03 05:22:48
 rating:
 tags: [Electronics]
 ---
@@ -36,6 +36,7 @@ La **electrónica** estudia dispositivos y circuitos capaces de controlar señal
 ## APLICACIONES EN INFORMÁTICA
 
 - [Transistores CMOS y puerta NAND](../../computer_science/binary/logic/cmos_nand.md)
+- [Implementación física y optimización de puertas lógicas](../../computer_science/binary/logic/physical_logic_gates.md)
 - [Memoria dinámica de acceso aleatorio (DRAM)](../memory/dram.md)
 - [Memoria estática de acceso aleatorio (SRAM)](../memory/sram.md)
 - [Memoria flash](../memory/flash_memory.md)
