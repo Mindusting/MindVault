@@ -50,7 +50,6 @@ Si quieres más información o documentación más antigua hecha en google docum
 
 ## TEMARIO
 
-- [REGLAS DE MINDUSTING](mrule/mrule.md)
 - MEMORIZACIÓN Y ESTUDIO
     - [Memorización](memorization/memo.md)
 - INFORMÁTICA
