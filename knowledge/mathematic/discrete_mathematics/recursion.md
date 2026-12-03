@@ -23,6 +23,10 @@ Una definición recursiva necesita:
 - **Caso base:** define directamente uno o varios casos iniciales.
 - **Regla recursiva:** define los demás casos a partir de otros más sencillos.
 
+> [!example]- EJEMPLO DE RECUSIÓN
+> ![](#^recursion-example)
+^recursion-example
+
 ## QUÉ HACE QUE UNA DEFINICIÓN RECURSIVA SEA VÁLIDA
 
 Decir que algo se define "en función de sí mismo" no es suficiente. Una definición recursiva útil debe permitir **alcanzar un caso conocido** mediante un número finito de pasos, al menos para todas las entradas de su dominio.
