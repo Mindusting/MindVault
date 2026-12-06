@@ -30,6 +30,7 @@
     "excalidraw-export-internal-links": "checkbox",
     "excalidraw-embed-md": "checkbox",
     "excalidraw-anchors": "multitext",
-    "excalidraw-thumbnail": "text"
+    "excalidraw-thumbnail": "text",
+    "ai": "text"
   }
 }

@@ -48,7 +48,7 @@ Si no me conoces en persona me puedes contactar a través del correo electrónic
 
 Si quieres más información o documentación más antigua hecha en google document, puedes encontrar todo lo relacionado con [**Mindusting 🧠**](https://drive.google.com/drive/u/2/folders/1swnODIsjZXUugHT9RhZvriEoluiGSe8E) en mi [google drive](https://drive.google.com/drive/u/2/folders/1swnODIsjZXUugHT9RhZvriEoluiGSe8E).
 
-## TEMARIO
+## CONTENIDO
 
 - MEMORIZACIÓN Y ESTUDIO
     - [Memorización](memorization/memo.md)

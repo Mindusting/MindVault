@@ -1,0 +1,31 @@
+:root {
+    --text-highlight-bg: #8885;
+}
+
+mark:before {
+    content: "{D} ";
+}
+
+mark[data-highlight="orange"]:before {
+    content: "{O} ";
+}
+
+mark[data-highlight="purple"]:before {
+    content: "{P} ";
+}
+
+mark[data-highlight="blue"]:before {
+    content: "{B} ";
+}
+
+mark[data-highlight="green"]:before {
+    content: "{G} ";
+}
+
+mark[data-highlight="yellow"]:before {
+    content: "{Y} ";
+}
+
+mark[data-highlight="red"]:before {
+    content: "{R} ";
+}

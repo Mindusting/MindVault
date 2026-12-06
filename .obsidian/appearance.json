@@ -19,7 +19,8 @@
     "callot",
     "paragraph",
     "callout",
-    "li"
+    "li",
+    "mark_default_color"
   ],
   "cssTheme": "",
   "nativeMenus": false,
