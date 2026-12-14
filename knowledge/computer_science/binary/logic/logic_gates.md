@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: [Logic gates, AND OR XOR NAND]
 author: Mindusting
 corrected: false
-creationDate: 2026-11-24 04:29:24
+creationDate: 2026-11-24
 headerFile: false
-modificationDate: 2026-12-03 05:45:54
+modificationDate: 2026-12-14
 rating: 
 tags: [Binary, DigitalLogic]
 ---
@@ -12,6 +13,7 @@ tags: [Binary, DigitalLogic]
 # PUERTAS LÓGICAS
 
 > [!seealso]- MIRA TAMBIÉN
+> - [Leyes de De Morgan](../../../mathematic/discrete_mathematics/logic/de_morgan_laws.md)
 > - [Álgebra de Boole](boolean_algebra.md)
 > - [NAND en CMOS](cmos_nand.md)
 > - [Crear otras puertas con NAND](nand_composition.md)
@@ -81,6 +83,19 @@ Es la negación de XOR: $Y=\overline{A\oplus B}$; vale `1` cuando las entradas s
 |  0  |  1  |  0  |  1  |  1  |  1   |  0  |  0   |
 |  1  |  0  |  0  |  1  |  1  |  1   |  0  |  0   |
 |  1  |  1  |  1  |  1  |  0  |  0   |  0  |  1   |
+
+## SIMETRÍA ENTRE AND, OR, NAND Y NOR
+
+![#center](assets/logic_gates_conversion.excalidraw.md)
+
+| PUERTA | INVERTIR AMBAS ENTRADAS | INVERTIR SALIDA |
+|:------:|:-----------------------:|:---------------:|
+|  AND   |           NOR           |      NAND       |
+|   OR   |          NAND           |       NOR       |
+|  NAND  |           OR            |       AND       |
+|  NOR   |           AND           |       OR        |
+
+Por las [leyes de De Morgan](../../../mathematic/discrete_mathematics/logic/de_morgan_laws.md), invertir ambas entradas de una AND produce una NOR respecto a las entradas originales, mientras que invertir su salida produce una NAND. Son transformaciones distintas.
 
 ## CÓMO SE CONECTAN LAS PUERTAS
 

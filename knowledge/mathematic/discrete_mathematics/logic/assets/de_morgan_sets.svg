@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="465" viewBox="0 0 720 465" role="img" aria-labelledby="title desc">
+<title id="title">Operaciones entre conjuntos y leyes de De Morgan</title>
+<desc id="desc">
+	La unión incluye ambos círculos, la intersección solo su zona común, la diferencia simétrica las zonas exclusivas, el complemento de la unión el exterior y el complemento de la intersección todo salvo la zona común.
+</desc>
+<style>
+	text {
+		font-family: DejaVu Sans, Arial, sans-serif;
+		fill: #ddd;
+	}
+	.label {
+		font-size: 15px;
+		font-weight: bold;
+	}
+	.small {
+		font-size: 11px;
+	}
+	.set {
+		fill: none;
+		stroke: #356;
+		stroke-width: 1.6;
+	}
+	.universe {
+		fill: #7773;
+		stroke: #89a;
+		stroke-width: 1.2;
+	}
+	.highlight {
+		fill: #485;
+		fill: #374;
+	}
+</style>
+<g transform="translate(10,12)">
+	<defs>
+		<clipPath id="a0">
+			<circle cx="76.0" cy="96" r="48"/>
+		</clipPath>
+		<mask id="outside0" maskUnits="userSpaceOnUse" x="0" y="0" width="220" height="174">
+			<rect x="0" y="0" width="220" height="174" fill="white"/>
+			<circle cx="76.0" cy="96" r="48" fill="black"/>
+			<circle cx="144.0" cy="96" r="48" fill="black"/>
+		</mask>
+		<mask id="notmid0" maskUnits="userSpaceOnUse" x="0" y="0" width="220" height="174">
+			<rect x="0" y="0" width="220" height="174" fill="white"/>
+			<circle cx="144.0" cy="96" r="48" fill="black" clip-path="url(#a0)"/>
+			</mask>
+	</defs>
+	<text x="110.0" y="16" text-anchor="middle" class="label" style="font-size:13px">UNIÓN</text>
+	<rect x="1" y="27" width="218" height="140" rx="5" class="universe"/>
+	<circle cx="76.0" cy="96" r="48" class="highlight"/>
+	<circle cx="144.0" cy="96" r="48" class="highlight"/>
+	<circle cx="76.0" cy="96" r="48" class="set"/>
+	<circle cx="144.0" cy="96" r="48" class="set"/>
+	<text x="11" y="43" class="small">U</text>
+	<text x="53.0" y="79" class="small">A</text>
+	<text x="164.0" y="79" class="small">B</text>
+	<text x="110.0" y="190" text-anchor="middle" font-size="16">A ∪ B</text>
+</g>
+<g transform="translate(250,12)">
+	<defs>
+		<clipPath id="a1">
+			<circle cx="76.0" cy="96" r="48"/>
+		</clipPath>
+		<mask id="outside1" maskUnits="userSpaceOnUse" x="0" y="0" width="220" height="174">
+			<rect x="0" y="0" width="220" height="174" fill="white"/>
+			<circle cx="76.0" cy="96" r="48" fill="black"/>
+			<circle cx="144.0" cy="96" r="48" fill="black"/>
+		</mask>
+		<mask id="notmid1" maskUnits="userSpaceOnUse" x="0" y="0" width="220" height="174">
+			<rect x="0" y="0" width="220" height="174" fill="white"/>
+			<circle cx="144.0" cy="96" r="48" fill="black" clip-path="url(#a1)"/>
+		</mask>
+	</defs>
+	<text x="110.0" y="16" text-anchor="middle" class="label" style="font-size:13px">INTERSECCIÓN</text>
+	<rect x="1" y="27" width="218" height="140" rx="5" class="universe"/>
+	<circle cx="144.0" cy="96" r="48" class="highlight" clip-path="url(#a1)"/>
+	<circle cx="76.0" cy="96" r="48" class="set"/><circle cx="144.0" cy="96" r="48" class="set"/>
+	<text x="11" y="43" class="small">U</text>
+	<text x="53.0" y="79" class="small">A</text>
+	<text x="164.0" y="79" class="small">B</text>
+	<text x="110.0" y="190" text-anchor="middle" font-size="16">A ∩ B</text>
+</g>
+<g transform="translate(490,12)">
+	<defs>
+		<clipPath id="a2">
+			<circle cx="76.0" cy="96" r="48"/>
+		</clipPath>
+		<mask id="outside2" maskUnits="userSpaceOnUse" x="0" y="0" width="220" height="174">
+			<rect x="0" y="0" width="220" height="174" fill="white"/>
+			<circle cx="76.0" cy="96" r="48" fill="black"/>
+			<circle cx="144.0" cy="96" r="48" fill="black"/>
+		</mask>
+		<mask id="notmid2" maskUnits="userSpaceOnUse" x="0" y="0" width="220" height="174">
+		<rect x="0" y="0" width="220" height="174" fill="white"/>
+			<circle cx="144.0" cy="96" r="48" fill="black" clip-path="url(#a2)"/>
+		</mask>
+	</defs>
+	<text x="110.0" y="16" text-anchor="middle" class="label" style="font-size:13px">DIFERENCIA SIMÉTRICA</text>
+	<rect x="1" y="27" width="218" height="140" rx="5" class="universe"/>
+	<g mask="url(#notmid2)"><circle cx="76.0" cy="96" r="48" class="highlight"/>
+		<circle cx="144.0" cy="96" r="48" class="highlight"/>
+	</g>
+	<circle cx="76.0" cy="96" r="48" class="set"/>
+	<circle cx="144.0" cy="96" r="48" class="set"/>
+	<text x="11" y="43" class="small">U</text>
+	<text x="53.0" y="79" class="small">A</text>
+	<text x="164.0" y="79" class="small">B</text>
+	<text x="110.0" y="190" text-anchor="middle" font-size="16">A △ B</text>
+</g>
+<g transform="translate(85,222)">
+	<defs>
+		<clipPath id="a3">
+			<circle cx="101.0" cy="96" r="48"/>
+		</clipPath>
+		<mask id="outside3" maskUnits="userSpaceOnUse" x="0" y="0" width="270" height="174">
+			<rect x="0" y="0" width="270" height="174" fill="white"/>
+			<circle cx="101.0" cy="96" r="48" fill="black"/>
+			<circle cx="169.0" cy="96" r="48" fill="black"/>
+		</mask>
+		<mask id="notmid3" maskUnits="userSpaceOnUse" x="0" y="0" width="270" height="174">
+			<rect x="0" y="0" width="270" height="174" fill="white"/>
+			<circle cx="169.0" cy="96" r="48" fill="black" clip-path="url(#a3)"/>
+		</mask>
+	</defs>
+	<text x="135.0" y="16" text-anchor="middle" class="label" style="font-size:13px">COMPLEMENTO DE LA UNIÓN</text>
+	<rect x="1" y="27" width="268" height="140" rx="5" class="universe"/>
+	<rect x="2" y="28" width="266" height="138" rx="4" class="highlight" mask="url(#outside3)"/>
+	<circle cx="101.0" cy="96" r="48" class="set"/>
+	<circle cx="169.0" cy="96" r="48" class="set"/>
+	<text x="11" y="43" class="small">U</text>
+	<text x="78.0" y="79" class="small">A</text>
+	<text x="189.0" y="79" class="small">B</text>
+	<text x="135.0" y="190" text-anchor="middle" font-size="16">(A ∪ B)ᶜ = Aᶜ ∩ Bᶜ</text>
+</g>
+<g transform="translate(365,222)">
+	<defs>
+		<clipPath id="a4">
+			<circle cx="101.0" cy="96" r="48"/>
+		</clipPath>
+		<mask id="outside4" maskUnits="userSpaceOnUse" x="0" y="0" width="270" height="174">
+			<rect x="0" y="0" width="270" height="174" fill="white"/>
+			<circle cx="101.0" cy="96" r="48" fill="black"/>
+			<circle cx="169.0" cy="96" r="48" fill="black"/>
+		</mask>
+		<mask id="notmid4" maskUnits="userSpaceOnUse" x="0" y="0" width="270" height="174">
+			<rect x="0" y="0" width="270" height="174" fill="white"/>
+			<circle cx="169.0" cy="96" r="48" fill="black" clip-path="url(#a4)"/>
+		</mask>
+	</defs>
+	<text x="135.0" y="16" text-anchor="middle" class="label" style="font-size:12px">COMPLEMENTO DE LA INTERSECCIÓN</text>
+	<rect x="1" y="27" width="268" height="140" rx="5" class="universe"/>
+	<rect x="2" y="28" width="266" height="138" rx="4" class="highlight" mask="url(#notmid4)"/>
+	<circle cx="101.0" cy="96" r="48" class="set"/>
+	<circle cx="169.0" cy="96" r="48" class="set"/>
+	<text x="11" y="43" class="small">U</text>
+	<text x="78.0" y="79" class="small">A</text>
+	<text x="189.0" y="79" class="small">B</text>
+	<text x="135.0" y="190" text-anchor="middle" font-size="16">(A ∩ B)ᶜ = Aᶜ ∪ Bᶜ</text>
+</g>
+<rect x="244" y="438" width="15" height="15" rx="3" class="highlight"/><text x="269" y="450" font-size="13">Región que pertenece al resultado</text>
+</svg>

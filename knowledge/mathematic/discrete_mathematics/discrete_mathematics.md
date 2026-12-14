@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: [Matemáticas discretas]
 author: Mindusting
 corrected: false
-creationDate: 2026-10-21 06:41:24
+creationDate: 2026-10-21
 headerFile: false
-modificationDate: 2026-11-15 06:12:45
+modificationDate: 2026-12-14
 rating: 
 tags: [Math]
 ---
@@ -29,6 +30,9 @@ Esta carpeta reúne explicaciones, notación, ejemplos resueltos y ejercicios de
     - [Predicados](logic/predicates.md)
     - [Cuantificadores](logic/quantifiers.md)
     - [Conectores lógicos](logic/logical_connectives.md)
+    - [Leyes de De Morgan](logic/de_morgan_laws.md)
+        - [Chuleta](logic/de_morgan_cheatsheet.md)
+        - [Ejercicios y soluciones](logic/de_morgan_exercises.md)
     - [Tablas de la verdad](logic/truth_tables.md)
     - [Reglas de inferencia](logic/inference_rules.md)
 - [Métodos de demostración](proof_methods.md)

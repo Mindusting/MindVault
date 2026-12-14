@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: [Tablas de la verdad en matemáticas]
 author: Mindusting
 corrected: false
-creationDate: 2026-10-21 07:09:44
+creationDate: 2026-10-21
 headerFile: false
-modificationDate: 2026-11-15 05:40:53
+modificationDate: 2026-12-14
 rating:
 tags: [Math]
 ---
@@ -12,6 +13,7 @@ tags: [Math]
 # TABLAS DE VERDAD
 
 > [!seealso]- MIRA TAMBIÉN
+> - [Leyes de De Morgan](de_morgan_laws.md)
 > - [Proposiciones](propositions.md)
 > - [Conectores lógicos](logical_connectives.md)
 > - [Reglas de inferencia](inference_rules.md)

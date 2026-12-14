@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: [Conectores lógicos matemáticos]
 author: Mindusting
 corrected: false
-creationDate: 2026-10-21 07:03:59
+creationDate: 2026-10-21
 headerFile: false
-modificationDate: 2026-11-15 04:40:11
+modificationDate: 2026-12-14
 rating: 
 tags: [Math]
 ---
@@ -12,6 +13,7 @@ tags: [Math]
 # CONECTORES LÓGICOS
 
 > [!seealso]- MIRA TAMBIÉN
+> - [Leyes de De Morgan](de_morgan_laws.md)
 > - [Proposiciones](propositions.md)
 > - [Predicados](predicates.md)
 > - [Cuantificadores](quantifiers.md)
@@ -232,7 +234,7 @@ Estas identidades son útiles para transformar fórmulas sin alterar su valor de
 | NOMBRE          | EQUIVALENCIA                                            |
 |:--------------- |:------------------------------------------------------- |
 | Doble negación  | $\neg \neg p \iff p$                                    |
-| Conmutatividad  | $p \land q \iff q \land p$ y $p c \lor q \iff q \lor p$ |
+| Conmutatividad  | $p \land q \iff q \land p$ y $p \lor q \iff q \lor p$ |
 | Asociatividad   | $(p \land q) \land r \iff p \land (q \land r)$          |
 | Distributividad | $p \land (q \lor r) \iff (p \land q) \lor (p \land r)$  |
 | De Morgan       | $\neg (p \land q) \iff \neg p \lor \neg q$              |
@@ -242,6 +244,8 @@ Estas identidades son útiles para transformar fórmulas sin alterar su valor de
 
 > [!example] EJEMPLO RESUELTO
 > Negar "Estudio y apruebo" no significa "No estudio y no apruebo". La negación correcta es "No estudio **o** no apruebo", porque basta con que falle una de las dos condiciones para que la conjunción original sea falsa.
+
+Para ver las demostraciones, la doble negación, el tratamiento de expresiones anidadas y sus aplicaciones, consultar [Leyes de De Morgan](de_morgan_laws.md).
 
 ## TRADUCIR CONECTORES DESDE EL LENGUAJE COTIDIANO
 
@@ -273,7 +277,7 @@ Por ejemplo, ser divisible entre $4$ es **suficiente** para ser par, y ser par e
 
 ## EJERCICIOS DE COMPROBACIÓN
 
-1. [ ] Calcula $p \to q$ y $p \leftrightarrow q$ para $p = \text{F}$ y $q = \text{V}$.
+1. Calcula $p \to q$ y $p \leftrightarrow q$ para $p = \text{F}$ y $q = \text{V}$.
 2. Niega $p \lor q$ aplicando De Morgan.
 3. ¿Son equivalentes $p \to q$ y $q \to p$? Razona con $p = \text{F}$, $q = \text{V}$.
 

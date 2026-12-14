@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: [Teoría de conjuntos en matemáticas]
 author: Mindusting
 corrected: false
-creationDate: 2026-10-23 03:48:55
+creationDate: 2026-10-23
 headerFile: false
-modificationDate: 2026-11-15 06:58:56
+modificationDate: 2026-12-14
 rating: 
 tags: [Math]
 ---
@@ -12,6 +13,7 @@ tags: [Math]
 # TEORÍA DE CONJUNTOS
 
 > [!seealso]- MIRA TAMBIÉN
+> - [Leyes de De Morgan](logic/de_morgan_laws.md)
 > - [Proposiciones](logic/propositions.md)
 > - [Predicados](logic/predicates.md)
 > - [Cuantificadores](logic/quantifiers.md)
@@ -314,6 +316,11 @@ $$(A \cap B)^c = A^c \cup B^c$$
 
 - El complemento de una **unión** es la **intersección de los complementos**.
 - El complemento de una **intersección** es la **unión de los complementos**.
+
+La intersección representa AND (pertenecer a ambos), la unión OR (pertenecer al menos a uno), y el complemento NOT. No debe confundirse la intersección con la diferencia simétrica, que representa XOR (pertenecer exactamente a uno).
+
+> [!tip] COMPROBACIÓN
+> Al calcular ambos lados de una ley de De Morgan con conjuntos concretos, los resultados deben ser idénticos. Si no coinciden, revisar especialmente si se ha calculado una unión en lugar de una intersección. Véanse los [ejemplos y demostraciones](logic/de_morgan_laws.md#TEORÍA%20DE%20CONJUNTOS) y los [ejercicios resueltos](logic/de_morgan_exercises.md).
 
 ## RESUMEN
 

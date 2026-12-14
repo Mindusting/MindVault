@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: [Boolean algebra, Álgebra booleana]
 author: Mindusting
 corrected: false
-creationDate: 2026-11-24 04:29:24
+creationDate: 2026-11-24
 headerFile: false
-modificationDate: 2026-12-01 09:06:50
+modificationDate: 2026-12-14
 rating: 
 tags: [Binary, DigitalLogic]
 ---
@@ -12,6 +13,7 @@ tags: [Binary, DigitalLogic]
 # ÁLGEBRA DE BOOLE
 
 > [!seealso]- MIRA TAMBIÉN
+> - [Leyes de De Morgan](../../../mathematic/discrete_mathematics/logic/de_morgan_laws.md)
 > - [Puertas lógicas](logic_gates.md)
 > - [Formas canónicas](canonical_forms.md)
 > - [Mapas de Karnaugh](karnaugh_maps.md)
@@ -102,6 +104,8 @@ AND corresponde a la conjunción y a la intersección de conjuntos; OR a la disy
 > $$\overline{A\lor B}=\overline A\land\overline B$$
 
 Por ejemplo, "no ocurre A y B a la vez" equivale a "no ocurre A o no ocurre B". Estas transformaciones ayudan a construir una función con puertas NAND o NOR.
+
+Con la notación de suma y producto booleanos, las mismas leyes se escriben $\overline{AB}=\overline A+\overline B$ y $\overline{A+B}=\overline A\cdot\overline B$. En la [nota de De Morgan](../../../mathematic/discrete_mathematics/logic/de_morgan_laws.md) se desarrollan las demostraciones y las aplicaciones bit a bit.
 
 ## SIMPLIFICAR UNA EXPRESIÓN
 

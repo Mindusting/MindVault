@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: [Cuantificadores en matemáticas]
 author: Mindusting
 corrected: false
-creationDate: 2026-10-21 11:11:42
+creationDate: 2026-10-21
 headerFile: false
-modificationDate: 2026-11-15 05:32:35
+modificationDate: 2026-12-14
 rating: 
 tags: [Math]
 ---
@@ -12,6 +13,7 @@ tags: [Math]
 # CUANTIFICADORES
 
 > [!seealso]- MIRA TAMBIÉN
+> - [Leyes de De Morgan](de_morgan_laws.md)
 > - [Proposiciones](propositions.md)
 > - [Predicados](predicates.md)
 > - [Conectores lógicos](logical_connectives.md)
@@ -160,6 +162,11 @@ Al negar una [proposición](propositions.md) cuantificada, se intercambia el cua
 > 
 > En cualquiera de las dos opciones el resultado es el mismo, es por esto que son equivalentes.
 
+> [!warning] NO TODOS Y NINGUNO
+> "No todos cumplen" ($\exists x,\neg P(x)$) no significa "ninguno cumple" ($\forall x,\neg P(x)$) ni garantiza que alguno sí cumpla. Si todos los elementos de un dominio no vacío incumplen $P$, ambas frases son verdaderas. Al negar una frase que ya contiene "no todos", se obtiene "todos cumplen".
+> 
+> Véase [Leyes de De Morgan: cuantificadores](de_morgan_laws.md#CUANTIFICADORES).
+
 ## NEGAR EXPRESIONES PASO A PASO
 
 Negar cuantificadores **no consiste en negar únicamente la condición**. Debemos transformar el cuantificador y negar la expresión que contiene, respetando siempre los paréntesis.
@@ -187,7 +194,7 @@ $$
 \end{aligned}
 $$
 
-Hemos aplicado **dos reglas**: intercambio del cuantificador y [ley de De Morgan](logical_connectives.md) sobre la conjunción.
+Hemos aplicado **dos reglas**: intercambio del cuantificador y [ley de De Morgan](de_morgan_laws.md) sobre la conjunción.
 
 ## CUANTIFICADORES MÚLTIPLES
 

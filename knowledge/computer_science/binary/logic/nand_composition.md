@@ -1,11 +1,12 @@
 ---
+ai: "x"
 aliases: [Universalidad de NAND, Puertas solo con NAND]
 author: Mindusting
 corrected: false
 creationDate: 2026-11-24 04:29:24
 cssclasses: center-mermaid
 headerFile: false
-modificationDate: 2026-12-03 05:45:19
+modificationDate: 2026-12-14
 rating: 
 tags: [Binary, DigitalLogic]
 ---
@@ -13,6 +14,7 @@ tags: [Binary, DigitalLogic]
 # CONSTRUIR PUERTAS A PARTIR DE NAND
 
 > [!seealso]- MIRA TAMBIÉN
+> - [Leyes de De Morgan y construcción con NOR](../../../mathematic/discrete_mathematics/logic/de_morgan_laws.md#PUERTAS%20UNIVERSALES)
 > - [Álgebra de Boole](boolean_algebra.md)
 > - [NAND con transistores](cmos_nand.md)
 > - [Implementación física y optimización de puertas lógicas](physical_logic_gates.md)
