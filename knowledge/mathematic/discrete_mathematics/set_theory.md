@@ -5,7 +5,7 @@ author: Mindusting
 corrected: false
 creationDate: 2026-10-23
 headerFile: false
-modificationDate: 2026-12-14
+modificationDate: 2026-12-15
 rating: 
 tags: [Math]
 ---
@@ -208,7 +208,7 @@ Las operaciones de conjuntos comparten muchas leyes con la lógica proposicional
 
 - Conmutativas: $A \cup B = B \cup A$ y $A \cap B = B \cap A$.
 - Asociativas: $(A \cup B) \cup C = A \cup (B \cup C)$.
-- Distributivas: $A \cap (B \cup C) = (A \cap B) \cup (A \cap C)$.
+- Distributivas: $A \cap (B \cup C) = (A \cap B) \cup (A \cap C)$ y $A \cup (B \cap C) = (A \cup B) \cap (A \cup C)$. Consultar [propiedades distributivas](../../computer_science/binary/logic/distributive_laws.md).
 - Idempotentes: $A \cup A = A$ y $A \cap A = A$.
 - Neutros: $A \cup \varnothing = A$ y $A \cap U = A$.
 

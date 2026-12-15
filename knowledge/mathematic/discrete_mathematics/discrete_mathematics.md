@@ -5,7 +5,7 @@ author: Mindusting
 corrected: false
 creationDate: 2026-10-21
 headerFile: false
-modificationDate: 2026-12-14
+modificationDate: 2026-12-15
 rating: 
 tags: [Math]
 ---
@@ -30,6 +30,7 @@ Esta carpeta reúne explicaciones, notación, ejemplos resueltos y ejercicios de
     - [Predicados](logic/predicates.md)
     - [Cuantificadores](logic/quantifiers.md)
     - [Conectores lógicos](logic/logical_connectives.md)
+    - [Propiedades distributivas](../../computer_science/binary/logic/distributive_laws.md)
     - [Leyes de De Morgan](logic/de_morgan_laws.md)
         - [Chuleta](logic/de_morgan_cheatsheet.md)
         - [Ejercicios y soluciones](logic/de_morgan_exercises.md)

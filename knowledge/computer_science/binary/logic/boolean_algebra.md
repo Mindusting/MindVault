@@ -5,7 +5,7 @@ author: Mindusting
 corrected: false
 creationDate: 2026-11-24
 headerFile: false
-modificationDate: 2026-12-14
+modificationDate: 2026-12-15
 rating: 
 tags: [Binary, DigitalLogic]
 ---
@@ -13,6 +13,7 @@ tags: [Binary, DigitalLogic]
 # ÁLGEBRA DE BOOLE
 
 > [!seealso]- MIRA TAMBIÉN
+> - [Propiedades distributivas](distributive_laws.md)
 > - [Leyes de De Morgan](../../../mathematic/discrete_mathematics/logic/de_morgan_laws.md)
 > - [Puertas lógicas](logic_gates.md)
 > - [Formas canónicas](canonical_forms.md)
@@ -64,6 +65,8 @@ Las dos leyes distributivas son:
 $$A(B+C)=AB+AC$$
 
 $$A+BC=(A+B)(A+C)$$
+
+Ambas permiten expandir o factorizar expresiones. Consultar [propiedades distributivas](distributive_laws.md) para ver las demostraciones, circuitos equivalentes y ejercicios.
 
 También se cumplen las leyes asociativas y las dos formas de absorción:
 

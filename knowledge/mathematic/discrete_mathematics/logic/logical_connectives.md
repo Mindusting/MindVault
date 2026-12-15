@@ -5,7 +5,7 @@ author: Mindusting
 corrected: false
 creationDate: 2026-10-21
 headerFile: false
-modificationDate: 2026-12-14
+modificationDate: 2026-12-15
 rating: 
 tags: [Math]
 ---
@@ -231,21 +231,24 @@ En muchos cursos se usa, de mayor a menor prioridad, **negación**, **conjunció
 
 Estas identidades son útiles para transformar fórmulas sin alterar su valor de verdad. Se pueden verificar con [tablas de verdad](truth_tables.md).
 
-| NOMBRE          | EQUIVALENCIA                                            |
-|:--------------- |:------------------------------------------------------- |
-| Doble negación  | $\neg \neg p \iff p$                                    |
-| Conmutatividad  | $p \land q \iff q \land p$ y $p \lor q \iff q \lor p$ |
-| Asociatividad   | $(p \land q) \land r \iff p \land (q \land r)$          |
-| Distributividad | $p \land (q \lor r) \iff (p \land q) \lor (p \land r)$  |
-| De Morgan       | $\neg (p \land q) \iff \neg p \lor \neg q$              |
-| De Morgan       | $\neg (p \lor q) \iff \neg p \land \neg q$              |
-| Condicional     | $p \to q \iff \neg p \lor q$                            |
-| Bicondicional   | $p \leftrightarrow q \iff (p \to q) \land (q \to p)$    |
+| NOMBRE          | EQUIVALENCIA                                           |
+|:--------------- |:------------------------------------------------------ |
+| Doble negación  | $\neg \neg p \iff p$                                   |
+| Conmutatividad  | $p \land q \iff q \land p$ y $p \lor q \iff q \lor p$  |
+| Asociatividad   | $(p \land q) \land r \iff p \land (q \land r)$         |
+| Distributividad | $p \land (q \lor r) \iff (p \land q) \lor (p \land r)$ |
+| Distributividad | $p \lor (q \land r) \iff (p \lor q) \land (p \lor r)$  |
+| De Morgan       | $\neg (p \land q) \iff \neg p \lor \neg q$             |
+| De Morgan       | $\neg (p \lor q) \iff \neg p \land \neg q$             |
+| Condicional     | $p \to q \iff \neg p \lor q$                           |
+| Bicondicional   | $p \leftrightarrow q \iff (p \to q) \land (q \to p)$   |
 
 > [!example] EJEMPLO RESUELTO
 > Negar "Estudio y apruebo" no significa "No estudio y no apruebo". La negación correcta es "No estudio **o** no apruebo", porque basta con que falle una de las dos condiciones para que la conjunción original sea falsa.
 
 Para ver las demostraciones, la doble negación, el tratamiento de expresiones anidadas y sus aplicaciones, consultar [Leyes de De Morgan](de_morgan_laws.md).
+
+Las dos propiedades distributivas permiten expandir expresiones o extraer factores comunes. Consultar [propiedades distributivas](../../../computer_science/binary/logic/distributive_laws.md) para las demostraciones y aplicaciones.
 
 ## TRADUCIR CONECTORES DESDE EL LENGUAJE COTIDIANO
 

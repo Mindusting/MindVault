@@ -5,7 +5,7 @@ author: Mindusting
 corrected: false
 creationDate: 2026-11-24
 headerFile: false
-modificationDate: 2026-12-14
+modificationDate: 2026-12-15
 rating: 
 tags: [Binary, DigitalLogic]
 ---
@@ -13,6 +13,7 @@ tags: [Binary, DigitalLogic]
 # PUERTAS LÓGICAS
 
 > [!seealso]- MIRA TAMBIÉN
+> - [Propiedades distributivas](distributive_laws.md)
 > - [Leyes de De Morgan](../../../mathematic/discrete_mathematics/logic/de_morgan_laws.md)
 > - [Álgebra de Boole](boolean_algebra.md)
 > - [NAND en CMOS](cmos_nand.md)

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 310" role="img" aria-label="Circuitos equivalentes: AND distributiva respecto a OR">
+<style>
+text {color: #eee;}
+.and {
+	fill: #364;
+	stroke: #345;
+}
+.or {
+	fill: #346;
+	stroke: #345;
+}
+</style>
+<g font-family="sans-serif" font-size="15" fill="#eee">
+	<text x="180" y="27" font-weight="bold" text-anchor="middle">Forma factorizada</text>
+	<text x="570" y="27" font-weight="bold" text-anchor="middle">Forma expandida</text>
+	<path d="M380 40 V270" stroke="#dde" stroke-dasharray="5 5"/>
+	<g fill="none" stroke="#345" stroke-width="2" stroke-linejoin="round">
+		<path d="M35 78 H224 V125 H245 M35 170 H95 M35 194 H95 M177 182 H212 V149 H245 M327 137 H350"/>
+		<path d="M422 58 H475 V165 H510 M475 58 V75 H510 M422 99 H510 M422 189 H510 M592 87 H620 V120 H645 M592 177 H620 V144 H645 M727 132 H746"/>
+	</g>
+	<circle cx="475" cy="75" r="3" fill="#345"/>
+	<rect x="95" y="158" width="82" height="48" rx="8" stroke-width="2" class="or"/>
+	<text x="136" y="187" text-anchor="middle" font-weight="bold">OR</text>
+	<rect x="245" y="113" width="82" height="48" rx="8" stroke-width="2" class="and"/>
+	<rect x="245" y="113" class="and"/>
+	<text x="286" y="142" text-anchor="middle" font-weight="bold">AND</text>
+	<rect x="510" y="63" width="82" height="48" rx="8" stroke-width="2" class="and"/>
+	<text x="551" y="92" text-anchor="middle" font-weight="bold">AND</text>
+	<rect x="510" y="153" width="82" height="48" rx="8" stroke-width="2" class="and"/>
+	<text x="551" y="182" text-anchor="middle" font-weight="bold">AND</text>
+	<rect x="645" y="108" width="82" height="48" rx="8" stroke-width="2" class="or"/>
+	<text x="686" y="137" text-anchor="middle" font-weight="bold">OR</text>
+	<text x="18" y="83">A</text>
+	<text x="18" y="175">B</text>
+	<text x="18" y="199">C</text>
+	<text x="352" y="142">R</text>
+	<text x="405" y="63">A</text>
+	<text x="405" y="104">B</text>
+	<text x="405" y="194">C</text>
+	<text x="747" y="137">R</text>
+	<text x="180" y="270" text-anchor="middle">2 puertas</text>
+	<text x="570" y="270" text-anchor="middle">3 puertas</text>
+</g>
+</svg>
