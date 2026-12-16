@@ -1,10 +1,11 @@
 ---
+ai: "w"
 aliases: [Electrostática]
 author: Mindusting
 corrected: false
-creationDate: 2026-11-04 03:18:40
+creationDate: 2026-11-04
 headerFile: true
-modificationDate: 2026-12-01 18:04:00
+modificationDate: 2026-12-16
 rating:
 tags: [Electricity]
 ---
