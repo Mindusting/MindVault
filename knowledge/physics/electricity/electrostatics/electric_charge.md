@@ -125,7 +125,7 @@ Objeto negativo
 
 ## UNIDAD DE MEDIDA
 
-La unidad de carga eléctrica en el **Sistema Internacional** es el ==🟠**culombio** ($C$)==; este equivale a la carga transportada en un segundo por una corriente de un amperio ($1C = 1A \cdot s$).
+La unidad de carga eléctrica en el **Sistema Internacional** es el ==🟠**culombio** ($C$)==; ==🟢este equivale a la carga transportada en un segundo por una corriente de un amperio ($1C = 1A \cdot s$).==
 
 | UNIDAD        | SÍMBOLO |      EQUIVALENCIA      |
 |:------------- |:-------:|:----------------------:|
