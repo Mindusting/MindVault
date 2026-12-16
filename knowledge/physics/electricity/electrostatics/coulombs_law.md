@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: [Ley de Coulomb]
 author: Mindusting
 corrected: false
-creationDate: 2026-11-05 09:33:07
+creationDate: 2026-11-05
 headerFile: false
-modificationDate: 2026-11-09 03:02:23
+modificationDate: 2026-12-16
 rating: 
 tags: [Electricity]
 ---
@@ -17,34 +18,36 @@ tags: [Electricity]
 > - [Campo eléctrico](electric_field.md)
 
 > [!important] CONCEPTOS IMPORTANTES
-> - La fuerza eléctrica se mide en **newtons** ($N$), no en culombios.
+> - La fuerza eléctrica se mide en **newtons** ($N$), no en [culombios](electric_charge.md#UNIDAD%20DE%20MEDIDA).
 > - La distancia debe expresarse en metros.
-> - Las cargas deben expresarse en **culombios** ($C$).
+> - Las cargas deben expresarse en [**culombios** ($C$)](electric_charge.md#UNIDAD%20DE%20MEDIDA).
 > - El valor de $k$ indicado en los ejemplos corresponde al vacío; en otros medios puede cambiar.
 > - Las dos cargas experimentan fuerzas de igual magnitud y sentidos contrarios.
 > - La ley se aplica directamente a cargas puntuales en reposo.
 
 ## DEFINICIÓN
 
-La **ley de Coulomb** describe la fuerza eléctrica que ejercen entre sí dos cargas eléctricas en reposo.
+La **ley de Coulomb** describe la ==🟣fuerza eléctrica que ejercen entre sí dos cargas eléctricas en reposo.==
 
-- **Mismo signo:** las cargas se repelen.
-- **Distinto signo:** las cargas se atraen.
-- La fuerza aumenta cuanto mayores son las cargas.
-- La fuerza disminuye cuanto mayor es la distancia entre ellas.
+- ==🟠**Mismo signo:** las cargas se repelen.==
+- ==🟠**Distinto signo:** las cargas se atraen.==
+- ==🟣La fuerza aumenta cuanto mayores son las cargas.==
+- ==🟣La fuerza disminuye cuanto mayor es la distancia entre ellas.==
 
 > [!abstract] FÓRMULA  
 > 
 > $$F = k \frac{|q_1q_2|}{r^2}$$
 > 
-> - $F$: magnitud de la fuerza eléctrica (N).
+> - $F$: magnitud de la fuerza eléctrica ($\mathrm{N}$).
 > - $k$: constante de Coulomb ($\mathrm{N \cdot m^2 / C^2}$).
-> - $q_1, q_2$: cargas eléctricas (C).
-> - $r$: distancia entre las cargas (m).
-
-En el vacío:
-
-$$k \approx 8.99 \times 10^9\ \mathrm{N \cdot m^2 / C^2}$$
+> - $q_1, q_2$: cargas eléctricas ($\mathrm{C}$).
+> - $r$: distancia entre las cargas ($\mathrm{m}$).
+> 
+> ---
+> 
+> En el vacío:
+> 
+> $$k \approx 8.99 \times 10^9\ \mathrm{N \cdot m^2 / C^2}$$
 
 La fórmula calcula la **magnitud** de la fuerza ($F$). Para determinar su sentido, debemos observar los signos de las cargas.
 
