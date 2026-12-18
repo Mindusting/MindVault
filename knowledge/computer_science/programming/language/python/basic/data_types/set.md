@@ -1,10 +1,11 @@
 ---
-aliases: [Los conjuntos en Python]
+ai: "0"
+aliases: [Conjuntos en Python, Set in Python]
 author: Mindusting
 corrected: true
-creationDate: 2026-09-05 12:40:09
+creationDate: 2026-09-05
 headerFile: false
-modificationDate: 2026-11-03 04:06:59
+modificationDate: 2026-12-17
 rating: 0.75
 tags: [DataStructure, Programming, Python]
 ---

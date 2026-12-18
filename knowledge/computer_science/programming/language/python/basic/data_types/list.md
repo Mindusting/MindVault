@@ -1,17 +1,19 @@
 ---
+ai: "0"
+aliases: [Listas en Python, List in Python]
 author: Mindusting
 corrected: false
-tags:
-  - Programming
-  - Python
-  - DataStructure
-title: Listas en Python
+creationDate: 2026-09-05
+headerFile: false
+modificationDate: 2026-12-17
 rating: 0.5
+tags: [DataStructure, Programming, Python]
 ---
 
 # LISTAS EN PYTHON
 
 > [!fail]- ESTE APARTADO ESTÁ INCOMPLETO
+> 
 > > [!todo] #TODO
 > > - [ ] Explicar que las listas en Python son lo que se conoce en otros lenguages de programación como vectores.
 > > - [ ] Explicar como declarar de forma literal una lista con elementos.

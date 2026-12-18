@@ -1,17 +1,19 @@
 ---
+ai: "0"
+aliases: [Tuplas en Python]
 author: Mindusting
 corrected: false
-tags:
-  - Programming
-  - Python
-  - DataStructure
-title: Tuplas en Python
+creationDate: 2026-09-05
+headerFile: false
+modificationDate: 2026-12-17
 rating: 0.8
+tags: [DataStructure, Programming, Python]
 ---
 
 # TUPLAS EN PYTHON
 
 > [!fail]- ESTE APARTADO ESTÁ INCOMPLETO
+> 
 > > [!todo] #TODO
 > > - [ ] Cambiar la función del final para usar un buble `for`.
 > > - [ ] Explicar mejor el método `index`.
