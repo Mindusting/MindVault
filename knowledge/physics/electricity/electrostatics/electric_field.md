@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: [Campo eléctrico]
 author: Mindusting
 corrected: false
-creationDate: 2026-11-10 12:47:29
+creationDate: 2026-11-10
 headerFile: false
-modificationDate: 2026-11-10 12:50:05
+modificationDate: 2026-12-18
 rating: 
 tags: [Electricity]
 ---
@@ -18,17 +19,17 @@ tags: [Electricity]
 > - [Campo eléctrico de cargas discretas](electric_field_discrete_charges.md)
 
 > [!important] CONCEPTOS IMPORTANTES
-> - Toda carga eléctrica genera un **campo eléctrico** a su alrededor.
-> - El campo eléctrico es una **magnitud vectorial**.
-> - Su unidad es el **newton por culombio** ($\mathrm{N / C}$).
-> - El campo eléctrico existe aunque no haya otra carga que experimente su fuerza.
-> - El campo de una carga positiva apunta hacia fuera.
-> - El campo de una carga negativa apunta hacia dentro.
-> - La intensidad del campo de una carga puntual disminuye con el cuadrado de la distancia.
+> - ==🟠Toda carga eléctrica genera un **campo eléctrico** a su alrededor.==
+> - ==🟢El campo eléctrico es una **magnitud vectorial**.==
+> - ==🟠Su unidad es el **newton entre [culombio](electric_charge.md#UNIDAD%20DE%20MEDIDA)** ($\mathrm{N / C}$).==
+> - ==🔵El campo eléctrico existe aunque no haya otra carga que experimente su fuerza.==
+> - ==🟠El campo de una carga positiva apunta hacia fuera.==
+> - ==🟠El campo de una carga negativa apunta hacia dentro.==
+> - ==🟣La intensidad del campo de una carga puntual disminuye con el cuadrado de la distancia.==
 
 ## DEFINICIÓN
 
-El **campo eléctrico** ($\vec{E}$) es una magnitud vectorial que describe la fuerza eléctrica por unidad de carga positiva que experimentaría una carga de prueba situada en un punto del espacio.
+==🟣El **campo eléctrico** ($\vec{E}$) es una [magnitud vectorial](../../../mathematic/linear_algebra/vector.md#MAGNITUD%20DE%20UN%20VECTOR)== que ==🟠describe la fuerza eléctrica por unidad de carga positiva== que experimentaría una carga de prueba situada en un punto del espacio.
 
 > [!abstract] FÓRMULA
 > 
