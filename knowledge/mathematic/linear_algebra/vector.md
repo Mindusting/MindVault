@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: [Vectores]
 author: Mindusting
 corrected: true
-creationDate: 2026-06-30 10:34:40
+creationDate: 2026-06-30
 headerFile: false
-modificationDate: 2026-11-16 12:33:53
+modificationDate: 2026-12-18
 rating:
 tags: [Math, Vector]
 ---
@@ -138,6 +139,7 @@ $$\vec{v} = (v_1, v_2, \ldots, v_n) \in \mathbb{R}^n$$
 Aquí $\mathbb{R}^n$ representa el conjunto de todas las tuplas ordenadas de $n$ números reales.
 
 > [!example] EJEMPLO
+> 
 > $$\vec{v} = (2, -1, 0, 7) \in \mathbb{R}^4$$
 
 No hace falta imaginar cuatro ejes espaciales para trabajar con este vector. Las reglas algebraicas que estudiaremos siguen funcionando componente a componente.

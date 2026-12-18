@@ -98,7 +98,7 @@ Esto no impide que se considere simultáneamente **no negativo** ($0 \geq 0$) y 
 
 ## VALOR ABSOLUTO
 
-El **valor absoluto** de un número real es su **distancia al cero** en la recta numérica. Por tanto, siempre es un número mayor o igual que cero.
+El **valor absoluto** (*o magnitud*) de un número real es su **distancia al cero** en la recta numérica. Por tanto, siempre es un número mayor o igual que cero.
 
 Se representa mediante dos barras verticales alrededor del número:
 

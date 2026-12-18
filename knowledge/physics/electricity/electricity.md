@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: ["Electricidad y electromagnetismo"]
 author: Mindusting
 corrected: false
-creationDate: 2026-12-01 06:04:00
+creationDate: 2026-12-01
 headerFile: true
-modificationDate: 2026-12-01 07:16:49
+modificationDate: 2026-12-18
 rating:
 tags: [Electricity]
 ---

@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: [Herramientas matemáticas para el electromagnetismo]
 author: Mindusting
 corrected: false
-creationDate: 2026-12-01 06:04:00
+creationDate: 2026-12-01
 headerFile: false
-modificationDate: 2026-12-01 06:23:23
+modificationDate: 2026-12-18
 rating:
 tags: [Electricity]
 ---
@@ -24,15 +25,21 @@ tags: [Electricity]
 
 ## ESCALARES Y VECTORES
 
-Una **magnitud escalar** se expresa con un número y su unidad (por ejemplo, la carga o el potencial). Puede tener signo. Una **magnitud vectorial** necesita además dirección y sentido (por ejemplo, el campo eléctrico o la fuerza).
+Una **magnitud escalar** se expresa con un número y su unidad (por ejemplo, la carga o el potencial). Puede tener signo. Una [**magnitud vectorial**](../../mathematic/linear_algebra/vector.md#MAGNITUD%20DE%20UN%20VECTOR) necesita además dirección y sentido (por ejemplo, el campo eléctrico o la fuerza).
 
-En coordenadas cartesianas, $\vec{a}=(a_x,a_y,a_z)$. Su módulo es $|\vec{a}|=\sqrt{a_x^2+a_y^2+a_z^2}$ y, si no es nulo, su vector unitario es $\hat{a}=\vec{a}/|\vec{a}|$. Un vector unitario tiene módulo 1 y no tiene unidades.
+En coordenadas cartesianas, $\vec{a} = (a_x, a_y, a_z)$. Su módulo es $\lVert \vec{a} \rVert = \sqrt{a_x^2 + a_y^2 + a_z^2}$ y, si no es [nulo](../../mathematic/linear_algebra/vector.md#VECTOR%20NULO), su [vector unitario](../../mathematic/linear_algebra/vector.md#VECTOR%20UNITARIO) es $\hat{a} = \vec{a} / \lVert \vec{a} \rVert$. Un [vector unitario](../../mathematic/linear_algebra/vector.md#VECTOR%20UNITARIO) tiene módulo 1 y no tiene unidades.
 
 ## PRODUCTO ESCALAR
 
+Es el [producto escalar entre vectores](../../mathematic/linear_algebra/vector.md#PRODUCTO%20ESCALAR).
+
 > [!abstract] FÓRMULA
 > 
-> $$\vec{a}\cdot\vec{b}=|\vec{a}||\vec{b}|\cos\theta=a_xb_x+a_yb_y+a_zb_z$$
+> $$
+> \vec{a} \cdot \vec{b}
+> = |\vec{a}| |\vec{b}| \cos \theta
+> = a_x b_x + a_y b_y + a_z b_z
+> $$
 > 
 > - $\theta$: ángulo entre ambos vectores.
 > - El resultado es un escalar, positivo, negativo o nulo.
@@ -41,20 +48,28 @@ Sirve, por ejemplo, para calcular qué parte de un campo atraviesa perpendicular
 
 ## PRODUCTO VECTORIAL
 
+Es el [producto vectorial entre vectores](../../mathematic/linear_algebra/vector.md#PRODUCTO%20VECTORIAL).
+
 > [!abstract] FÓRMULA
 > 
-> $$|\vec{a}\times\vec{b}|=|\vec{a}||\vec{b}|\sin\theta$$
+> $$
+> |\vec{a} \times \vec{b}|
+> = |\vec{a}| |\vec{b}| \sin \theta
+> $$
 > 
-> $$\vec{a}\times\vec{b}=(a_yb_z-a_zb_y,\ a_zb_x-a_xb_z,\ a_xb_y-a_yb_x)$$
+> $$
+> \vec{a} \times \vec{b}
+> = (a_y b_z - a_z b_y,\ a_z b_x - a_x b_z,\ a_x b_y - a_y b_x)
+> $$
 
 Su sentido se obtiene con la regla de la mano derecha: se giran los dedos desde el primer vector hacia el segundo; el pulgar indica el sentido del resultado. Invertir el orden invierte el signo. Si los vectores son paralelos, el producto es cero.
 
 > [!example] EJEMPLO
-> Si $\vec{a}=(2,0,0)$ y $\vec{b}=(0,3,0)$:
+> Si $\vec{a} = (2, 0, 0)$ y $\vec{b} = (0, 3, 0)$:
 > 
-> $$\vec{a}\cdot\vec{b}=0$$
+> $$\vec{a} \cdot \vec{b} = 0$$
 > 
-> $$\vec{a}\times\vec{b}=(0,0,6)$$
+> $$\vec{a} \times \vec{b} = (0, 0, 6)$$
 > 
 > El segundo resultado apunta hacia el eje $z$ positivo.
 
@@ -64,22 +79,22 @@ Una derivada mide la variación instantánea de una magnitud con respecto a otra
 
 > [!abstract] REGLAS ÚTILES
 > 
-> $$\frac{d}{dx}c=0,\qquad \frac{d}{dx}x^n=nx^{n-1}$$
+> $$\frac{d}{dx} c = 0, \qquad \frac{d}{dx} x^n = nx^{n - 1}$$
 > 
-> $$\frac{d}{dt}e^{-t/\tau}=-\frac{1}{\tau}e^{-t/\tau}$$
+> $$\frac{d}{dt} e^{-t / \tau} = -\frac{1}{\tau} e^{-t / \tau}$$
 > 
-> $c$ y $\tau$ son constantes en estas expresiones. La derivada parcial $\partial f/\partial x$ cambia $x$ manteniendo las otras variables fijas.
+> $c$ y $\tau$ son constantes en estas expresiones. La derivada parcial $\partial f / \partial x$ cambia $x$ manteniendo las otras variables fijas.
 
 > [!example] EJEMPLO
-> Si $V(x)=12-3x$, entonces $dV/dx=-3\ \mathrm{V/m}$: el potencial disminuye 3 voltios por cada metro que avanzamos en $x$.
+> Si $V(x) = 12 - 3x$, entonces $dV / dx = -3\ \mathrm{V / m}$: el potencial disminuye 3 voltios por cada metro que avanzamos en $x$.
 
 ## INTEGRAL
 
-Cuando se conoce la aportación de cada parte de un objeto, una integral permite reunir todas las aportaciones. Por ejemplo, si un hilo tiene carga uniforme por unidad de longitud $\lambda$, un tramo pequeño de longitud $dx$ contiene $dq=\lambda\,dx$.
+Cuando se conoce la aportación de cada parte de un objeto, una integral permite reunir todas las aportaciones. Por ejemplo, si un hilo tiene carga uniforme por unidad de longitud $\lambda$, un tramo pequeño de longitud $dx$ contiene $dq = \lambda\, dx$.
 
 > [!abstract] FÓRMULA
 > 
-> $$Q=\int_a^b\lambda\,dx=\lambda(b-a)$$
+> $$Q = \int_a^b \lambda\, dx = \lambda(b - a)$$
 > 
 > La segunda igualdad solo es válida si $\lambda$ es constante.
 
@@ -87,12 +102,16 @@ Cuando se conoce la aportación de cada parte de un objeto, una integral permite
 > Una integral definida se puede aproximar dividiendo un intervalo en muchos trozos, evaluando la función en cada trozo y acumulando sus aportaciones. Para una función continua, al hacer los trozos cada vez más pequeños, la suma converge a la integral.
 > 
 > ```python
-> def integrate(f, a, b, steps=10000):
+> def integrate(f, a, b, steps = 10000):
 >     dx = (b - a) / steps
->     return sum(f(a + (i + 0.5) * dx) * dx
->                for i in range(steps))
->
-> print(integrate(lambda x: x, 0, 2)) # Aproximadamente 2
+>     sumatory = 0
+>     for i in range(steps):
+>         sumatory += f(a + (i + 0.5) * dx) * dx
+>     return sumatory
+> 
+> print(integrate(lambda x: x, 0, 2))
+> # SALIDA:
+> # Aproximadamente 2
 > ```
 
 ### TIPOS DE INTEGRACIÓN

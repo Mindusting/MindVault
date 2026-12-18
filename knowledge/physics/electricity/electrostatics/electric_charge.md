@@ -83,6 +83,10 @@ Las ==🟢**partículas subatómicas**== son aquellas que forman los **átomos**
 > [!note] NOTA
 > El **átomo** de este ejemplo tiene una [**carga eléctrica neutra**](#^neutral-electrical-status), ya que el número de protones y electrones es el mismo, por lo que la carga positiva y negativa se cancelan.
 
+```python
+e = 1.602176634e-19
+```
+
 ### ESTADO ELÉCTRICO DE UN CUERPO
 
 Dependiendo del ==🟢valance de la cantidade protones y electrones dentro de un cuerpo==, se puede clasificar dicho cuerpo con uno de los siguientes tres estados:
