@@ -1,10 +1,11 @@
 ---
+ai: "w"
 aliases: [Principio de superposición]
 author: Mindusting
-corrected: true
-creationDate: 2026-11-09 03:14:27
+corrected: false
+creationDate: 2026-11-09
 headerFile: false
-modificationDate: 2026-11-10 12:25:04
+modificationDate: 2026-12-18
 rating:
 tags: [Electricity]
 ---
@@ -17,15 +18,15 @@ tags: [Electricity]
 > - [Campo eléctrico](electric_field.md)
 
 > [!important] CONCEPTOS IMPORTANTES
-> - La fuerza eléctrica es una **magnitud vectorial**.
+> - La fuerza eléctrica es una [**magnitud vectorial**](../../../mathematic/linear_algebra/vector.md#MAGNITUD%20DE%20UN%20VECTOR).
 > - Cada carga ejerce una fuerza sobre las demás de forma independiente.
 > - La fuerza resultante es la **suma vectorial** de todas las fuerzas.
 > - Las fuerzas pueden sumarse o compensarse dependiendo de su dirección y sentido.
-> - Una fuerza resultante nula no significa que no existan fuerzas individuales.
+> - Una fuerza resultante [nula](../../../mathematic/linear_algebra/vector.md#VECTOR%20NULO) no significa que no existan fuerzas individuales.
 
 ## DEFINICIÓN
 
-El **principio de superposición** establece que la fuerza eléctrica total sobre una carga es igual a la suma vectorial de las fuerzas ejercidas por las demás cargas.
+==🟠El **principio de superposición** establece que la fuerza eléctrica total sobre una carga es igual a la suma vectorial de las fuerzas ejercidas por las demás cargas.==
 
 > [!abstract] FÓRMULA
 > 
@@ -35,12 +36,12 @@ El **principio de superposición** establece que la fuerza eléctrica total sobr
 > - $\vec{F}_i$: fuerza ejercida por cada carga en Newtons ($N$).
 > - $n$: número de fuerzas que actúan sobre la carga.
 
-Cada fuerza individual se calcula mediante la [ley de Coulomb](coulombs_law.md):
+==🟣Cada fuerza individual se calcula mediante la [ley de Coulomb](coulombs_law.md):==
 
 $$F = k\frac{|q_1 q_2|}{r^2}$$
 
 > [!note] NOTA (para programadores)
-> Si vienes del mundillo de la programación, el sumatorio de un conjunto de fuerzas es el equivalente a tener una lista de números (*siendo estas las fuerzas*), y se sumen todos los números.
+> Si vienes del mundillo de la programación, el sumatorio de un conjunto de fuerzas es el equivalente a tener una lista de números (*siendo estos las fuerzas*) y sumar todos estos.
 > 
 > Una pequeña diferencia que hay entre $i$ en la fórmula matemática y la `i` en el código, es que en matemáticas el *index* empieza por $1$ mientras que en programación empieza por `0`, pero la idea sigue siendo la misma.
 > 
@@ -57,7 +58,7 @@ $$F = k\frac{|q_1 q_2|}{r^2}$$
 > # Fuerza total: -3
 > ```
 > 
-> Una forma más compacta de hacerlo es usando la función `sum`, esta equivale más a lo que es un sumatorio, pero el código de arriba permite ver más equivalencias entre la fórmula matemática y el código.
+> Una forma más compacta de hacerlo es usando la función [`sum`](../../../computer_science/programming/language/python/basic/builtins/sum.md), esta equivale al sumatorio en matemáticas, pero el código de arriba permite ver mejor la equivalencia entre la fórmula matemática y el código.
 > 
 > ```python
 > F = [3, 2, -8] # Conjunto de fuerzas
@@ -73,10 +74,10 @@ $$F = k\frac{|q_1 q_2|}{r^2}$$
 
 ### UNA DIMENSIÓN
 
-Cuando las cargas están alineadas sobre un mismo eje, se utiliza el signo de cada fuerza para representar su sentido.
+==🔵Cuando las cargas están alineadas sobre un mismo eje, se utiliza el signo de cada fuerza para representar su sentido.==
 
-- **Positivo (+):** fuerza hacia la derecha.
-- **Negativo (−):** fuerza hacia la izquierda.
+- ==🟣**Positivo (+):** fuerza hacia la derecha.==
+- ==🟣**Negativo (−):** fuerza hacia la izquierda.==
 
 > [!abstract] FÓRMULA
 > 
@@ -93,10 +94,20 @@ Cuando las cargas están alineadas sobre un mismo eje, se utiliza el signo de ca
 > $$
 > 
 > **Resultado:** una fuerza de $5\ \mathrm{N}$ hacia la derecha.
+> 
+> ```python
+> F = [8, -3] # Conjunto de fuerzas
+> 
+> F_total = sum(F) # Cálculo del sumatorio
+> 
+> print(f"Fuerza total: {F_total}")
+> # SALIDA:
+> # Fuerza total: 5
+> ```
 
 ### DOS DIMENSIONES
 
-Cuando las fuerzas tienen distintas direcciones, se suman sus componentes por separado.
+==🟣Cuando las fuerzas tienen distintas direcciones, se suman sus componentes por separado.==
 
 > [!abstract] FÓRMULAS
 > 
@@ -107,6 +118,35 @@ Cuando las fuerzas tienen distintas direcciones, se suman sus componentes por se
 > La magnitud de la fuerza resultante es:
 > 
 > $$|\vec{F}_{total}| = \sqrt{F_x^2 + F_y^2}$$
+
+> [!example] EJEMPLO
+> Para este ejemplo se usa la [clase `Vector2`](../../../mathematic/linear_algebra/vector.md#VECTOR%202D%20EN%20PYTHON) definida en la documentación sobre [vectores](../../../mathematic/linear_algebra/vector.md).
+> ```python
+> forces = [
+>     Vector2( 3,  2),
+>     Vector2(-8,  4),
+>     Vector2( 5, -3),
+>     Vector2( 7, -6),
+> ]
+> 
+> force_total = Vector2(0, 0)
+> for force in forces:
+>     force_total += force
+> 
+> for i, force in enumerate(forces):
+>     print(f"F{i + 1} = {tuple(force)}")
+> print()
+> print(f"  F_total   = {tuple(force_total)}")
+> print(f"||F_total|| = {force_total.mag():.3f}")
+> # SALIDA:
+> # F1 = (3, 2)
+> # F2 = (-8, 4)
+> # F3 = (5, -3)
+> # F4 = (7, -6)
+> # 
+> #   F_total   = (7, -3)
+> # ||F_total|| = 7.616
+> ```
 
 ## EJEMPLOS
 

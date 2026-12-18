@@ -1,5 +1,5 @@
 ---
-aliases: [Filtro en Python]
+aliases: [Función filter en Python]
 author: Mindusting
 corrected: true
 creationDate: 2026-09-05 12:40:09

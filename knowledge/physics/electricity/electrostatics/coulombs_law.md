@@ -18,7 +18,7 @@ tags: [Electricity]
 > - [Campo eléctrico](electric_field.md)
 
 > [!important] CONCEPTOS IMPORTANTES
-> - La fuerza eléctrica se mide en **newtons** ($N$), no en [culombios](electric_charge.md#UNIDAD%20DE%20MEDIDA).
+> - La fuerza eléctrica se mide en **Newtons** ($N$), no en [culombios](electric_charge.md#UNIDAD%20DE%20MEDIDA).
 > - La distancia debe expresarse en metros.
 > - Las cargas deben expresarse en [**culombios** ($C$)](electric_charge.md#UNIDAD%20DE%20MEDIDA).
 > - El valor de $k$ indicado en los ejemplos corresponde al vacío; en otros medios puede cambiar.
