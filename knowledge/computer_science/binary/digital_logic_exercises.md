@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: [Digital design exercises]
 author: Mindusting
 corrected: false
-creationDate: 2026-12-01 08:38:08
+creationDate: 2026-12-01
 headerFile: false
-modificationDate: 2026-12-01 09:05:34
+modificationDate: 2026-12-23
 rating: 
 tags: [Binary, DigitalLogic]
 ---

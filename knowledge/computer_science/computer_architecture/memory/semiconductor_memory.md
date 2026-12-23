@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: [Semiconductor memory]
 author: Mindusting
 corrected: false
-creationDate: 2026-12-01 10:35:01
+creationDate: 2026-12-01
 headerFile: false
-modificationDate: 2026-12-01 11:42:25
+modificationDate: 2026-12-23
 rating: 
 tags: [ComputerArchitecture]
 ---

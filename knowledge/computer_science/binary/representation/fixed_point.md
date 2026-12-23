@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: [Fixed-point, Q format]
 author: Mindusting
 corrected: false
-creationDate: 2026-11-24 04:29:24
+creationDate: 2026-11-24
 headerFile: false
-modificationDate: 2026-12-01 09:06:13
+modificationDate: 2026-12-23
 rating: 
 tags: [Binary, DigitalLogic]
 ---

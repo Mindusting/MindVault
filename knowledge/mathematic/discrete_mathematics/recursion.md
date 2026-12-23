@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: [Recursión en matemáticas]
 author: Mindusting
 corrected: false
-creationDate: 2026-10-23 03:52:00
+creationDate: 2026-10-23
 headerFile: false
-modificationDate: 2026-11-15 06:43:18
+modificationDate: 2026-12-23
 rating: 
 tags: [Math]
 ---

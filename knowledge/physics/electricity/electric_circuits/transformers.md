@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: ["Transformadores"]
 author: Mindusting
 corrected: false
-creationDate: 2026-12-01 06:04:00
+creationDate: 2026-12-01
 headerFile: false
-modificationDate: 2026-12-01 07:19:55
+modificationDate: 2026-12-23
 rating:
 tags: [Electricity]
 ---

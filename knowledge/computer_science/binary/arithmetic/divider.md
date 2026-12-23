@@ -1,8 +1,12 @@
 ---
+ai: "x"
 aliases: [Divisor binario, Restoring division]
 author: Mindusting
 corrected: false
+creationDate: 2026-11-24
 headerFile: false
+modificationDate: 2026-12-23
+rating: 
 tags: [Binary, DigitalLogic]
 ---
 
@@ -19,11 +23,13 @@ tags: [Binary, DigitalLogic]
 > - Puede implementarse con el algoritmo de división larga, sin dividir mediante instrucciones especiales.
 > - La división entera por cero es inválida; al operar con signo hay que definir cómo se redondea el cociente.
 > - En ancho fijo, dividir el mínimo negativo entre -1 puede **desbordar**.
+
 ## DEFINICIÓN
 
 La **división entera** de un dividendo $A$ entre un divisor $B\ne0$ produce un cociente $Q$ y un resto $R$. Para operandos sin signo, se cumple:
 
 > [!abstract] IDENTIDAD
+> 
 > $$A=BQ+R,\qquad0\le R<B$$
 
 La división larga binaria es muy parecida a la decimal: vamos incorporando bits del dividendo, comprobamos si el divisor cabe y, si cabe, lo restamos.
@@ -52,12 +58,12 @@ Este algoritmo también se conoce, en su forma hardware habitual, como una varia
 > [!warning] ANCHO FIJO
 > En hardware, el resto parcial debe poder representar el valor temporal al desplazar y añadir el bit siguiente. Una implementación directa puede usar **$n+1$ bits para el resto temporal**, o diseñar las comparaciones y desplazamientos para evitar perder un bit. No se debe truncar ese resto antes de comparar con el divisor.
 
-## EJEMPLO PASO A PASO: $13\div3$
+## EJEMPLO PASO A PASO: $13\DIV3$
 
 Dividendo: `1101₂` (13). Divisor: `0011₂` (3). Procesamos los bits `1`, `1`, `0`, `1` de izquierda a derecha:
 
 | Paso | Bit incorporado | Resto antes de comparar | ¿Resto ≥ 3? | Bit de Q | Nuevo resto |
-| ---: | :-: | ---: | :-: | :-: | ---: |
+| ---: |:-: | ---: |:-: |:-: | ---: |
 | 1 | 1 | 1 | No | 0 | 1 |
 | 2 | 1 | 3 | Sí | 1 | 0 |
 | 3 | 0 | 0 | No | 0 | 0 |
@@ -66,6 +72,7 @@ Dividendo: `1101₂` (13). Divisor: `0011₂` (3). Procesamos los bits `1`, `1`,
 Cociente obtenido: `0100₂` (4). Resto: `0001₂` (1).
 
 > [!example] COMPROBACIÓN
+> 
 > $$13=3\cdot4+1$$
 
 ## COMPONENTES DE UN DIVISOR
@@ -90,9 +97,10 @@ En muchas ISA y lenguajes habituales, la división entera con signo **trunca hac
 - Si el resto es distinto de cero, conserva el signo del **dividendo**.
 - Siempre se cumple $A=BQ+R$ y $|R|<|B|$.
 
-> [!example] EJEMPLO — $-13\div3$
+> [!example] EJEMPLO—$-13\div3$
+> 
 > $$Q=-4,\qquad R=-1$$
->
+> 
 > Comprobación: $-13=3\cdot(-4)+(-1)$.
 
 > [!warning] CONVENCIÓN IMPORTANTE

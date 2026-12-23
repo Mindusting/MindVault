@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: [Comunicación y liderazgo]
 author: Mindusting
 corrected: false
-creationDate: 2026-12-02 12:00:00
+creationDate: 2026-12-02
 headerFile: true
-modificationDate: 2026-12-02 07:24:27
+modificationDate: 2026-12-23
 rating:
 tags: [Communication, Leadership]
 ---

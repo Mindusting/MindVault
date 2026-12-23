@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: [Instruction cycle, Fetch decode execute]
 author: Mindusting
 corrected: false
-creationDate: 2026-12-01 08:38:10
+creationDate: 2026-12-01
 headerFile: false
-modificationDate: 2026-12-01 08:56:28
+modificationDate: 2026-12-23
 rating: 
 tags: [ComputerArchitecture]
 ---

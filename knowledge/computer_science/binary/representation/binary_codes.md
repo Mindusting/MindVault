@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: [Códigos binarios, BCD, Gray]
 author: Mindusting
 corrected: false
-creationDate: 2026-12-02 04:27:00
+creationDate: 2026-12-02
 headerFile: false
-modificationDate: 2026-12-02 01:11:30
+modificationDate: 2026-12-23
 rating:
 tags: [Binary, DigitalLogic]
 ---

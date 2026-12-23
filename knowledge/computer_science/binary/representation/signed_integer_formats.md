@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: [Sign magnitude, Ones complement, Twos complement]
 author: Mindusting
 corrected: false
-creationDate: 2026-12-01 08:38:10
+creationDate: 2026-12-01
 headerFile: false
-modificationDate: 2026-12-01 09:06:29
+modificationDate: 2026-12-23
 rating: 
 tags: [Binary, DigitalLogic]
 ---

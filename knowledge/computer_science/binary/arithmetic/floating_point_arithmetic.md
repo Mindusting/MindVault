@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: [Floating point arithmetic, FPU]
 author: Mindusting
 corrected: false
-creationDate: 2026-12-01 08:38:06
+creationDate: 2026-12-01
 headerFile: false
-modificationDate: 2026-12-01 09:21:08
+modificationDate: 2026-12-23
 rating: 
 tags: [Binary, DigitalLogic]
 ---

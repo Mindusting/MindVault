@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: [I/O controller, peripherals]
 author: Mindusting
 corrected: false
-creationDate: 2026-12-01 10:35:01
+creationDate: 2026-12-01
 headerFile: false
-modificationDate: 2026-12-01 11:54:00
+modificationDate: 2026-12-23
 rating: 
 tags: [ComputerArchitecture]
 ---

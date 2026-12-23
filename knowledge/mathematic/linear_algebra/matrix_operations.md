@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: [Operaciones matriciales]
 author: Mindusting
 corrected: false
-creationDate: 2026-11-10 04:31:51
+creationDate: 2026-11-10
 headerFile: false
-modificationDate: 2026-11-12 01:07:10
+modificationDate: 2026-12-23
 rating: 
 tags: [Math]
 ---
@@ -226,7 +227,7 @@ Propiedades (siempre que las dimensiones sean compatibles):
 > # [[0 2]
 > #  [0 3]]
 > ```
->
+> 
 > `A @ B` también puede escribirse `np.matmul(A, B)`. Si las dimensiones no son compatibles, NumPy lanza un `ValueError`.
 
 ## MATRIZ TRANSPUESTA

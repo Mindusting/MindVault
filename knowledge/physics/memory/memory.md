@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: ["Fundamentos físicos de las memorias"]
 author: Mindusting
 corrected: false
-creationDate: 2026-12-01 06:04:00
+creationDate: 2026-12-01
 headerFile: true
-modificationDate: 2026-12-01 07:07:19
+modificationDate: 2026-12-23
 rating:
 tags: [Memory]
 ---

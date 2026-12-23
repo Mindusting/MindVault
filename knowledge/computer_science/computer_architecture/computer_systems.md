@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: [Computer systems, Information systems]
 author: Mindusting
 corrected: false
-creationDate: 2026-12-01 08:38:10
+creationDate: 2026-12-01
 headerFile: false
-modificationDate: 2026-12-01 08:53:07
+modificationDate: 2026-12-23
 rating: 
 tags: [ComputerArchitecture]
 ---

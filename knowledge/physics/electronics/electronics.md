@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: ["Electrónica y semiconductores"]
 author: Mindusting
 corrected: false
-creationDate: 2026-12-01 06:04:00
+creationDate: 2026-12-01
 headerFile: true
-modificationDate: 2026-12-03 05:22:48
+modificationDate: 2026-12-23
 rating:
 tags: [Electronics]
 ---

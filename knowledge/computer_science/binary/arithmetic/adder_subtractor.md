@@ -1,8 +1,12 @@
 ---
+ai: "x"
 aliases: [Sumador-restador, Adder subtractor]
 author: Mindusting
 corrected: false
+creationDate: 2026-11-24
 headerFile: false
+modificationDate: 2026-12-23
+rating: 
 tags: [Binary, DigitalLogic]
 ---
 
@@ -19,13 +23,15 @@ tags: [Binary, DigitalLogic]
 > - Un bit de control $M$ puede decidir entre sumar (`0`) y restar (`1`).
 > - Para hacer la resta correctamente hay que **invertir todos los bits de B y sumar 1**; invertir B sin añadir 1 daría otro resultado.
 > - Las banderas de **acarreo**, **cero**, **signo** y **desbordamiento** permiten interpretar resultados.
+
 ## DEFINICIÓN
 
 No es necesario fabricar un circuito totalmente distinto para restar números binarios. Si ya tenemos un **sumador de $n$ bits**, podemos reutilizarlo aprovechando el [complemento a dos](../representation/twos_complement.md).
 
 > [!abstract] IDENTIDAD FUNDAMENTAL
+> 
 > $$A-B=A+(\overline B+1)$$
->
+> 
 > Las operaciones de ancho fijo se realizan módulo $2^n$.
 
 ## CONTROL DE SUMA O RESTA
@@ -38,12 +44,13 @@ Añadimos una señal de control $M$:
 Cada bit de B pasa por una puerta XOR con $M$. La entrada inicial de acarreo del sumador también recibe $M$.
 
 > [!abstract] FÓRMULA DEL CIRCUITO
+> 
 > $$R=A+(B\oplus\underbrace{MM\ldots M}_{n\text{ bits}})+M\pmod{2^n}$$
->
+> 
 > Equivalentemente, para cada posición $i$: $B'_i=B_i\oplus M$ y $C_0=M$.
 
 | M | $B_i\oplus M$ | $C_0$ | Operación |
-| :-: | --- | :-: | --- |
+|:-: | --- |:-: | --- |
 | 0 | $B_i$ | 0 | $A+B$ |
 | 1 | $\overline{B_i}$ | 1 | $A-B$ |
 
@@ -60,9 +67,9 @@ flowchart LR
 
 ## EJEMPLO DE SUMA
 
-> [!example] EJEMPLO — `5 + 3` CON 8 BITS
+> [!example] EJEMPLO—`5 + 3` CON 8 BITS
 > `M=0` deja B intacto y fija el acarreo inicial a 0.
->
+> 
 > ```text
 >    A: 0000 0101  (5)
 >    B: 0000 0011  (3)
@@ -72,9 +79,9 @@ flowchart LR
 
 ## EJEMPLO DE RESTA
 
-> [!example] EJEMPLO — `5 - 3` CON 8 BITS
+> [!example] EJEMPLO—`5 - 3` CON 8 BITS
 > `M=1`: invertir todos los bits de B y poner `C_in=1`.
->
+> 
 > ```text
 >    A:       0000 0101   (+5)
 >    B:       0000 0011   (+3)
@@ -84,10 +91,11 @@ flowchart LR
 >    Suma:  1 0000 0010
 >    R:       0000 0010   (+2)
 > ```
->
+> 
 > El `1` extra de la izquierda es el **acarreo de salida**, que no pertenece al resultado de 8 bits.
 
-> [!example] EJEMPLO — `2 - 5` CON 8 BITS
+> [!example] EJEMPLO—`2 - 5` CON 8 BITS
+> 
 > ```text
 >    A:       0000 0010
 >    B:       0000 0101
@@ -96,7 +104,7 @@ flowchart LR
 >    -------------------
 >    R:       1111 1101  (-3 en complemento a dos)
 > ```
->
+> 
 > En este caso no hay acarreo exterior (`C_out=0`): para una resta **sin signo** indica préstamo. Como operación **con signo**, el resultado -3 es válido y no hay desbordamiento.
 
 ## BANDERAS DEL RESULTADO
@@ -119,8 +127,9 @@ En una **resta**, hay desbordamiento cuando $A$ y $B$ tienen signos diferentes y
 Otra forma de calcularlo en suma/resta de complemento a dos es:
 
 > [!abstract] DESBORDAMIENTO
+> 
 > $$V=C_{n-1}\oplus C_n$$
->
+> 
 > $C_{n-1}$ es el acarreo que **entra** al bit de signo y $C_n$ el que **sale** de él.
 
 > [!warning] NO CONFUNDIR ACARREO Y DESBORDAMIENTO

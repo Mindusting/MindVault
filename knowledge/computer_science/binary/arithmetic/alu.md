@@ -1,9 +1,12 @@
 ---
+ai: "x"
 aliases: [Arithmetic Logic Unit, ALU]
 author: Mindusting
 corrected: false
+creationDate: 2026-11-24
 headerFile: false
-modificationDate: 2026-12-02 04:27:00
+modificationDate: 2026-12-23
+rating: 
 tags: [Binary, DigitalLogic]
 ---
 
@@ -19,6 +22,7 @@ tags: [Binary, DigitalLogic]
 > - Puede reutilizar el mismo sumador para suma, resta y algunas comparaciones.
 > - Un multiplexador elige qué salida interna entrega la ALU.
 > - Las banderas de estado ayudan a interpretar resultados y ejecutar decisiones.
+
 ## DEFINICIÓN
 
 Una **unidad aritmético-lógica**, o **ALU** (*Arithmetic Logic Unit*), es un componente que ejecuta operaciones sobre palabras binarias, como suma, resta, AND, OR, XOR y comparaciones.
@@ -105,16 +109,16 @@ Los registros suministran operandos estables y capturan resultados en instantes 
 
 > [!example] EJEMPLO - RESULTADO Y DESBORDAMIENTO
 > Considera una ALU de 8 bits con $A=120$ y $B=20$.
->
+> 
 > ```text
 >   01111000
 > + 00010100
 > ----------
 >   10001100
 > ```
->
+> 
 > Los ocho bits del resultado representan 140 sin signo o -116 con signo. El resultado no es cero (`Z=0`), el bit alto vale 1 (`N=1`) y no existe acarreo de salida (`C=0`). Sin embargo, la suma de dos operandos positivos produce un patrón con signo negativo (`V=1`). El resultado matemático 140 no cabe en el intervalo con signo [-128,127].
->
+> 
 > Por tanto, C y V describen propiedades distintas. C permite detectar desbordamientos en una suma sin signo; V detecta desbordamientos con signo. N solo copia el bit alto, por lo que su valor no basta para decidir si el resultado matemático con signo es negativo cuando hay desbordamiento.
 
 ## EJERCICIOS

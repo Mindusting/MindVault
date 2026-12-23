@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: [Implementación física de puertas lógicas, Optimización de transistores, Physical logic gates]
 author: Mindusting
 corrected: false
-creationDate: 2026-12-03 05:16:00
+creationDate: 2026-12-03
 headerFile: false
-modificationDate: 2026-12-03 05:44:41
+modificationDate: 2026-12-23
 rating:
 tags: [Binary, DigitalLogic, Electronics]
 ---

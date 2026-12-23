@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: [Shift register, SISO, SIPO, PISO, PIPO]
 author: Mindusting
 corrected: false
-creationDate: 2026-12-01 08:38:08
+creationDate: 2026-12-01
 headerFile: false
-modificationDate: 2026-12-01 09:20:40
+modificationDate: 2026-12-23
 rating: 
 tags: [Binary, DigitalLogic]
 ---

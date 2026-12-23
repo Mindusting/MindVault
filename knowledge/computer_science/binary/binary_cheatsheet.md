@@ -1,8 +1,12 @@
 ---
+ai: "x"
 aliases: [Chuleta binaria, Binary cheatsheet]
 author: Mindusting
 corrected: false
+creationDate: 2026-11-24
 headerFile: false
+modificationDate: 2026-12-23
+rating: 
 tags: [Binary, DigitalLogic]
 ---
 
@@ -14,6 +18,7 @@ tags: [Binary, DigitalLogic]
 
 > [!important] CONCEPTOS IMPORTANTES
 > - Resumen para consultar rápidamente; las demostraciones y explicaciones están en los documentos principales.
+
 ## BASES Y TAMAÑOS
 
 - Un grupo de $n$ bits tiene $2^n$ patrones.
@@ -74,22 +79,26 @@ tags: [Binary, DigitalLogic]
 
 > [!abstract] SUMADORES
 > **Medio sumador:**
+> 
 > $$S=A\oplus B,\qquad C_{out}=AB$$
->
+> 
 > **Sumador completo:**
+> 
 > $$S=A\oplus B\oplus C_{in}$$
+> 
 > $$C_{out}=AB+C_{in}(A\oplus B)$$
 
 > [!abstract] SUMADOR/RESTADOR
+> 
 > $$B'_i=B_i\oplus M,\qquad C_0=M$$
->
+> 
 > - $M=0$: suma.
 > - $M=1$: resta, invirtiendo B y sumando 1.
 > - Desbordamiento con signo: $V=C_{n-1}\oplus C_n$.
 
 > [!abstract] MULTIPLICACIÓN Y DIVISIÓN
 > Multiplicación: $A\cdot B=\sum b_i(A\ll i)$.
->
+> 
 > División entera sin signo: $A=BQ+R$, donde $0\le R<B$.
 
 ## BANDERAS

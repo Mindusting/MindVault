@@ -1,11 +1,12 @@
 ---
+ai: "x"
 aliases: [Liderazgo y compromiso]
 author: Mindusting
 corrected: false
-creationDate: 2026-12-02 12:00:00
+creationDate: 2026-12-02
 cssclasses: center-mermaid
 headerFile: false
-modificationDate: 2026-12-02 08:26:30
+modificationDate: 2026-12-23
 rating:
 tags: [Communication, Leadership]
 ---

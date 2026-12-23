@@ -1,10 +1,11 @@
 ---
+ai: "w"
 aliases: [Predicados en matemáticas]
 author: Mindusting
 corrected: false
-creationDate: 2026-10-21 07:07:04
+creationDate: 2026-10-21
 headerFile: false
-modificationDate: 2026-11-15 05:11:43
+modificationDate: 2026-12-23
 rating: 
 tags: [Math]
 ---

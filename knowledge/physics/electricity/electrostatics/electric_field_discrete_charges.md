@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: [Campo eléctrico de cargas discretas]
 author: Mindusting
 corrected: false
-creationDate: 2026-12-01 06:04:00
+creationDate: 2026-12-01
 headerFile: false
-modificationDate: 2026-12-02 03:56:39
+modificationDate: 2026-12-23
 rating:
 tags: [Electricity]
 ---

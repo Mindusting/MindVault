@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: [Boolean functions, SOP, POS, Minterm, Maxterm]
 author: Mindusting
 corrected: false
-creationDate: 2026-12-01 08:38:09
+creationDate: 2026-12-01
 headerFile: false
-modificationDate: 2026-12-01 09:08:27
+modificationDate: 2026-12-23
 rating: 
 tags: [Binary, DigitalLogic]
 ---

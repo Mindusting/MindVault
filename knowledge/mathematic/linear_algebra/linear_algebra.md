@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: [Álgebra lineal en matemáticas]
 author: Mindusting
 corrected: false
-creationDate: 2026-10-21 07:27:22
+creationDate: 2026-10-21
 headerFile: false
-modificationDate: 2026-12-03 05:42:18
+modificationDate: 2026-12-23
 rating: 
 tags: [Math]
 ---

@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: [Matrices cero-uno]
 author: Mindusting
 corrected: false
-creationDate: 2026-11-10 04:31:51
+creationDate: 2026-11-10
 headerFile: false
-modificationDate: 2026-11-15 05:58:42
+modificationDate: 2026-12-23
 rating: 
 tags: [Math]
 ---

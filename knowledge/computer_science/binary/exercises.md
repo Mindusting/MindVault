@@ -1,8 +1,12 @@
 ---
+ai: "x"
 aliases: [Ejercicios de binario]
 author: Mindusting
 corrected: false
+creationDate: 2026-11-24
 headerFile: false
+modificationDate: 2026-12-23
+rating: 
 tags: [Binary, DigitalLogic]
 ---
 
@@ -16,7 +20,8 @@ tags: [Binary, DigitalLogic]
 > - Los ejercicios están ordenados desde la representación de números hasta los circuitos.
 > - Resuelve cada apartado antes de consultar las [soluciones](solutions.md).
 > - Indica siempre el **número de bits** y si un entero es con o sin signo.
-## BLOQUE 1 — FUNDAMENTOS
+
+## BLOQUE 1—FUNDAMENTOS
 
 **1.** Convierte `10110101₂` a decimal y a hexadecimal. Indica el peso de cada bit activo.
 
@@ -28,7 +33,7 @@ tags: [Binary, DigitalLogic]
 
 **5.** Para A=`10101100` y B=`11001010` (ambos 8 bits), calcula AND, OR, XOR y NOT A.
 
-## BLOQUE 2 — ENTEROS CON SIGNO
+## BLOQUE 2—ENTEROS CON SIGNO
 
 **6.** Indica los rangos de 8 bits sin signo y en complemento a dos.
 
@@ -42,7 +47,7 @@ tags: [Binary, DigitalLogic]
 
 **11.** ¿Qué sucede al negar `10000000` en complemento a dos de 8 bits? ¿Por qué?
 
-## BLOQUE 3 — COMA FIJA Y FLOTANTE
+## BLOQUE 3—COMA FIJA Y FLOTANTE
 
 **12.** Con una representación con signo de 8 bits y 4 bits fraccionarios, interpreta `1110 1000` y calcula el paso mínimo.
 
@@ -52,7 +57,7 @@ tags: [Binary, DigitalLogic]
 
 **15.** Explica por qué `0,1` puede sufrir redondeo incluso cuando su representación decimal es corta.
 
-## BLOQUE 4 — LÓGICA Y COMPONENTES
+## BLOQUE 4—LÓGICA Y COMPONENTES
 
 **16.** Completa los valores AND, XOR, NAND y XNOR para A=1 y B=0.
 
@@ -64,7 +69,7 @@ tags: [Binary, DigitalLogic]
 
 **20.** En un decodificador 2:4 activo en alto, ¿qué salida se activa para `A=0,B=1`? Escribe la expresión de esa salida.
 
-## BLOQUE 5 — ARITMÉTICA
+## BLOQUE 5—ARITMÉTICA
 
 **21.** Diseña un medio sumador: da ecuaciones y tabla de verdad.
 
@@ -82,7 +87,7 @@ tags: [Binary, DigitalLogic]
 
 **28.** ¿En qué situación la resta $A-B$ puede usar el bit de signo de su resultado para decidir `A<B` de forma incorrecta si no se tiene en cuenta el desbordamiento?
 
-## BLOQUE 6 — DISEÑO DE UNA ALU
+## BLOQUE 6—DISEÑO DE UNA ALU
 
 **29.** Propón una ALU que haga AND, XOR, suma y resta. Indica las líneas de selección necesarias y qué bloques se reutilizan.
 

@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: [Binary, Sistemas digitales]
 author: Mindusting
 corrected: false
-creationDate: 2026-11-23 02:34:25
+creationDate: 2026-11-23
 headerFile: true
-modificationDate: 2026-12-03 05:44:55
+modificationDate: 2026-12-23
 rating: 
 tags: [Binary]
 ---

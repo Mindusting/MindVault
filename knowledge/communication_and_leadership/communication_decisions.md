@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: [Criterios de decisión en la comunicación]
 author: Mindusting
 corrected: false
 creationDate: 2026-12-02
 headerFile: false
-modificationDate: 2026-12-02
+modificationDate: 2026-12-23
 rating:
 tags: [Communication, Leadership]
 ---
@@ -120,7 +121,7 @@ Antes de emitir un mensaje, conviene identificar tres elementos:
 
 > [!example] EJEMPLO
 > Una empresa decide cambiar su procedimiento de revisión de código.
->
+> 
 > - Cómo: reunión breve, explicación escrita y canal para dudas.
 > - Para qué: conseguir que el equipo adopte un procedimiento compartido que reduzca errores.
 > - Por qué: se han producido fallos que podían haberse detectado antes de publicar el programa; se explica qué cambia y qué consecuencias se quieren evitar.

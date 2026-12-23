@@ -1,8 +1,12 @@
 ---
+ai: "x"
 aliases: [Soluciones de binario]
 author: Mindusting
 corrected: false
+creationDate: 2026-11-24
 headerFile: false
+modificationDate: 2026-12-23
+rating: 
 tags: [Binary, DigitalLogic]
 ---
 
@@ -15,7 +19,8 @@ tags: [Binary, DigitalLogic]
 > [!important] CONCEPTOS IMPORTANTES
 > - Se muestran resultados y procedimientos de los ejercicios de [práctica](exercises.md).
 > - Comprueba las operaciones y presta atención al ancho y al signo.
-## BLOQUE 1 — FUNDAMENTOS
+
+## BLOQUE 1—FUNDAMENTOS
 
 **1.** `10110101₂` tiene activos los pesos $128+32+16+4+1=181$. En hexadecimal, agrupando `1011 0101`, es `0xB5`.
 
@@ -36,7 +41,7 @@ XOR    0110 0110
 NOT A  0101 0011
 ```
 
-## BLOQUE 2 — ENTEROS CON SIGNO
+## BLOQUE 2—ENTEROS CON SIGNO
 
 **6.** Sin signo: $[0,255]$. Con signo en complemento a dos: $[-128,127]$.
 
@@ -50,7 +55,7 @@ NOT A  0101 0011
 
 **11.** `1000 0000` representa -128. Invertir → `0111 1111`; sumar 1 → `1000 0000`. El valor matemático +128 no cabe en 8 bits con signo: **desbordamiento**.
 
-## BLOQUE 3 — COMA FIJA Y FLOTANTE
+## BLOQUE 3—COMA FIJA Y FLOTANTE
 
 **12.** `1110 1000` es -24 como entero con signo; dividido por 16 da **-1,5**. Paso: $1/16=0.0625$.
 
@@ -60,7 +65,7 @@ NOT A  0101 0011
 
 **15.** $0.1_{10}$ tiene una expansión binaria periódica infinita. Un significando finito solo puede guardar un número limitado de bits y debe redondear.
 
-## BLOQUE 4 — LÓGICA Y COMPONENTES
+## BLOQUE 4—LÓGICA Y COMPONENTES
 
 **16.** Para A=1, B=0: AND=0; XOR=1; NAND=1; XNOR=0.
 
@@ -72,7 +77,7 @@ NOT A  0101 0011
 
 **20.** Se activa **Y1**. Ecuación: $Y_1=\overline A\land B$.
 
-## BLOQUE 5 — ARITMÉTICA
+## BLOQUE 5—ARITMÉTICA
 
 **21.** Medio sumador: $S=A\oplus B$ y $C=AB$. Filas `(A,B → S,C)`: `00→00`, `01→10`, `10→10`, `11→01`.
 
@@ -90,7 +95,7 @@ NOT A  0101 0011
 
 **28.** Si la resta con signo **desborda**, el MSB del resultado puede no representar correctamente el signo de la diferencia matemática. Por ejemplo, en 8 bits $127-(-1)=128$ da patrón `1000 0000` (N=1), pero $127$ **no** es menor que $-1$. Hay que corregir con **`N XOR V`**: en este caso V=1 y `N XOR V=0`.
 
-## BLOQUE 6 — DISEÑO DE UNA ALU
+## BLOQUE 6—DISEÑO DE UNA ALU
 
 **29.** Cuatro operaciones necesitan **2 bits de selección**. Un bloque lógico produce AND y XOR; un **único sumador/restador** calcula tanto suma como resta con XOR sobre B y acarreo inicial controlado. Un **MUX 4:1 por bit** elige qué resultado se entrega.
 

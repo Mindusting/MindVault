@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: ["Circuitos RLC en serie y en paralelo"]
 author: Mindusting
 corrected: false
-creationDate: 2026-12-01 06:04:00
+creationDate: 2026-12-01
 headerFile: false
-modificationDate: 2026-12-01 07:19:48
+modificationDate: 2026-12-23
 rating:
 tags: [Electricity]
 ---

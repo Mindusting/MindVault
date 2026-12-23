@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: ["Escritura y lectura magnética"]
 author: Mindusting
 corrected: false
-creationDate: 2026-12-01 06:04:00
+creationDate: 2026-12-01
 headerFile: false
-modificationDate: 2026-12-01 07:05:35
+modificationDate: 2026-12-23
 rating:
 tags: [Memory]
 ---

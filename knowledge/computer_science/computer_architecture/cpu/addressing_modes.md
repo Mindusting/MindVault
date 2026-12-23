@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: [Addressing modes, effective address]
 author: Mindusting
 corrected: false
-creationDate: 2026-12-01 10:35:01
+creationDate: 2026-12-01
 headerFile: false
-modificationDate: 2026-12-01 11:56:49
+modificationDate: 2026-12-23
 rating: 
 tags: [ComputerArchitecture]
 ---

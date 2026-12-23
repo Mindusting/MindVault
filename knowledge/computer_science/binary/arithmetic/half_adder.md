@@ -1,8 +1,12 @@
 ---
+ai: "x"
 aliases: [Half adder]
 author: Mindusting
 corrected: false
+creationDate: 2026-11-24
 headerFile: false
+modificationDate: 2026-12-23
+rating: 
 tags: [Binary, DigitalLogic]
 ---
 
@@ -16,6 +20,7 @@ tags: [Binary, DigitalLogic]
 > - Un **medio sumador** suma dos bits, sin acarreo de entrada.
 > - La salida de suma se calcula con **XOR** y el acarreo con **AND**.
 > - Es el bloque más sencillo para entender un sumador completo.
+
 ## DEFINICIÓN
 
 Un **medio sumador** (*half adder*) es un circuito combinacional que suma dos bits individuales, $A$ y $B$. Produce una salida de suma $S$ y un acarreo de salida $C_{out}$.
@@ -30,7 +35,7 @@ B ─────►│ MEDIO SUMADOR├──► C_out
 ## TABLA DE VERDAD
 
 | A | B | S | $C_{out}$ |
-| :-: | :-: | :-: | :-: |
+|:-: |:-: |:-: |:-: |
 | 0 | 0 | 0 | 0 |
 | 0 | 1 | 1 | 0 |
 | 1 | 0 | 1 | 0 |
@@ -39,7 +44,9 @@ B ─────►│ MEDIO SUMADOR├──► C_out
 La fila `1+1` genera el número binario `10`: el bit bajo es 0 y el acarreo es 1.
 
 > [!abstract] FÓRMULAS
+> 
 > $$S=A\oplus B$$
+> 
 > $$C_{out}=A\land B$$
 
 ## CONSTRUCCIÓN CON PUERTAS
@@ -62,7 +69,8 @@ Un medio sumador **no tiene entrada de acarreo**. Por tanto, resulta insuficient
 
 ## EJEMPLO
 
-> [!example] EJEMPLO — $1+1$
+> [!example] EJEMPLO—$1+1$
+> 
 > ```text
 > A = 1
 > B = 1

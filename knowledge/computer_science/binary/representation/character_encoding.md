@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: [Character encoding, ASCII, EBCDIC, Unicode]
 author: Mindusting
 corrected: false
-creationDate: 2026-12-01 08:38:09
+creationDate: 2026-12-01
 headerFile: false
-modificationDate: 2026-12-02 04:27:00
+modificationDate: 2026-12-23
 rating: 
 tags: [Binary, DigitalLogic]
 ---

@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: [Relaciones binarias]
 author: Mindusting
 corrected: false
-creationDate: 2026-11-10 04:31:51
+creationDate: 2026-11-10
 headerFile: false
-modificationDate: 2026-11-15 05:43:00
+modificationDate: 2026-12-23
 rating: 
 tags: [Math]
 ---

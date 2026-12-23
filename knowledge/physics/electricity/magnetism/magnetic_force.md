@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: [Fuerza magnética y fuerza de Lorentz]
 author: Mindusting
 corrected: false
-creationDate: 2026-12-01 06:04:00
+creationDate: 2026-12-01
 headerFile: false
-modificationDate: 2026-12-01 06:25:00
+modificationDate: 2026-12-23
 rating:
 tags: [Electricity]
 ---

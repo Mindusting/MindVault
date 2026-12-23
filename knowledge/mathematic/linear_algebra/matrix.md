@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: [Matrices en matemáticas]
 author: Mindusting
 corrected: false
-creationDate: 2026-11-10 04:31:51
+creationDate: 2026-11-10
 headerFile: false
-modificationDate: 2026-11-12 01:12:40
+modificationDate: 2026-12-23
 rating: 
 tags: [Math]
 ---

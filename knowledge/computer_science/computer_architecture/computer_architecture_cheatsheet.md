@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: [Computer architecture cheat sheet, Chuleta de arquitectura]
 author: Mindusting
 corrected: false
-creationDate: 2026-12-02 04:27:00
+creationDate: 2026-12-02
 headerFile: false
-modificationDate: 2026-12-02 04:27:00
+modificationDate: 2026-12-23
 rating:
 tags: [ComputerArchitecture]
 ---

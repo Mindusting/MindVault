@@ -1,10 +1,11 @@
 ---
+ai: "w"
 aliases: [Proposiciones en matemáticas]
 author: Mindusting
 corrected: false
-creationDate: 2026-10-21 06:50:39
+creationDate: 2026-10-21
 headerFile: false
-modificationDate: 2026-11-15 05:21:08
+modificationDate: 2026-12-23
 rating: 1
 tags: [Math]
 ---

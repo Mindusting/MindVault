@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: [MIPS instruction formats R I J]
 author: Mindusting
 corrected: false
-creationDate: 2026-12-01 10:35:01
+creationDate: 2026-12-01
 headerFile: false
-modificationDate: 2026-12-01 11:03:50
+modificationDate: 2026-12-23
 rating: 
 tags: [ComputerArchitecture]
 ---
