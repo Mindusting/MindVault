@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: ["Estado de salida en bash"]
 author: Mindusting
 corrected: false
-creationDate: 2026-11-25 12:00:00
+creationDate: 2026-11-25
 headerFile: false
-modificationDate: 2026-11-26 12:46:28
+modificationDate: 2026-12-28
 rating:
 tags: [BashScript, OS/Linux/BASH, Programming]
 ---
@@ -19,6 +20,8 @@ tags: [BashScript, OS/Linux/BASH, Programming]
 > - [Condicionales en bash](conditionals.md)
 > - [Funciones en bash](functions.md)
 > - [Gestión de errores en bash](../advanced/error_handling.md)
+> - [Ejecución asíncrona y sincronización](../advanced/asynchronous_execution.md)
+> - [Señales y trap](../advanced/traps.md)
 
 ## DEFINICIÓN
 
@@ -48,6 +51,20 @@ if printf 'Hola\n'; then
 fi
 false || printf 'La orden falló\n'
 ```
+
+## ESTADO DE UN TRABAJO ASÍNCRONO
+
+`command &` inicia un trabajo sin esperar a que termine. El estado inmediato de la lista asíncrona es 0 y no representa el resultado final del trabajo.
+
+```bash
+( exit 5 ) &
+worker_pid=$!
+wait "$worker_pid"
+status=$?
+printf 'Estado: %d\n' "$status" # 5
+```
+
+Para obtener el resultado utiliza [wait](../advanced/asynchronous_execution.md#WAIT) con el PID guardado en el shell padre. Un `wait` sin argumentos no comprueba el éxito de todos sus hijos; espera a los trabajos asíncronos activos y normalmente devuelve 0.
 
 ## EXIT Y RETURN
 

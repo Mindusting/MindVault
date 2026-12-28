@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: ["Chuleta de bash"]
 author: Mindusting
 corrected: false
-creationDate: 2026-11-25 12:00:00
+creationDate: 2026-11-25
 headerFile: false
-modificationDate: 2026-11-26 12:25:57
+modificationDate: 2026-12-28
 rating:
 tags: [BashScript, OS/Linux/BASH, Programming]
 ---
@@ -20,6 +21,9 @@ tags: [BashScript, OS/Linux/BASH, Programming]
 > - [Estado de salida en bash](basics/exit_status.md)
 > - [Redirecciones en bash](io/redirections.md)
 > - [Gestión de errores en bash](advanced/error_handling.md)
+> - [Control de trabajos](advanced/job_control.md)
+> - [Ejecución asíncrona y wait](advanced/asynchronous_execution.md)
+> - [Señales y trap](advanced/traps.md)
 
 ## EJECUCIÓN
 
@@ -89,6 +93,48 @@ function_name() {
 | a \| b                   | stdout de a a stdin de b.                     |
 | `IFS= read -r line`      | Leer una línea preservando espacios y barras. |
 | `printf '%s\n' "$value"` | Imprimir datos literalmente.                  |
+
+## PROCESOS Y CONTROL DE TRABAJOS
+
+| SINTAXIS            | DESCRIPCIÓN                                              |
+|:------------------- |:-------------------------------------------------------- |
+| `command &`         | Iniciar una tarea en segundo plano.                      |
+| `pid=$!`            | Guardar el PID del último trabajo asíncrono.             |
+| `(commands)`      | Grupo en un subshell.                                    |
+| `{ commands; }`     | Grupo en el entorno actual, salvo contextos como `&`.    |
+| `$$`, `$BASHPID`    | PID original del shell y PID actual de Bash.             |
+| Ctrl+Z              | Suspender el trabajo de primer plano.                    |
+| Ctrl+C              | Enviar una interrupción al grupo de primer plano.        |
+| `jobs -l`           | Listar trabajos con sus PID.                             |
+| `bg %1`             | Reanudar el trabajo 1 en segundo plano.                  |
+| `fg %1`             | Llevar el trabajo 1 al primer plano.                     |
+| `wait -f "$pid"`    | Esperar la terminación de un hijo y recuperar su estado. |
+| `wait -f %1`        | Esperar la terminación del trabajo 1.                    |
+| `wait`              | Esperar trabajos activos sin agregar errores.            |
+| `wait -n`           | Esperar una finalización elegible.                       |
+| `wait -n -p id`     | Identificar la finalización (Bash 5.1+).                 |
+| `kill -TERM "$pid"` | Solicitar la terminación del proceso.                    |
+| `kill -STOP "$pid"` | Suspender el proceso.                                    |
+| `kill -CONT "$pid"` | Reanudar el proceso.                                     |
+| `disown -h %1`      | Evitar el reenvío de SIGHUP por Bash a ese trabajo.      |
+
+```bash
+command1 &
+pid1=$!
+command2 &
+pid2=$!
+
+failed=0
+for pid in "$pid1" "$pid2"; do
+    wait -f "$pid" || failed=1
+done
+
+if (( failed == 0 )); then
+    command3
+fi
+```
+
+En este esquema los comandos 1 y 2 se ejecutan concurrentemente. El tercero depende de que ambos terminen con éxito. `wait` debe ejecutarse en el shell que inició los trabajos. Verifica los números de trabajo antes de utilizarlos.
 
 ## REGLAS IMPORTANTES
 

@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: ["Comandos en bash"]
 author: Mindusting
 corrected: false
-creationDate: 2026-11-25 12:00:00
+creationDate: 2026-11-25
 headerFile: false
-modificationDate: 2026-11-26 12:43:54
+modificationDate: 2026-12-28
 rating:
 tags: [BashScript, OS/Linux/BASH, Programming]
 ---
@@ -19,6 +20,8 @@ tags: [BashScript, OS/Linux/BASH, Programming]
 > - [Estado de salida en bash](exit_status.md)
 > - [Redirecciones en bash](../io/redirections.md)
 > - [Variables de entorno en bash](../environment/environment_variables.md)
+> - [Ejecución asíncrona y sincronización en Bash](../advanced/asynchronous_execution.md)
+> - [Control de trabajos en Bash](../advanced/job_control.md)
 
 ## DEFINICIÓN
 
@@ -55,6 +58,19 @@ false || printf 'Se produjo un fallo\n'
 ```
 
 `;` separa órdenes, `&&` ejecuta la derecha si la izquierda tiene éxito, y `||` si falla. No son equivalentes a concatenar texto.
+
+## EJECUCIÓN ASÍNCRONA
+
+El separador `&` permite iniciar una lista de comandos en segundo plano:
+
+```bash
+sleep 2 &
+pid=$!
+printf 'Orden independiente\n'
+wait "$pid"
+```
+
+`&&` y `||` tienen mayor precedencia que `;` y `&`. Así, `command1 && command2 &` ejecuta la lista AND completa de forma asíncrona. Para agrupar varias órdenes explícitamente, utiliza paréntesis o llaves. Los detalles de coordinación se desarrollan en [ejecución asíncrona](../advanced/asynchronous_execution.md).
 
 > [!tip] AYUDA
 > `help read` muestra ayuda de un builtin; `man ls` documenta el programa externo. `type -a nombre` ayuda cuando existen varias implementaciones.

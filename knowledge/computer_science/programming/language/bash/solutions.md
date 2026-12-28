@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: ["Soluciones de los ejercicios de bash"]
 author: Mindusting
 corrected: false
-creationDate: 2026-11-25 12:00:00
+creationDate: 2026-11-25
 headerFile: false
-modificationDate: 2026-11-26 12:24:59
+modificationDate: 2026-12-28
 rating:
 tags: [BashScript, OS/Linux/BASH, Programming]
 ---
@@ -167,3 +168,83 @@ fi
 ```
 
 `pipefail` permite detectar fallos de `sort` aunque el último programa termine correctamente. La salida se captura antes de mostrarla; en archivos muy grandes puede ser mejor almacenarla temporalmente. Una entrada vacía no produce una línea ficticia.
+
+## EJERCICIOS 13-16
+
+### 13. CONTROL DE TRABAJOS
+
+En un terminal interactivo, inicia `sleep 20 && printf 'Fin\n'`, pulsa Ctrl+Z mientras se ejecuta `sleep` y consulta `jobs -l`. Si el trabajo es el número 1:
+
+```bash
+fg %1 && printf 'Fin\n'
+```
+
+Como alternativa, `bg %1 && wait -f %1 && printf 'Fin\n'` reanuda en segundo plano y espera a su terminación. La suspensión de la orden original no conserva automáticamente el resto de la lista AND. En cambio, se puede organizar toda la lista como un trabajo mediante `(sleep 20 && printf 'Fin\n')` y después reanudar ese grupo mediante `fg`. Consulta [control de trabajos](advanced/job_control.md).
+
+### 14. ESTADOS DE TAREAS ASÍNCRONAS
+
+```bash
+(sleep 1; exit 4) &
+(sleep 2; exit 0) &
+wait
+printf 'Estado de la espera: %d\n' "$?" # 0
+```
+
+Repite los dos trabajos guardando cada identificador:
+
+```bash
+(sleep 1; exit 4) &
+pid1=$!
+(sleep 2; exit 0) &
+pid2=$!
+
+for pid in "$pid1" "$pid2"; do
+    if wait -f "$pid"; then
+        printf '%s: éxito\n' "$pid"
+    else
+        status=$?
+        printf '%s: estado %d\n' "$pid" "$status"
+    fi
+done
+```
+
+La segunda prueba muestra 4 y éxito. La primera no permite detectar el fallo. La forma `wait "$pid1" "$pid2"` tampoco basta porque solo devuelve el estado del último argumento.
+
+### 15. NÚMERO LIMITADO DE TRABAJADORES
+
+Utiliza el ejemplo de [procesamiento por lotes](advanced/asynchronous_execution.md#LIMITAR%20EL%20NÚMERO%20DE%20TAREAS%20CONCURRENTES) y modifica la función `worker`:
+
+```bash
+worker() {
+    local item=$1
+    sleep 1
+    if (( item == 4 )); then
+        printf 'Falló la tarea %d\n' "$item" >&2
+        return 5
+    fi
+    printf 'Tarea %d terminada\n' "$item"
+}
+```
+
+El script debe continuar esperando todas las tareas ya iniciadas, incluida la tarea del último lote incompleto, y recordar que hubo un fallo. El estado global es 1, aunque los demás trabajadores terminen correctamente.
+
+### 16. SEÑALES
+
+```bash
+sleep 30 &
+pid=$!
+
+kill -STOP "$pid"
+ps -o pid,stat,comm -p "$pid"
+
+kill -CONT "$pid"
+kill -TERM "$pid"
+
+if wait -f "$pid"; then
+    printf 'Éxito\n'
+else
+    printf 'Estado: %d\n' "$?"
+fi
+```
+
+`SIGSTOP` detiene temporalmente el proceso; conserva su identidad y sus recursos. `SIGCONT` lo reanuda y `SIGTERM` solicita la terminación. En GNU/Linux el estado habitual del último caso es 143 (128 + 15). `wait` permite recogerlo, mientras que el estado de `kill` solo refleja la petición de envío. Consulta [señales y trap](advanced/traps.md).

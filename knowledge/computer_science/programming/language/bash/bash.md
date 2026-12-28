@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: [Bash, Bash Script, Bash Scripting]
 author: Mindusting
 corrected: false
-creationDate: 2026-11-25 12:00:00
+creationDate: 2026-11-25
 headerFile: true
-modificationDate: 2026-11-25 11:53:07
+modificationDate: 2026-12-28
 rating:
 tags: [BashScript, OS/Linux/BASH, Programming]
 ---
@@ -81,9 +82,11 @@ Sigue los apartados en orden la primera vez. Las notas pueden consultarse tambi�
 
 ### CONCEPTOS AVANZADOS
 
-- [Procesos, subshells y trabajos](advanced/processes.md): Agrupación, señales, segundo plano y wait.
+- [Procesos, subshells y trabajos](advanced/processes.md): Procesos padre e hijo, PID, grupos, agrupación y exec.
+- [Control de trabajos](advanced/job_control.md): Primer y segundo plano, Ctrl+Z, jobs, bg, fg, disown y nohup.
+- [Ejecución asíncrona y sincronización](advanced/asynchronous_execution.md): Operador &, wait, estados, dependencias y límite de trabajadores.
 - [Gestión de errores](advanced/error_handling.md): Estados, set -e, set -u y pipefail.
-- [Señales y trap](advanced/traps.md): Limpieza de recursos temporales.
+- [Señales y trap](advanced/traps.md): Suspensión, reanudación, terminación, kill y manejadores de señales.
 - [Opciones de línea de comandos](advanced/command_line_options.md): getopts y diseño de interfaces.
 - [Estructura de un script](advanced/script_structure.md): Punto de entrada, módulos y convenciones.
 - [Depuración y pruebas](advanced/debugging.md): bash -n, bash -x y ShellCheck.
@@ -103,5 +106,5 @@ Sigue los apartados en orden la primera vez. Las notas pueden consultarse tambi�
 ### REPASO
 
 - [Chuleta de Bash](bash_cheatsheet.md): Sintaxis y reglas importantes.
-- [Ejercicios](exercises.md): Doce propuestas para practicar.
+- [Ejercicios](exercises.md): Propuestas para practicar fundamentos, flujos, scripts y procesos concurrentes.
 - [Soluciones](solutions.md): Resolución y explicación.

@@ -1,10 +1,11 @@
 ---
+ai: "x"
 aliases: ["Ejercicios de bash"]
 author: Mindusting
 corrected: false
-creationDate: 2026-11-25 12:00:00
+creationDate: 2026-11-25
 headerFile: false
-modificationDate: 2026-11-26 12:25:25
+modificationDate: 2026-12-28
 rating:
 tags: [BashScript, OS/Linux/BASH, Programming]
 ---
@@ -38,6 +39,13 @@ tags: [BashScript, OS/Linux/BASH, Programming]
 10. Escribe una herramienta con `getopts` que acepte `-n NOMBRE`, `-v` y `-h`, y rechace opciones desconocidas y operandos sobrantes.
 11. Crea un directorio con `mktemp -d`, escribe un archivo en su interior y configura `trap` para eliminarlo al finalizar. Comprueba también una salida con estado 1.
 12. Implementa un informe de frecuencias de palabras de un archivo sencillo (una palabra por línea) con `sort` y `uniq -c`. Comprueba entradas vacías y archivos inexistentes. No presentes un resultado parcial como exitoso si un comando falla.
+
+## PROCESOS Y CONCURRENCIA
+
+13. Ejecuta `sleep 20 && printf 'Fin\n'` en un terminal interactivo. Suspende el primer comando con Ctrl+Z, consulta `jobs -l` y reconstruye la dependencia de forma que se imprima el mensaje solo si termina correctamente. Repite con una lista agrupada entre paréntesis.
+14. Inicia dos trabajos con `(sleep 1; exit 4) &` y `(sleep 2; exit 0) &`. Guarda los PID y comprueba la diferencia entre `wait` sin argumentos y esperar a cada PID individualmente. Repite los lanzamientos para cada prueba.
+15. Crea un script que ejecute siete tareas independientes con un límite de tres trabajadores simultáneos. Guarda los estados de todos y no declares éxito si cualquiera falla. Simula un fallo en una tarea con `return 5`.
+16. Inicia un proceso `sleep 30`, suspéndelo mediante `kill -STOP`, reanúdalo con `kill -CONT`, solicita su terminación con `kill -TERM` y recupera su estado. Explica la diferencia entre suspender, reanudar y terminar.
 
 > [!tip] CÓMO PRACTICAR
 > Haz primero los ejercicios sin mirar las soluciones. Para los que escriben archivos usa un directorio de pruebas. Comprueba argumentos inválidos, estados de salida y casos límite, no solo el resultado esperado.
