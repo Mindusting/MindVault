@@ -17,6 +17,8 @@ tags: [BashScript, OS/Linux/BASH, Programming]
 > - [ShellCheck](https://www.shellcheck.net/)
 > - [GNU Coreutils](https://www.gnu.org/software/coreutils/manual/)
 > - [POSIX Shell Command Language](https://pubs.opengroup.org/onlinepubs/9799919799/utilities/V3_chap02.html)
+> YouTube:
+> - [Become a bash scripting pro](https://youtu.be/4ygaA_y1wvQ) #WWW/YT/TerminalVelocity
 
 > [!seealso]- MIRA TAMBIÉN
 > - [Linux](../../../../../temp/os/linux/linux.md)
