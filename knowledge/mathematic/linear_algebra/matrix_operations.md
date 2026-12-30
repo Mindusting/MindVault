@@ -25,13 +25,13 @@ tags: [Math]
 > - [Matrices booleanas](../discrete_mathematics/boolean_matrices.md)
 > - [Chuleta de matrices](matrix_cheatsheet.md)
 
-Las **operaciones con matrices** permiten combinar o transformar sus elementos. Aunque algunas recuerdan a las operaciones con números, no se realizan siempre de la misma manera: unas actúan **elemento a elemento** y otras combinan **filas y columnas**.
+==🟢Las **operaciones con matrices** permiten combinar o transformar sus elementos. Aunque algunas recuerdan a las operaciones con números, no se realizan siempre de la misma manera: unas actúan **elemento a elemento** y otras combinan **filas y columnas**.==
 
-Antes de operar, debemos comprobar las **dimensiones**. Una operación con matrices incompatibles no está definida.
+==🟣Antes de operar, debemos comprobar las **dimensiones**. Una operación con matrices incompatibles no está definida.==
 
 ## SUMA Y RESTA
 
-La suma y la resta se calculan combinando los elementos que ocupan la **misma posición**. Por eso, las dos matrices deben tener el **mismo número de filas y columnas**.
+==🟠La suma y la resta se calculan combinando los elementos que ocupan la **misma posición**.== ==🟣Por eso, las dos matrices deben tener el **mismo número de filas y columnas**.==
 
 > [!syntax] SINTAXIS
 > 
@@ -63,15 +63,15 @@ La suma y la resta se calculan combinando los elementos que ocupan la **misma po
 > 
 > La resta se calcula del mismo modo, pero restando los elementos correspondientes.
 
-Propiedades de la suma (para matrices del mismo orden):
+Propiedades de la suma (*para matrices del mismo orden*):
 
-- **Conmutativa:** $A + B = B + A$.
-- **Asociativa:** $(A + B) + C = A + (B + C)$.
-- **Elemento neutro:** $A + 0 = A$.
-- **Opuesto:** $A + (-A) = 0$.
+- ==🟠**Conmutativa:** $A + B = B + A$.==
+- ==🟠**Asociativa:** $(A + B) + C = A + (B + C)$.==
+- ==🟠**Elemento neutro:** $A + 0 = A$.==
+- ==🟠**Opuesto:** $A + (-A) = 0$.==
 
 > [!note] NOTA (para programadores)
-> Con NumPy, `+` y `-` realizan estas operaciones directamente sobre arrays de la misma forma:
+> Con NumPy, `+` y `-` realizan estas operaciones directamente sobre matrices de la misma forma:
 > 
 > ```python
 > import numpy as np
@@ -96,7 +96,7 @@ Propiedades de la suma (para matrices del mismo orden):
 > #  [ 4  2]]
 > ```
 > 
-> NumPy también tiene **broadcasting**, que permite operar arrays de ciertas formas distintas. Eso es una funcionalidad de la biblioteca y **no modifica la regla matemática** de suma de matrices del mismo orden.
+> NumPy también tiene *broadcasting*, que permite operar matrices de ciertas formas distintas. Eso es una funcionalidad de la biblioteca y **no modifica la regla matemática** de suma de matrices del mismo orden.
 
 ## PRODUCTO POR UN ESCALAR
 
@@ -139,7 +139,7 @@ Multiplicar una matriz por un [escalar](scalar.md) $k$ significa multiplicar **c
 
 ## PRODUCTO DE DOS MATRICES
 
-La multiplicación matricial **no se hace posición a posición**. Cada elemento del resultado se calcula mediante el **producto escalar de una fila** de la primera matriz con una **columna** de la segunda.
+==🟠La multiplicación matricial **no se hace posición a posición**.== ==🟣Cada elemento del resultado se calcula mediante el **producto escalar de una fila** de la primera matriz con una **columna** de la segunda.==
 
 Solo puede realizarse si el número de **columnas de la primera matriz** coincide con el número de **filas de la segunda**.
 
