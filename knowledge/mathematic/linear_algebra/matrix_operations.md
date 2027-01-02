@@ -100,7 +100,7 @@ Propiedades de la suma (*para matrices del mismo orden*):
 
 ## PRODUCTO POR UN ESCALAR
 
-Multiplicar una matriz por un [escalar](scalar.md) $k$ significa multiplicar **cada uno de sus elementos** por $k$. El resultado mantiene el mismo orden que la matriz original.
+==🔵Multiplicar una matriz por un [escalar](scalar.md) $k$ significa multiplicar **cada uno de sus elementos** por $k$.== El resultado mantiene el mismo orden que la matriz original.
 
 > [!syntax] SINTAXIS
 > 
@@ -141,7 +141,7 @@ Multiplicar una matriz por un [escalar](scalar.md) $k$ significa multiplicar **c
 
 ==🟠La multiplicación matricial **no se hace posición a posición**.== ==🟣Cada elemento del resultado se calcula mediante el **producto escalar de una fila** de la primera matriz con una **columna** de la segunda.==
 
-Solo puede realizarse si el número de **columnas de la primera matriz** coincide con el número de **filas de la segunda**.
+==🟠Solo puede realizarse si el número de **columnas de la primera matriz** coincide con el número de **filas de la segunda**.==
 
 > [!syntax] SINTAXIS
 > 
@@ -193,14 +193,14 @@ Solo puede realizarse si el número de **columnas de la primera matriz** coincid
 > $$
 
 > [!important] IMPORTANTE
-> **El orden importa.** En general, $AB \ne BA$; incluso puede estar definido $AB$ y no estarlo $BA$. La multiplicación de matrices **no es conmutativa**.
+> ==🟠**El orden importa.** En general, $AB \ne BA$==; incluso puede estar definido $AB$ y no estarlo $BA$. ==🟠La multiplicación de matrices **no es conmutativa**.==
 
-Propiedades (siempre que las dimensiones sean compatibles):
+Propiedades (*siempre que las dimensiones sean compatibles*):
 
-- **Asociativa:** $A(BC) = (AB)C$.
-- **Distributiva:** $A(B + C) = AB + AC$ y $(A + B)C = AC + BC$.
-- **Identidad:** si $A$ es $m \times n$, entonces $I_mA = A = AI_n$.
-- **Compatibilidad con escalares:** $k(AB) = (kA)B = A(kB)$.
+- ==🟠**Asociativa:** $A(BC) = (AB)C$.==
+- ==🟠**Distributiva:** $A(B + C) = AB + AC$ y $(A + B)C = AC + BC$.==
+- ==🟠**Identidad:** si $A$ es $m \times n$, entonces $I_mA = A = AI_n$.==
+- ==🟠**Compatibilidad con escalares:** $k(AB) = (kA)B = A(kB)$.==
 
 > [!note] NOTA (para programadores)
 > En NumPy, el operador **`@`** representa el producto matricial. En cambio, **`*`** entre arrays multiplica elemento a elemento.
@@ -232,7 +232,7 @@ Propiedades (siempre que las dimensiones sean compatibles):
 
 ## MATRIZ TRANSPUESTA
 
-La **transpuesta** $A^T$ se obtiene convirtiendo las **filas de $A$ en columnas**, respetando el orden de sus elementos. Una matriz $m \times n$ pasa a ser $n \times m$.
+==🟣La **transpuesta** $A^T$ se obtiene convirtiendo las **filas de $A$ en columnas**, respetando el orden de sus elementos.== ==🟠Una matriz $m \times n$ pasa a ser $n \times m$.== ==🟢Otra forma de verlo es como si rotásemos la matriz 180 grados sobre el eje diagonal.==
 
 > [!syntax] SINTAXIS
 > 
@@ -254,10 +254,10 @@ La **transpuesta** $A^T$ se obtiene convirtiendo las **filas de $A$ en columnas*
 
 Propiedades:
 
-- $(A^T)^T = A$.
-- $(A + B)^T = A^T + B^T$.
-- $(kA)^T = kA^T$.
-- $(AB)^T = B^T A^T$: **cambia el orden**.
+- ==🟠$(A^T)^T = A$.==
+- ==🟠$(A + B)^T = A^T + B^T$.==
+- ==🟠$(kA)^T = kA^T$.==
+- ==🟠$(AB)^T = B^T A^T$: **cambia el orden**.==
 
 > [!note] NOTA (para programadores)
 > 
